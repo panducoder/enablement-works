@@ -46,7 +46,7 @@ sources:
 related: [what-is-sales-enablement, sales-enablement-roadmap, continuous-sales-training, sales-enablement-metrics]
 ---
 
-Sales enablement and sales training are often used as if they mean the same thing. They do not, and the confusion has a cost: companies buy a training program to fix a problem that training cannot fix, then wonder why nothing changed on calls. This guide gives a plain definition of each, a side-by-side comparison, a way to decide which one you need, and how the two work together.
+Sales training builds skills. Sales enablement is the wider, ongoing discipline that gives sellers training plus the content, tools and coaching to use it. The two are often used as if they mean the same thing, and the confusion has a cost: companies buy a training program to fix a problem that training cannot fix, then wonder why nothing changed on calls. This guide gives a plain definition of each, a side-by-side comparison, a way to decide which one you need, and how the two work together.
 
 ## What is the difference between sales enablement and sales training?
 

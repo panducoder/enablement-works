@@ -44,7 +44,7 @@ sources:
 related: [sales-enablement-metrics, sales-coaching-coverage, ai-roleplay-sales-training, enablement-report-for-cro]
 ---
 
-A sales skills scorecard is only useful if two very different readers use it. The rep needs to know what to do on the next call. The CRO needs to know which teams are short of which skills, and whether closing the gap moves quota. Most scorecards serve neither, because they use adjective bands that nobody can tell apart. This guide shows how to build one that serves both.
+A sales skills scorecard works when both the rep and the CRO use it: the rep to plan the next call, the CRO to see which teams are short of which skills. Most scorecards serve neither, because they use adjective bands that nobody can tell apart. This guide shows how to build one that serves both, in five layers.
 
 ## What is a sales skills scorecard?
 

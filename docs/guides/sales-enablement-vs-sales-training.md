@@ -12,7 +12,7 @@ Source: https://enablement.works/guides/sales-enablement-vs-sales-training/ · U
 - If reps can pass the roleplay but do not do it on calls, you have an enablement problem, not a training problem.
 - Revenue enablement extends the same discipline to every customer-facing role, not only sellers.
 
-Sales enablement and sales training are often used as if they mean the same thing. They do not, and the confusion has a cost: companies buy a training program to fix a problem that training cannot fix, then wonder why nothing changed on calls. This guide gives a plain definition of each, a side-by-side comparison, a way to decide which one you need, and how the two work together.
+Sales training builds skills. Sales enablement is the wider, ongoing discipline that gives sellers training plus the content, tools and coaching to use it. The two are often used as if they mean the same thing, and the confusion has a cost: companies buy a training program to fix a problem that training cannot fix, then wonder why nothing changed on calls. This guide gives a plain definition of each, a side-by-side comparison, a way to decide which one you need, and how the two work together.
 
 ## What is the difference between sales enablement and sales training?
 

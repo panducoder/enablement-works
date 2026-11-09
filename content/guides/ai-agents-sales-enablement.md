@@ -1,7 +1,7 @@
 ---
-title: "Preparing sales enablement for AI agents: playbooks, permissions and MCP"
+title: "Getting your sales playbook ready for AI agents"
 slug: ai-agents-sales-enablement
-description: "How to prepare sales enablement for AI agents: make the playbook machine-checkable, publish a permission table, use MCP well and measure outcomes, not logins."
+description: "How to get your sales playbook ready for AI agents: make it checkable by software, publish a permission table, connect your content and measure outcomes, not logins."
 answer: "To prepare sales enablement for AI agents, do four things. Rewrite the playbook so software can check it: named behaviors, scored rubrics, clear stages. Publish a permission table for what agents may read, draft, update or never touch. Expose content through MCP connectors with precise tool descriptions. Then measure behavior and outcomes, because agents make login metrics meaningless."
 primary_query: "AI agents sales enablement"
 related_queries:
@@ -48,7 +48,7 @@ sources:
 related: [ai-in-sales-enablement, ai-roleplay-sales-training, sales-skills-scorecard, sales-enablement-metrics]
 ---
 
-[AI agents](/glossary/#ai-agent) are moving into sales work: preparing calls, drafting follow-ups, updating the CRM, scoring practice. Gartner predicts that by 2028 AI agents will outnumber sellers 10 to 1, yet fewer than 40 percent of sellers will say the agents improved their productivity. Gartner's analyst put the reason plainly: agents are only as effective as the systems they operate within. This guide covers what enablement must change so agents help rather than add noise: the playbook, the permissions, the connectors and the metrics.
+Sales enablement gets ready for [AI agents](/glossary/#ai-agent) by fixing four things: the playbook, the permissions, the connectors and the metrics. Agents are moving into sales work: preparing calls, drafting follow-ups, updating the CRM, scoring practice. Gartner predicts that by 2028 AI agents will outnumber sellers 10 to 1, yet fewer than 40 percent of sellers will say the agents improved their productivity. Gartner's analyst put the reason plainly: agents are only as effective as the systems they operate within. This guide shows what to change in each of the four.
 
 ## What is MCP, in plain terms?
 

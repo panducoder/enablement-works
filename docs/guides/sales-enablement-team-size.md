@@ -12,7 +12,7 @@ Source: https://enablement.works/guides/sales-enablement-team-size/ · Updated 2
 - A capacity gap does not disappear; it shows up as kickoffs with no follow-up, late launches and new hires who ramp by shadowing.
 - No verified public benchmark for the enablement-to-rep ratio exists, so treat any single number, including ours, as a starting point.
 
-Most sales plans size the work for enablement in detail: new hires, launches, a kickoff, certifications. Few size the hours. This guide gives you a quick ratio, a more precise hours model and a worked example, so you can put both numbers on one page before the plan is final.
+Our rule of thumb is one sales enablement person for every 25 to 50 quota-carrying reps. Most sales plans size the work for enablement in detail: new hires, launches, a kickoff, certifications. Few size the hours. This guide gives you that quick ratio, a more precise hours model and a worked example, so you can put both numbers on one page before the plan is final.
 
 ## What is the rule of thumb for sales enablement team size?
 

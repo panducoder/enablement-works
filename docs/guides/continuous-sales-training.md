@@ -12,7 +12,7 @@ Source: https://enablement.works/guides/continuous-sales-training/ · Updated 20
 - Our rule: if a skill comes up on fewer than one call a week, practice it in a scored simulation first.
 - Research on spaced practice finds that spreading practice over time beats the same practice massed into one block.
 
-A two-day sales workshop can be excellent. The room is engaged, the roleplays are sharp, and the feedback forms are glowing. Then Monday arrives, the pipeline review starts, and nobody mentions the workshop again until next year's refresher. The problem is not the quality of the session. It is the shape. This guide explains why one-time events cannot change behavior, how a six-week skill sprint works, and how to plan a year of them.
+One-time sales workshops cannot change behavior. Repeating six-week skill sprints can. A two-day workshop can be excellent: the room is engaged, the roleplays are sharp, and the feedback forms are glowing. Then Monday arrives, the pipeline review starts, and nobody mentions the workshop again until next year's refresher. The problem is not the quality of the session. It is the shape. This guide explains why events fade, how a six-week skill sprint works, and how to plan a year of them.
 
 ## Why do one-time sales training events fail to change behavior?
 

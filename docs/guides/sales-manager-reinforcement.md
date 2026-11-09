@@ -12,7 +12,7 @@ Source: https://enablement.works/guides/sales-manager-reinforcement/ · Updated 
 - The six jobs take a manager with ten reps about 60 to 90 minutes a week if enablement prepares the inputs.
 - Design the manager's view of a program first; the rep's view follows.
 
-A well-built sales training program can fade within weeks. The content is fine, the launch goes well, and usage drops after week two. The most common cause is not the program. It is that the rep's manager never asks about it. This guide explains why managers decide whether training sticks, what the research says, and the six manager jobs that make reinforcement happen in about an hour a week.
+Sales training sticks when the rep's manager asks about it, and fades within weeks when the manager does not. A well-built program can have fine content and a good launch, and usage still drops after week two. The most common cause is not the program. This guide explains why managers decide whether training sticks, what the research says, and the six manager jobs that make reinforcement happen in about an hour a week.
 
 ## Why does sales training fade without manager reinforcement?
 
@@ -24,7 +24,7 @@ Alan Saks and Monica Belcourt's 2006 study of 150 organizations in Human Resourc
 
 Sales-specific research points the same way. A 2025 working paper by Johannes Habel, Michael Ahearne and colleagues, posted on SSRN, studied almost 2,000 salespeople at a large US industrial firm. AI roleplay training lifted performance by about 2% on average. Gains were larger for reps with weaker prior performance, and larger when their supervisors were high performers or had a narrow span of control. In plain terms: the same tool did more under managers who had the skill and the time to back it.
 
-The gap is often a relationship gap. The CSO Insights 2019 Sales Enablement Report found that 73.7% of respondents said they include front-line managers in their enablement efforts. The same report noted that enablement leaders often have almost no relationship with those managers.
+The gap is often a relationship gap. The CSO Insights 2019 Sales Enablement Report found that 73.7% of respondents said they include front-line managers in their enablement efforts. The same report noted that heads of enablement often have almost no relationship with those managers.
 
 ## Is the tool or the manager the problem when usage drops?
 

@@ -45,7 +45,7 @@ sources:
 related: [sales-enablement-metrics, sales-skills-scorecard, sales-coaching-coverage, enablement-pilot-design]
 ---
 
-Enablement reports what happened. The CRO asked what changed. That gap explains why so many monthly reports go unread: completion at 94%, attendance up, content views up, and nothing that answers the question a CRO funds, which is whether more sellers will hit quota. This guide gives you a one-page template, a formula for the headline and a filled-in example.
+A monthly enablement report a CRO will read fits on one page and opens with what changed. Most reports show what happened instead: completion at 94%, attendance up, content views up, and nothing that answers the question a CRO funds, which is whether more sellers will hit quota. This guide gives you a one-page template, a formula for the headline and a filled-in example.
 
 ## Why don't CROs read most enablement reports?
 
@@ -53,7 +53,7 @@ CROs skip most enablement reports because the reports stop at activity. Completi
 
 The root cause is ownership, not data. Training sits with enablement, behavior sits with frontline managers and quota sits with sales leadership. Nobody owns the hand-off between them, so each piece gets reported alone. The first fix is not a better dashboard. It is naming one owner for the chain from training to quota. If that answer takes more than five seconds, that is the problem.
 
-The reverse error also costs trust. Gartner found that more than two-thirds of enablement leaders measure their impact by pipeline conversion rates, which enablement has little direct effect on ([Gartner](https://www.gartner.com/en/sales/trends/sales-enablement-metrics)). A report that claims whole-funnel numbers gets challenged, and the CRO stops reading the rest.
+The reverse error also costs trust. Gartner found that more than two-thirds of heads of enablement measure their impact by pipeline conversion rates, which enablement has little direct effect on ([Gartner](https://www.gartner.com/en/sales/trends/sales-enablement-metrics)). A report that claims whole-funnel numbers gets challenged, and the CRO stops reading the rest.
 
 The upside is real. Forrester's 2025 B2B Sales Survey found that high-performing sales teams were 37% more likely to measure enablement's impact on the wider organization ([Forrester, 2026](https://www.forrester.com/blogs/from-dread-to-confidence-what-a-live-experiment-revealed-about-revenue-enablements-secret-powers/)).
 

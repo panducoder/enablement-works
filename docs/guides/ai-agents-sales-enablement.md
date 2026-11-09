@@ -1,4 +1,4 @@
-# Preparing sales enablement for AI agents: playbooks, permissions and MCP
+# Getting your sales playbook ready for AI agents
 
 > To prepare sales enablement for AI agents, do four things. Rewrite the playbook so software can check it: named behaviors, scored rubrics, clear stages. Publish a permission table for what agents may read, draft, update or never touch. Expose content through MCP connectors with precise tool descriptions. Then measure behavior and outcomes, because agents make login metrics meaningless.
 
@@ -12,7 +12,7 @@ Source: https://enablement.works/guides/ai-agents-sales-enablement/ · Updated 2
 - When agents do the clicking, login and usage metrics fade, so enablement must report behavior on calls and outcomes.
 - Gartner predicts AI agents will outnumber sellers 10 to 1 by 2028, yet fewer than 40 percent of sellers will say the agents improved productivity.
 
-[AI agents](/glossary/#ai-agent) are moving into sales work: preparing calls, drafting follow-ups, updating the CRM, scoring practice. Gartner predicts that by 2028 AI agents will outnumber sellers 10 to 1, yet fewer than 40 percent of sellers will say the agents improved their productivity. Gartner's analyst put the reason plainly: agents are only as effective as the systems they operate within. This guide covers what enablement must change so agents help rather than add noise: the playbook, the permissions, the connectors and the metrics.
+Sales enablement gets ready for [AI agents](/glossary/#ai-agent) by fixing four things: the playbook, the permissions, the connectors and the metrics. Agents are moving into sales work: preparing calls, drafting follow-ups, updating the CRM, scoring practice. Gartner predicts that by 2028 AI agents will outnumber sellers 10 to 1, yet fewer than 40 percent of sellers will say the agents improved their productivity. Gartner's analyst put the reason plainly: agents are only as effective as the systems they operate within. This guide shows what to change in each of the four.
 
 ## What is MCP, in plain terms?
 

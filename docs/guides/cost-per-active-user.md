@@ -11,7 +11,7 @@ Source: https://enablement.works/guides/cost-per-active-user/ · Updated 2026-11
 - Low usage rarely means a bad tool; it usually means nobody had the hours to fill it, launch programs in it and chase completion.
 - Before a renewal, ask what it would take to double the number of active users, not which tool to switch to.
 
-Every enablement tool has a renewal date, and most renewal conversations start with the wrong number: the price per seat. The number that matters is what each rep who actually uses the tool costs you. This guide gives you the formula, thresholds, a worked example across three tools and a plan for when the number is high.
+Before you renew an enablement tool, check what each rep who actually uses it costs you, not the price per seat. Most renewal conversations start with the seat price, which hides how many seats sit idle. This guide gives you the formula, thresholds, a worked example across three tools and a plan for when the number is high.
 
 ## What is cost per active user?
 
@@ -70,7 +70,7 @@ For context across all software, not only enablement: Zylo's 2026 SaaS Managemen
 
 Low usage rarely means a bad tool. It usually means nobody had the hours to fill the tool with current content, build programs in it, launch them properly and chase completion. The tool was bought; the operations were not.
 
-Enablement leaders know this pattern. They were sold a platform and handed a second job: running it. The public data points the same way. In the 2025 Impact of Enablement report from Spekit and the Sales Enablement Collective, 80% of enablement professionals said reps do not use at least 40% of their platform's features, and 48.8% said at least 40% of their collateral is out of date. (The report was co-produced by a platform vendor, so read it as directional.)
+Heads of enablement know this pattern. They were sold a platform and handed a second job: running it. The public data points the same way. In the 2025 Impact of Enablement report from Spekit and the Sales Enablement Collective, 80% of enablement professionals said reps do not use at least 40% of their platform's features, and 48.8% said at least 40% of their collateral is out of date. (The report was co-produced by a platform vendor, so read it as directional.)
 
 There is a cost on the rep side too. Gartner's 2024 survey of 1,026 B2B sellers found that 50% feel overwhelmed by the amount of technology their job needs, and Gartner reported that overwhelmed sellers are 45% less likely to attain quota. A half-used tool is not neutral. It is one more login competing for attention.
 

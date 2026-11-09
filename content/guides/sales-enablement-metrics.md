@@ -46,7 +46,7 @@ sources:
 related: [measuring-sales-training-effectiveness, enablement-report-for-cro, sales-skills-scorecard, sales-enablement-roi]
 ---
 
-Most enablement dashboards report what is easy to count: completions, logins and content views. Those numbers prove that work was delivered. They do not prove that anything changed in the field, and a CRO funds change. This guide sets out the four levels of evidence, the formulas for each, and a simple way to build a comparison that a skeptical finance partner will accept.
+Measure sales enablement at four levels of evidence: activity, practice, behavior on real calls and outcome. Most enablement dashboards report only what is easy to count: completions, logins and content views. Those numbers prove that work was delivered. They do not prove that anything changed in the field, and a CRO funds change. This guide sets out the formula for each level and a simple way to build a comparison that a skeptical finance partner will accept.
 
 ## What are the four levels of evidence?
 
@@ -67,7 +67,7 @@ The levels follow the logic of the Kirkpatrick Model, which also moves from lear
 
 Activity metrics do not get funded because they measure what enablement produced, not what the field changed. A CRO plans against quota. A 94% completion rate says nothing about whether more sellers will reach it.
 
-The opposite mistake is just as common. Gartner's research on [sales enablement metrics](https://www.gartner.com/en/sales/trends/sales-enablement-metrics) found that more than two-thirds of enablement leaders measure their impact by pipeline conversion rates, a number enablement has little direct effect on. Overall conversion depends on pricing, product, competition and lead quality. Claiming it invites a fair challenge, and losing that challenge costs credibility.
+The opposite mistake is just as common. Gartner's research on [sales enablement metrics](https://www.gartner.com/en/sales/trends/sales-enablement-metrics) found that more than two-thirds of heads of enablement measure their impact by pipeline conversion rates, a number enablement has little direct effect on. Overall conversion depends on pricing, product, competition and lead quality. Claiming it invites a fair challenge, and losing that challenge costs credibility.
 
 The four levels sit between those two errors. They connect what enablement controls (levels 1 and 2) to what managers control (level 3), then to one business number the behavior should move (level 4). The discipline pays: Forrester's 2025 B2B Sales Survey found that high-performing sales teams were 37% more likely to measure the impact of enablement on the wider organization ([Forrester, 2026](https://www.forrester.com/blogs/from-dread-to-confidence-what-a-live-experiment-revealed-about-revenue-enablements-secret-powers/)).
 

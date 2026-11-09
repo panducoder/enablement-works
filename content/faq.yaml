@@ -30,7 +30,7 @@
   link: "/guides/problem-first-selling/"
 
 - q: "How many sales enablement people do you need?"
-  a: "Our rule of thumb is one enablement person per 25 to 50 quota-carrying reps, depending on how much onboarding, launch and coaching work the plan needs. Divide your rep count by 25 and by 50 to get the range your plan assumes. An SBI and Revenue Enablement Society survey from 2025 found a median of 41 sellers per enablement FTE on small teams and 84 on teams of ten or more."
+  a: "Our rule of thumb is one enablement person per 25 to 50 quota-carrying reps, depending on how much onboarding, launch and coaching work the plan needs. Divide your rep count by 25 and by 50 to get the range your plan assumes. An SBI and Revenue Enablement Society survey from 2025 found a median of 41 sellers per enablement person on small teams and 84 on teams of ten or more."
   group: "Team and budget"
   link: "/guides/sales-enablement-team-size/"
 
@@ -50,7 +50,7 @@
   link: "/guides/sales-enablement-roi/"
 
 - q: "Should you outsource sales enablement?"
-  a: "Keep strategy in-house and consider outsourcing production and operations. Your enablement leader should decide priorities, approve every brief and present results to the CRO. Building assets, loading tools, sending nudges and pulling reports can be done by a partner to your standard, which frees your team's hours for judgment."
+  a: "Keep strategy in-house and consider outsourcing production and operations. Your head of enablement should decide priorities, approve every brief and present results to the CRO. Building assets, loading tools, chasing reps who haven't finished and pulling reports can be done by a partner to your standard, which frees your team's hours for judgment."
   group: "Team and budget"
   link: "/guides/outsourced-sales-enablement/"
 
@@ -100,7 +100,7 @@
   link: "/guides/sales-onboarding-program/"
 
 - q: "What should happen after a sales kickoff?"
-  a: "The 90 days after a sales kickoff decide whether it pays off. Run a short certification on the core message in the first two weeks, one roleplay per new play, nudges to reps who have not started, and a report to the CRO at day 30, 60 and 90. Without this, most of what was presented is not used on calls."
+  a: "The 90 days after a sales kickoff decide whether it pays off. Run a short certification on the core message in the first two weeks, one practice roleplay for each new talk track, reminders to reps who have not started, and a report to the CRO at day 30, 60 and 90. Without this, most of what was presented is not used on calls."
   group: "Programs and coaching"
   link: "/guides/sales-kickoff-follow-up/"
 
@@ -155,17 +155,7 @@
   link: "/guides/ai-agents-sales-enablement/"
 
 - q: "What does Enablement Works do?"
-  a: "Enablement Works is the production and operations engine for B2B sales enablement teams with 100 to 1,000 reps. Your team sets the strategy; we build content, roleplays and programs in your tools, run them, drive completion and report results to your CRO every month. Engagements start with a three-week Enablement Diagnostic or a free 20-minute Capacity Check."
-  group: "Working with a partner"
-  link: "/guides/outsourced-sales-enablement/"
-
-- q: "Does Enablement Works replace our enablement team?"
-  a: "No. Your enablement team sets the strategy, chooses the programs, approves every brief and presents the results to the CRO. Enablement Works is the production and operations team behind them."
-  group: "Working with a partner"
-  link: "/guides/outsourced-sales-enablement/"
-
-- q: "Which tools does Enablement Works work in?"
-  a: "Enablement Works works in the tools you already own, including content platforms, LMSs, conversation intelligence and AI roleplay tools such as Highspot, Seismic, Mindtickle and Gong. We do not resell licenses. In our first year we take no referral fees from any vendor, so our advice stays neutral."
+  a: "Enablement Works builds and runs sales enablement programs for B2B sales teams with 100 to 1,000 reps. Your team sets the strategy; we build content, roleplays and programs in your tools, run them, chase reps who haven't finished and report results to your CRO every month. Engagements start with a three-week Enablement Diagnostic or a free 20-minute Capacity Check."
   group: "Working with a partner"
   link: "/guides/outsourced-sales-enablement/"
 
@@ -174,7 +164,3 @@
   group: "Working with a partner"
   link: "/guides/sales-enablement-roadmap/"
 
-- q: "How much of our time does working with Enablement Works take?"
-  a: "In the first 30 days, expect about 3 to 4 hours of the CRO's time and 2 to 3 hours a week from the head of enablement. Managers and reps give 30 to 45 minutes each for interviews. After that, it is a 30-minute work review every one or two weeks and a 15-minute CRO report each month."
-  group: "Working with a partner"
-  link: "/guides/outsourced-sales-enablement/"

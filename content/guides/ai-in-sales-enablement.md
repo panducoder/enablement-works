@@ -46,7 +46,7 @@ sources:
 related: [ai-roleplay-sales-training, ai-agents-sales-enablement, sales-enablement-roi, sales-enablement-metrics]
 ---
 
-AI has made sales enablement assets cheap. A battlecard, a call script, a roleplay scenario or a short training video took days a few years ago. Now a first draft takes minutes. Yet in many teams, the return on enablement has not moved. This guide explains why, shows where AI saves real money, and shows where it does not.
+AI saves sales enablement money on drafting, and very little on the work that comes after the draft. A battlecard, a call script, a roleplay scenario or a short training video took days a few years ago. Now a first draft takes minutes. Yet in many teams, the return on enablement has not moved, because the expensive work is deciding what the field needs, launching it and chasing completion. This guide shows where AI saves real money and where it does not.
 
 ## Why hasn't cheaper content made enablement cheaper?
 

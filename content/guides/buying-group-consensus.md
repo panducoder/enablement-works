@@ -12,7 +12,7 @@ related_queries:
   - "how to multithread a deal"
   - "what is a buying group in B2B sales"
   - "how to help a champion sell internally"
-category: "Buyer-first selling"
+category: "Problem-first selling"
 published: 2026-11-06
 updated: 2026-11-06
 key_takeaways:
@@ -46,7 +46,7 @@ sources:
 related: [problem-first-selling, ai-roleplay-sales-training, sales-skills-scorecard, sales-coaching-coverage]
 ---
 
-Most sales methods still center on the [champion](/glossary/#champion): the person inside the buyer who wants the change. The champion matters. But the champion is now one voice in a crowded room, and most of that room never meets the seller. This guide gives the current numbers on [buying groups](/glossary/#buying-group), explains why consensus predicts deal quality, and sets out a practical kit for selling to the whole group.
+A champion cannot carry a B2B deal alone: you have to sell to the whole [buying group](/glossary/#buying-group). Most sales methods still center on the [champion](/glossary/#champion), the person inside the buyer who wants the change. The champion matters, but is now one voice in a crowded room, and most of that room never meets the seller. This guide gives the current numbers on buying groups, explains why consensus predicts deal quality, and sets out a practical kit for selling to the whole group.
 
 ## How big is a B2B buying group in 2026?
 

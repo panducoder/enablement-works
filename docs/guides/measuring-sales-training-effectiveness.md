@@ -1,4 +1,4 @@
-# How to measure sales training effectiveness (and where the signal dies)
+# How to measure sales training: why most data stops at the LMS
 
 > Measure sales training effectiveness by following each skill from delivery to quota: completed, practiced, seen on real calls, then a deal stage that moved. Most reporting stops at completion because call and CRM data sit in other systems. Join training records to call evidence for one skill and one cohort, and measure at 30, 60 and 90 days.
 

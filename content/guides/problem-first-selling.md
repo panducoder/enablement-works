@@ -1,7 +1,7 @@
 ---
-title: "Problem-first selling: what buyers still need from sellers when AI handles the information"
+title: "What buyers still need from reps when AI answers the product questions"
 slug: problem-first-selling
-description: "Problem-first selling: when AI gives buyers the product facts, sellers still win on six jobs, from naming and costing the problem to building consensus."
+description: "What buyers still need from reps when AI answers the product questions: six jobs, from naming and costing the problem to building consensus."
 answer: "Problem-first selling means opening with the buyer's problem, in their words and with their number, before showing your product. When AI handles product information, buyers still need sellers for six jobs: name the problem, put a cost on it, bring one insight they lacked, build consensus, de-risk the plan, and help them justify it internally."
 primary_query: "problem-first selling"
 related_queries:
@@ -12,7 +12,7 @@ related_queries:
   - "discovery to demo transition"
   - "how to write sales follow-up emails buyers answer"
   - "problem-centric selling vs product-centric selling"
-category: "Buyer-first selling"
+category: "Problem-first selling"
 published: 2026-11-06
 updated: 2026-11-06
 key_takeaways:
@@ -44,7 +44,7 @@ sources:
 related: [buying-group-consensus, ai-in-sales-enablement, sales-onboarding-program, sales-skills-scorecard]
 ---
 
-A buyer can now ask an AI assistant to compare five vendors, summarize their reviews and draft questions for the demo. The product facts that sellers used to carry are a prompt away. So what do buyers still need from a seller? The answer is help with their problem, not more about your catalog. This guide sets out the six jobs that remain, shows what changes in a first meeting, and gives a worked example.
+When AI answers the product questions, buyers still need a rep for one thing: help with their problem. A buyer can now ask an AI assistant to compare five vendors, summarize their reviews and draft questions for the demo. The product facts that sellers used to carry are a prompt away. This guide sets out the six jobs that remain for the rep, a way of selling we call problem-first selling, shows what changes in a first meeting, and gives a worked example.
 
 ## What do buyers still need from sellers when AI handles the information?
 

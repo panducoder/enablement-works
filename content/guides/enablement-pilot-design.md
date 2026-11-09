@@ -1,7 +1,7 @@
 ---
-title: "How to design a sales enablement pilot that answers the scale question"
+title: "How to run a sales training pilot that tells you whether to roll it out"
 slug: enablement-pilot-design
-description: "How to design a sales enablement pilot that answers the scale question: readiness vs proof pilots, sample size, staggered starts, sponsors and decision rules."
+description: "How to run a sales training pilot that tells you whether to roll it out: readiness vs proof pilots, sample size, staggered starts, sponsors and decision rules."
 answer: "Design a sales enablement pilot around the question it must answer, then size it. A readiness pilot of 15–30 reps tests logistics. A proof pilot needs enough reps to compare groups, usually 100 or more, a pre-launch baseline, a team that starts 30 days later, agreed data access and a scale rule written down before launch."
 primary_query: "sales enablement pilot"
 related_queries:
@@ -46,7 +46,7 @@ sources:
 related: [sales-enablement-metrics, enablement-report-for-cro, ai-roleplay-sales-training, sales-manager-reinforcement]
 ---
 
-Pilots get kept small to lower the risk. Then a skeptical sales leader asks whether the program works at 100 reps or more, and the pilot has no answer either way. The risk you avoided by keeping it small comes back as doubt. This guide shows how to design a pilot that answers the question the scale decision depends on.
+A sales training pilot is only worth running if it tells you whether to roll the program out. Pilots get kept small to lower the risk. Then a skeptical sales leader asks whether the program works at 100 reps or more, and the pilot has no answer either way. The risk you avoided comes back as doubt. This guide shows how to size a pilot so it answers that question.
 
 ## What question must the pilot answer?
 

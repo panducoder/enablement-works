@@ -1,4 +1,4 @@
-# Sales enablement ROI: how to measure enablement output per dollar
+# Sales enablement ROI: how to measure what each enablement dollar delivers
 
 > Measure sales enablement ROI in two steps. First, calculate enablement output per dollar: total annual enablement spend set against the outputs that reached the field and were used, such as programs completed on time, reps certified and behaviors seen on calls. Second, link one program to one business outcome, such as ramp time, against a baseline set beforehand.
 
@@ -11,7 +11,7 @@ Source: https://enablement.works/guides/sales-enablement-roi/ · Updated 2026-11
 - Classic training ROI is (net program benefits ÷ program costs) × 100, and it only works for one program measured against a baseline or a comparison group.
 - AI made assets cheap, but the asset was never the expensive part, so output per dollar rises only when saved hours go into operations and measurement.
 
-Sales leaders track cost per lead, cost per meeting and cost per closed deal. Almost nobody tracks what each enablement dollar produces. This guide gives you a formula you can run this quarter, the three places the money usually leaks, and an honest way to link one program to revenue.
+Measure sales enablement ROI by setting your total enablement spend against the programs that reached the field and were used. Sales leaders track cost per lead, cost per meeting and cost per closed deal. Almost nobody tracks what each enablement dollar delivers. This guide gives you a formula you can run this quarter, the three places the money usually leaks, and an honest way to link one program to revenue.
 
 ## Why is sales enablement ROI hard to measure?
 
@@ -60,7 +60,7 @@ A program without practice and reinforcement fades. Memory research has said thi
 
 ### Leak 3: skilled people doing production work
 
-The third leak is quieter. Enablement leaders, hired for judgment, spend their weeks formatting slides, loading modules, chasing completion and pulling reports by hand. Those hours are paid at strategist rates and produce work that others could do to the same standard.
+The third leak is quieter. Heads of enablement, hired for judgment, spend their weeks formatting slides, loading modules, chasing completion and pulling reports by hand. Those hours are paid at strategist rates and produce work that others could do to the same standard.
 
 ## Why didn't AI raise enablement output per dollar?
 

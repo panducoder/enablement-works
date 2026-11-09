@@ -1,6 +1,6 @@
 # After the sales kickoff: a 90-day reinforcement plan
 
-> A sales kickoff follow-up plan turns the event into behavior on calls. Certify every rep on the core message within 14 days, run one scored roleplay per new play with a scorecard managers also use, nudge non-starters weekly with a list for each manager, and report activity, practice and call behavior to the CRO at days 30, 60 and 90.
+> A sales kickoff follow-up plan turns the event into behavior on calls. Certify every rep on the core message within 14 days, run one scored roleplay for each new talk track with a scorecard managers also use, chase reps who have not started each week and send each manager the list, and report activity, practice and call behavior to the CRO at days 30, 60 and 90.
 
 Source: https://enablement.works/guides/sales-kickoff-follow-up/ · Updated 2026-11-06 · Enablement Works
 
@@ -8,11 +8,11 @@ Source: https://enablement.works/guides/sales-kickoff-follow-up/ · Updated 2026
 
 - The kickoff gets the budget, but the 90 days after it decide whether the money pays off.
 - Certify every rep on the core message within 14 days, while the event is still fresh.
-- Build one scored roleplay per new play and give managers the same scorecard reps are scored on.
+- Build one scored roleplay for each new talk track and give managers the same scorecard reps are scored on.
 - Report to the CRO at days 30, 60 and 90 with activity, practice, behavior on calls and early outcomes.
 - Our rule of thumb: plan as many enablement hours for the 90 days after the kickoff as for building the event.
 
-Every year, sales organizations spend heavily on a kickoff: new messaging, new plays, a big room and a lot of energy. Then the next month starts. The event gets the budget, and the 90 days after it get almost nothing: no practice, no manager follow-up and no check of whether the new message is used on calls. This guide gives you a week-by-week plan for those 90 days, the reports your CRO should see, and a worked example with hours and numbers.
+A sales kickoff only changes calls if the 90 days after it are planned: certification, practice, manager follow-up and a check of real calls. Every year, sales organizations spend heavily on the event: new messaging, new plays, a big room and a lot of energy. The 90 days after it get almost nothing. This guide gives you a week-by-week plan for those 90 days, the reports your CRO should see, and a worked example with hours and numbers.
 
 ## Why does sales kickoff content fade so fast?
 
@@ -32,14 +32,14 @@ Budget the hours at the same time as the event. Our rule of thumb: plan as many 
 
 ## The 90-day kickoff reinforcement plan, week by week
 
-The plan has four parts: a short certification in the first two weeks, one roleplay per new play, weekly nudges with a list for each manager, and a CRO report at days 30, 60 and 90. The table shows when each part runs.
+The plan has four parts: a short certification in the first two weeks, one practice roleplay for each new talk track, weekly nudges with a list for each manager, and a CRO report at days 30, 60 and 90. The table shows when each part runs.
 
 | Window | What happens | Owner | Evidence produced |
 |---|---|---|---|
 | Weeks -4 to 0 | Agree the three behaviors the kickoff must change. Build the certification and roleplays. Pull a baseline from recorded calls or manager observation. | Enablement, CRO | Baseline for behavior and stage conversion |
 | Kickoff week | CRO announces the certification on stage. Certification opens on the last day of the event. | CRO, enablement | Launch message sent |
 | Days 1–14 | Every rep completes the certification on the core message. Nudges on days 3, 7 and 10. Manager lists every Monday. | Enablement, managers | Certification rate and scores |
-| Weeks 3–6 | One scored roleplay per new play, one play a week. Managers use the same scorecard in one-to-ones. | Managers, enablement | Practice attempts and scores per play |
+| Weeks 3–6 | One scored roleplay for each new talk track, one a week. Managers use the same scorecard in one-to-ones. | Managers, enablement | Practice attempts and scores per play |
 | Day 30 | First CRO report: activity and practice. | Head of enablement | One-page report |
 | Weeks 5–8 | Managers coach one live deal per rep using the new plays. Enablement checks a sample of recorded calls. | Managers, enablement | Coaching coverage, call evidence |
 | Day 60 | Second CRO report: adds behavior on calls. | Head of enablement | One-page report |
@@ -50,11 +50,11 @@ The plan has four parts: a short certification in the first two weeks, one rolep
 
 Test the situation, not the knowledge. A good kickoff certification asks the rep to deliver the core message to a realistic buyer: a recorded two-minute opening, or a short roleplay where the buyer pushes back once. Score it from 0 to 100 on three behaviors, with a pass line at 70. A quiz about the new messaging framework tells you who can recognize the right answer. It does not tell you who will say it to a CFO. See the [glossary entry on certification](/glossary/#certification) for the difference.
 
-### One roleplay per new play
+### One practice roleplay for each new talk track
 
 If the kickoff introduced three plays, build three roleplays, and release one a week. Each roleplay uses the same three-behavior scorecard that managers use when they listen to calls. One shared scorecard is what turns practice into coaching: the rep, the roleplay tool and the manager are all grading the same thing.
 
-### Nudges and manager lists
+### Chasing reps who have not started, and telling their managers
 
 Send reps who have not started a short nudge on days 3, 7 and 10, from their sales leader rather than from "Enablement". Send each manager a list every Monday: who has not started, who failed, who scored highest. If completion is below 80% at day 14, escalate to the second-line manager. Most completion problems are manager problems, and a manager who sees a named list acts faster than one who sees a percentage.
 

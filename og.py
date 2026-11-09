@@ -6,7 +6,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 AVENIR = "/System/Library/Fonts/Avenir Next.ttc"
 MENLO = "/System/Library/Fonts/Menlo.ttc"
-COBALT, COBALT_DEEP, CORAL, PAPER, NEWS, INK, WHITE, SOFT = "#1530FF", "#0D1FB8", "#FF5A5F", "#E4E1DA", "#9C9890", "#0B0D17", "#FFFFFF", "#D6DBFF"
+COBALT, COBALT_DEEP, CORAL, PAPER, NEWS, INK, WHITE, SOFT = "#2E3B96", "#1B2359", "#FF5A5F", "#E4E1DA", "#9C9890", "#0B0D17", "#FFFFFF", "#C8CDEE"
 
 
 def f(path, size, index=0):
@@ -70,13 +70,13 @@ def logo(path, size):
 def build_all(out: Path, site, docs):
     (out / "og").mkdir(exist_ok=True)
     (out / "assets").mkdir(exist_ok=True)
-    og_image(out / "og" / "default.png", "Your enablement strategy, built and run.", "Sales enablement · built and run")
+    og_image(out / "og" / "default.png", "Your team sets the strategy. We do the building and running.", "Sales enablement · built and run for you")
     for doc in docs:
         og_image(out / "og" / f"{doc['slug']}.png", doc["title"], doc.get("category", "Guide"))
     for s in (512, 180, 32):
         logo(out / "assets" / f"logo-{s}.png", s)
     Image.open(out / "assets" / "logo-32.png").save(out / "favicon.ico", sizes=[(32, 32)])
     (out / "favicon.svg").write_text(
-        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#1530FF"/>'
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="10" fill="#2E3B96"/>'
         '<text x="29" y="43" font-family="Archivo,Arial,sans-serif" font-style="italic" font-weight="900" font-size="30" fill="#fff" text-anchor="middle">EW</text>'
         '<path d="M48 10 L38 54" stroke="#FF5A5F" stroke-width="4" stroke-linecap="round"/></svg>')

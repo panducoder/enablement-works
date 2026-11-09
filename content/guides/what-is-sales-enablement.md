@@ -1,5 +1,6 @@
 ---
 title: "What is sales enablement? A plain definition for 2026"
+card_line: "Sales enablement decides what sellers need, builds it, and proves behavior changed."
 slug: what-is-sales-enablement
 description: "What is sales enablement? A plain 2026 definition: what the function owns, who it reports to, how it differs from revenue enablement and how AI changed it."
 answer: "Sales enablement is the function that prepares sellers for better buyer conversations. It decides what the field needs, then provides content, training, practice, onboarding, coaching support and tools, and measures whether sales behavior and results changed. It usually reports to the sales leader who owns quota and works with marketing, RevOps and sales managers."
@@ -20,7 +21,7 @@ key_takeaways:
   - "The function owns six areas: content, training and certification, coaching support, onboarding, enablement tools and measurement."
   - "Enablement works best when it reports to the leader who owns the number, usually the CRO or head of sales."
   - "AI made enablement assets cheap; it did not make deciding, launching, reinforcing and measuring them cheap."
-  - "Strategy is the scarce part of enablement; production and operations can be done by others to the enablement leader's standard."
+  - "Strategy is the scarce part of enablement; production and operations can be done by others to the head of enablement's standard."
 faqs:
   - q: "Is sales enablement part of marketing or sales?"
     a: "In most B2B companies it sits in sales, because its job is to change seller behavior and its results show up in sales numbers. Marketing remains a key partner: product marketing usually owns messaging and positioning, and enablement turns that messaging into talk tracks, practice and certification."
@@ -46,7 +47,7 @@ sources:
 related: [sales-enablement-vs-sales-training, sales-enablement-metrics, sales-enablement-team-size, ai-in-sales-enablement]
 ---
 
-Sales enablement is one of those terms that everyone in a revenue team uses and few define the same way. Some people mean a content library. Some mean training. Some mean a platform they bought. This page gives a plain definition, what the function owns, where it reports, and what changed when AI arrived.
+Sales enablement is the function that prepares sellers for better buyer conversations: it decides what sellers need, builds it, and proves behavior changed. The term gets used loosely. Some people mean a content library, some mean training, some mean a platform they bought. This page gives a plain definition, what the function owns, where it reports, and what changed when AI arrived.
 
 ## What is sales enablement, in one sentence?
 

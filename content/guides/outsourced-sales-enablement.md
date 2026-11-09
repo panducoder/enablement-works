@@ -16,7 +16,7 @@ category: "Capacity and ROI"
 published: 2026-11-06
 updated: 2026-11-06
 key_takeaways:
-  - "Strategy is the scarce part of enablement; production and operations can be done by others to the enablement leader's standard."
+  - "Strategy is the scarce part of enablement; production and operations can be done by others to the head of enablement's standard."
   - "Keep the decide, approve and present work in-house; hand off the build, load, launch, chase and compile work."
   - "Marketing already works this way: an ANA survey found 82% of members run an in-house agency and 92% also use external agencies."
   - "Judge a partner on whether it works in your tools and methodology, reviews quality before you see it, and measures beyond completion."
@@ -33,7 +33,7 @@ faqs:
   - q: "Will reps know the content was built by an outside team?"
     a: "They should not need to. Programs launch under your sales leader's name, in your tools, in your brand and methodology. What reps notice is whether the content is accurate and relevant, which depends on your approval process more than on who built it."
   - q: "What is a fractional head of enablement?"
-    a: "A fractional head of enablement is an experienced enablement leader who works part-time for several companies, usually setting strategy and building the first programs. It suits companies too small for a full-time leader. It is the opposite of a production partner: it outsources strategy rather than production."
+    a: "A fractional head of enablement is an experienced enablement professional who works part-time for several companies, usually setting strategy and building the first programs. It suits companies too small for a full-time leader. It is the opposite of a production partner: it outsources strategy rather than production."
 sources:
   - title: "ANA: In-house agencies no longer a trend, they're here to stay (The Continued Rise of the In-House Agency, 2023 edition)"
     url: "https://ana.net/content/show/id/79185"
@@ -44,7 +44,7 @@ sources:
 related: [sales-enablement-team-size, sales-enablement-roadmap, what-is-sales-enablement, sales-enablement-roi]
 ---
 
-Outsourcing sales enablement does not mean handing your sales strategy to an outside firm. Done well, it means the reverse: your enablement leader keeps the judgment work and stops spending it on production. This guide sets out what to keep, what to hand off, how to choose a partner, which contracts work and what can go wrong.
+Keep the strategy in-house and hand off the production and operations. Outsourcing sales enablement does not mean handing your sales strategy to an outside firm. Done well, it means the reverse: your head of enablement keeps the judgment work and stops spending it on production. This guide sets out what to keep, what to hand off, how to choose a partner, which contracts work and what can go wrong.
 
 ## What is outsourced sales enablement?
 
@@ -55,7 +55,7 @@ There are five common forms:
 - **Sales training firms** bring their own methodology and deliver workshops.
 - **Content agencies** design decks, videos and battlecards to a brief.
 - **Freelancers and contractors** add hours for a specific project.
-- **Fractional enablement leaders** provide part-time strategy.
+- **Fractional heads of enablement** provide part-time strategy.
 - **Production and operations partners** build, launch and run programs in your tools, under your strategy.
 
 This guide focuses on the last form, because it addresses the most common gap: the hours between a good plan and a finished, adopted program.
@@ -80,7 +80,7 @@ Keep the work that needs your company's judgment and authority. Hand off the wor
 | Choosing three priority behaviors with the CRO | Yes | | Needs authority and access to sales leadership |
 | Approving briefs, claims and final assets | Yes | | Accuracy and compliance are your accountability |
 | Relationships with front-line managers | Yes | | Reinforcement depends on trust |
-| Presenting results to the CRO | Yes | | The enablement leader should own the story |
+| Presenting results to the CRO | Yes | | The head of enablement should own the story |
 | Writing, designing and recording assets | | Yes | Skilled, but repeatable to a standard |
 | Building modules, roleplays and certifications in your tools | | Yes | Hours-heavy and tool-specific |
 | Launching programs, nudging reps, manager lists | | Yes | Routine but time-critical |
@@ -119,7 +119,7 @@ Five contract models are common. The right one depends on whether your need is a
 | Subscription with production menu | Monthly fee for a defined volume of assets and a cap on work in progress | Continuous program flow | Needs a clear menu and a visible usage log |
 | Outcome-linked fee | Part of the fee depends on agreed results | Mature measurement | Disputes over attribution |
 
-As one example of the subscription model, Enablement Works starts with a three-week [Diagnostic](/glossary/#enablement-diagnostic) and then runs a 12-month subscription with a fixed production menu, a cap on briefs in production at once, and a monthly report to the CRO.
+As one example of the subscription model, Enablement Works starts with a three-week [Diagnostic](/glossary/#enablement-diagnostic) and then runs a 12-month subscription with a fixed production menu, a cap on projects in progress at a time, and a monthly report to the CRO.
 
 ## Example: what changes when production moves out
 

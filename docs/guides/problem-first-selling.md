@@ -1,4 +1,4 @@
-# Problem-first selling: what buyers still need from sellers when AI handles the information
+# What buyers still need from reps when AI answers the product questions
 
 > Problem-first selling means opening with the buyer's problem, in their words and with their number, before showing your product. When AI handles product information, buyers still need sellers for six jobs: name the problem, put a cost on it, bring one insight they lacked, build consensus, de-risk the plan, and help them justify it internally.
 
@@ -12,7 +12,7 @@ Source: https://enablement.works/guides/problem-first-selling/ · Updated 2026-1
 - Gartner found 73% of B2B buyers actively avoid suppliers who send irrelevant outreach; default AI-written email is a fast way to become irrelevant.
 - Build lookalike target lists from why customers changed, not from their firmographic profile.
 
-A buyer can now ask an AI assistant to compare five vendors, summarize their reviews and draft questions for the demo. The product facts that sellers used to carry are a prompt away. So what do buyers still need from a seller? The answer is help with their problem, not more about your catalog. This guide sets out the six jobs that remain, shows what changes in a first meeting, and gives a worked example.
+When AI answers the product questions, buyers still need a rep for one thing: help with their problem. A buyer can now ask an AI assistant to compare five vendors, summarize their reviews and draft questions for the demo. The product facts that sellers used to carry are a prompt away. This guide sets out the six jobs that remain for the rep, a way of selling we call problem-first selling, shows what changes in a first meeting, and gives a worked example.
 
 ## What do buyers still need from sellers when AI handles the information?
 

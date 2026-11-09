@@ -46,7 +46,7 @@ sources:
 related: [sales-enablement-team-size, sales-kickoff-follow-up, continuous-sales-training, sales-enablement-metrics]
 ---
 
-Most enablement roadmaps are lists of good ideas with dates attached. They fail in the same way: the ideas outnumber the hours, the follow-up is cut first, and by the third quarter the plan is a record of what slipped. This guide builds the roadmap the other way round, starting from capacity and three agreed behaviors.
+A 12-month sales enablement roadmap works when it starts from capacity, not ideas. Most enablement roadmaps are lists of good ideas with dates attached. They fail the same way: the ideas outnumber the hours, the follow-up is cut first, and by the third quarter the plan is a record of what slipped. This guide builds the roadmap the other way round, from capacity and three agreed behaviors.
 
 ## What is a sales enablement roadmap?
 

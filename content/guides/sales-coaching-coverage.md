@@ -46,7 +46,7 @@ sources:
 related: [sales-manager-reinforcement, sales-skills-scorecard, enablement-report-for-cro, sales-kickoff-follow-up]
 ---
 
-Ask a CRO one question: in the last 30 days, what share of your reps had at least one documented coaching conversation with their manager, based on a real call or a roleplay? Most cannot answer it. That number is coaching coverage, and it tells you more about whether enablement will stick than any completion rate. This guide defines it, gives the formula and target ranges, and shows the three changes that make it measurable and higher.
+Coaching coverage is the share of your reps who had a documented coaching conversation with their manager in the last 30 days, and most CROs cannot say what it is. Ask a CRO: in the last 30 days, what share of your reps had at least one documented coaching conversation with their manager, based on a real call or a roleplay? Most cannot answer. That number tells you more about whether enablement will stick than any completion rate. This guide gives the formula and target ranges, and shows the three changes that make it measurable and higher.
 
 ## What is coaching coverage?
 

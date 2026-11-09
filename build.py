@@ -25,15 +25,15 @@ STATIC = ROOT / "static"
 SITE = {
     "url": "https://enablement.works",
     "name": "Enablement Works",
-    "tagline": "The production and operations engine for sales enablement",
+    "tagline": "The team that builds and runs your sales enablement programs",
     "email": "hello@enablement.works",
-    "description": "Enablement Works is the production and operations engine for B2B sales enablement teams. Your team sets the strategy. We build the content, roleplays and programs in your tools, run them, drive completion and report results to your CRO every month.",
+    "description": "Enablement Works builds and runs sales enablement programs for B2B sales teams of 100 to 1,000 reps. Your head of enablement sets the strategy. We build the training, roleplays and launch kits in your tools, chase reps who haven't finished, and send your CRO one page a month on what changed.",
     "indexnow_key": "8f3c1e7a52b94d06a1e2c9f4b7d05e63",
     "today": "2026-11-06",
     # Cookie-free Cloudflare Web Analytics. Paste the site token here to turn it on; the privacy page updates itself.
     "cf_beacon_token": "",
 }
-CATEGORY_ORDER = ["Fundamentals", "Measurement", "Capacity and ROI", "Programs", "Coaching", "AI and agents", "Buyer-first selling"]
+CATEGORY_ORDER = ["Fundamentals", "Measurement", "Capacity and ROI", "Programs", "Coaching", "AI and agents", "Problem-first selling"]
 CATEGORY_SLUG = {c: re.sub(r"[^a-z0-9]+", "-", c.lower()).strip("-") for c in CATEGORY_ORDER}
 FEATURED = ["what-is-sales-enablement", "sales-enablement-metrics", "sales-enablement-team-size", "sales-kickoff-follow-up", "ai-roleplay-sales-training", "outsourced-sales-enablement"]
 
@@ -55,7 +55,7 @@ def md_to_html(body):
                            extension_configs={"toc": {"permalink": False, "toc_depth": "2-3"}})
     out = md.convert(body)
     out = out.replace("<table>", '<div class="table-wrap"><table>').replace("</table>", "</table></div>")
-    out = re.sub(r'<a href="(https?://(?!enablement\.works)[^"]+)"', r'<a href="\1" rel="noopener">', out)
+    out = re.sub(r'<a href="(https?://(?!enablement\.works)[^"]+)"', r'<a href="\1" rel="noopener"', out)
     toc = [(t["id"], t["name"]) for t in md.toc_tokens]
     return out, toc
 
@@ -122,7 +122,7 @@ def crumbs_html(trail):
     return f'<nav class="case__crumbs" aria-label="Breadcrumb"><ol>{items}</ol></nav>'
 
 
-ROLE_NAMES = {"cro": "CROs", "enablement": "Enablement leaders", "manager": "Sales managers", "revops": "RevOps"}
+ROLE_NAMES = {"cro": "CROs", "enablement": "Heads of enablement", "manager": "Sales managers", "revops": "RevOps"}
 ROLE_TAG = {"cro": "CRO", "enablement": "Enablement", "manager": "Managers", "revops": "RevOps"}
 ROLES = {
     "what-is-sales-enablement": ["cro", "enablement", "manager", "revops"],
@@ -153,8 +153,8 @@ ROLES = {
 VIDEO_META = json.loads((ROOT / "video" / "video-meta.json").read_text()) if (ROOT / "video" / "video-meta.json").exists() else {}
 VIDEOS = {  # guide slug -> video
     "sales-enablement-team-size": {"name": "team-size", "title": "How many enablement people does your plan need?", "desc": "The 1:25 to 50 rule of thumb for sizing a sales enablement team, and what the gap looks like when the plan outgrows the team."},
-    "sales-enablement-metrics": {"name": "four-levels", "title": "The four levels of evidence a CRO will fund", "desc": "Activity, practice, behavior and outcome: the four levels of sales enablement evidence, and how to set a baseline."},
-    "sales-kickoff-follow-up": {"name": "kickoff-90-days", "title": "What the 90 days after a sales kickoff need", "desc": "Certification, roleplays, nudges and a day 30/60/90 report: the plan for the 90 days after a sales kickoff."},
+    "sales-enablement-metrics": {"name": "four-levels", "title": "Most reports stop at activity.", "desc": "Proof in 4 steps: did reps finish, can they do it, do they do it on calls, did the numbers move. And how to set a baseline."},
+    "sales-kickoff-follow-up": {"name": "kickoff-90-days", "title": "Every January: the kickoff. Then what?", "desc": "Certification, practice roleplays, chasing reps who haven't finished and a day 30/60/90 report: the plan for the 90 days after a sales kickoff."},
 }
 
 
@@ -185,6 +185,13 @@ WORDMARK = ('<span class="wordmark">Enablement<svg class="wordmark__slash" viewB
             '<path d="M10 2 L2 18"/></svg>Works</span>')
 
 
+def short_title(t, d=None):
+    """Front matter short_title if set, else the title up to its first ': ' or '? ' (keeps the ?), so ratios like 1:25 survive."""
+    if d and d.get("short_title"):
+        return d["short_title"]
+    return re.sub(r"(\?) .*|: .*", r"\1", t)
+
+
 def page(path, title, description, main, graph, og_image="/og/default.png", og_type="website", current="", extra_head="", tone="light"):
     url = SITE["url"] + path
     cur = ' aria-current="page"'
@@ -208,21 +215,21 @@ def page(path, title, description, main, graph, og_image="/og/default.png", og_t
 <meta property="og:image" content="{SITE['url']}{og_image}">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#1530FF">
+<meta name="theme-color" content="#0a0b10">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/logo-180.png">
 <link rel="alternate" type="application/atom+xml" title="Enablement Works guides" href="/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,800;1,900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=5">
+<link rel="stylesheet" href="/assets/site.css?v=7">
 {extra_head}{analytics_tag()}<script type="application/ld+json">{ld}</script>
 </head>
 <body>
 <a class="skiplink" href="#main">Skip to content</a>
 <header class="sitenav" data-tone="{tone}">
   <a class="sitenav__home" href="/" aria-label="Enablement Works, home">{WORDMARK}</a>
-  <nav class="sitenav__links" aria-label="Main">{nav}<a class="sitenav__cta" href="/#capacity-check"><span class="long">Capacity Check</span><span class="short">Book a call</span></a></nav>
+  <nav class="sitenav__links" aria-label="Main">{nav}<a class="sitenav__cta" href="/#capacity-check" aria-label="Book a free Capacity Check"><span class="long" aria-hidden="true">Book a Capacity Check</span><span class="short" aria-hidden="true">Book a call</span></a></nav>
 </header>
 <main id="main">
 {main}
@@ -248,7 +255,7 @@ def footer():
     return f"""<footer class="sitefooter">
   {ticker}
   <div class="sitefooter__inner">
-    <div>{WORDMARK.replace('class="wordmark"', 'class="wordmark" style="font-size:26px"')}<p class="sitefooter__line">{esc(SITE['tagline'])}. Your team sets the strategy. We build, run and report.</p><p class="sitefooter__line"><a href="mailto:{SITE['email']}">{SITE['email']}</a></p></div>
+    <div>{WORDMARK.replace('class="wordmark"', 'class="wordmark" style="font-size:26px"')}<p class="sitefooter__line">{esc(SITE['tagline'])}. You keep the strategy. We take the hours: building, launching, chasing and reporting.</p><p class="sitefooter__line"><a href="mailto:{SITE['email']}">{SITE['email']}</a></p></div>
     <div><h2>Guides</h2><ul class="sitefooter__nav">{g}<li><a href="/guides/">All guides →</a></li></ul></div>
     <div><h2>Resources</h2><ul class="sitefooter__nav"><li><a href="/tools/enablement-capacity-calculator/">Capacity calculator</a></li><li><a href="/tools/cost-per-active-user-calculator/">Cost per active user</a></li><li><a href="/sales-enablement-statistics/">Statistics</a></li><li><a href="/glossary/">Glossary</a></li><li><a href="/faq/">FAQ</a></li></ul></div>
     <div><h2>Company</h2><ul class="sitefooter__nav"><li><a href="/about/">About</a></li><li><a href="/#offer">The offer</a></li><li><a href="/#capacity-check">Capacity Check</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/feed.xml">RSS</a> · <a href="/llms.txt">llms.txt</a></li></ul></div>
@@ -270,7 +277,6 @@ def row(d, rank, by_rank=True):
     roles = roles_of(d)
     tags = "".join(f'<span class="tag tag--role">{ROLE_TAG[r]}</span>' for r in roles[:2])
     tags += f'<span class="tag tag--topic">{esc(d.get("category", "Guide"))}</span>'
-    chips = "".join(f"<li>{esc(q)}</li>" for q in ([d.get("primary_query")] + (d.get("related_queries") or [])[:1]) if q)
     cat = CATEGORY_SLUG.get(d.get("category", ""), "other")
     hay = " ".join([d["title"], d.get("description", ""), d.get("primary_query", "")] + (d.get("related_queries") or [])).lower()
     return (f'<li class="shiftrow" data-topic="{cat}" data-roles="{" ".join(roles)}" data-format="{ {"page": "reference", "tool": "tool"}.get(d["kind"], "guide") }" '
@@ -278,8 +284,17 @@ def row(d, rank, by_rank=True):
             f'<span class="shiftrow__rank">{rank:02d}</span>'
             f'<a class="shiftrow__thumb" href="{d["path"]}" tabindex="-1" aria-hidden="true"><img src="/og/{d["slug"]}.png" alt="" loading="lazy" width="1200" height="630"></a>'
             f'<div class="shiftrow__main"><a class="shiftrow__title" href="{d["path"]}">{esc(d["title"])}</a>'
-            f'<p class="shiftrow__desc">{esc(d.get("description", ""))}</p><div class="shiftrow__tags">{tags}</div></div>'
-            f'<ul class="stackchips">{chips}</ul><span class="shiftrow__x">{d["minutes"]} min</span></li>')
+            f'<p class="shiftrow__desc">{esc(card_line(d))}</p><div class="shiftrow__tags">{tags}</div></div>'
+            f'<span class="shiftrow__x">{d["minutes"]}-min {"tool" if d["kind"] == "tool" else "read"}</span></li>')
+
+
+def card_line(d):
+    """One line under a title on the board: the front matter card_line, else the first sentence of the short answer."""
+    if d.get("card_line"):
+        return d["card_line"]
+    a = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", d.get("answer") or "")
+    m = re.match(r"(.+?[.!?])(\s|$)", a)
+    return m.group(1) if m else d.get("description", "")
 
 
 def card(d):
@@ -315,7 +330,7 @@ def render_doc(d, by_slug, crumbs):
     from urllib.parse import quote
     url = SITE["url"] + d["path"]
     toc = "".join(f'<li><a href="#{i}">{esc(n)}</a></li>' for i, n in d["toc"])
-    takeaways = "".join(f"<li>{inline_md(t)}</li>" for t in d.get("key_takeaways") or [])
+    takeaways = "".join(f"<li>{inline_md(t)}</li>" for t in (d.get("key_takeaways") or [])[:3])
     srcs = [s for s in d.get("sources") or [] if s.get("url")]
     sources = "".join(f'<li><a href="{esc(s.get("url"))}" rel="noopener">{esc(s.get("title"))}</a></li>' for s in srcs)
     related = [by_slug[s] for s in d.get("related") or [] if s in by_slug][:4]
@@ -334,6 +349,7 @@ def render_doc(d, by_slug, crumbs):
     <h1 class="case__title">{esc(d['title'])}</h1>
     <p class="case__byline"><span>Updated <time datetime="{d['updated']}">{fmt_date(d['updated'])}</time></span><span>{d['minutes']} min read</span><span>{len(srcs)} sources</span><span>Enablement Works editorial team</span></p>
   </header>
+  {f'<section class="answer-band" aria-labelledby="answer-h"><h2 class="answer-band__title" id="answer-h">The short answer</h2><p class="answer-band__text" id="short-answer">{inline_md(answer)}</p><button type="button" class="answer-band__copy" data-copy="short-answer">Copy the answer</button></section>' if answer else ''}
   <div class="case__grid">
     <div class="case__main">
       {f'<section class="takeaways"><h2>Key takeaways</h2><ul class="ticklist">{takeaways}</ul></section>' if takeaways else ''}
@@ -343,10 +359,9 @@ def render_doc(d, by_slug, crumbs):
       {f'<section class="sources"><h2>Sources</h2><ol>{sources}</ol></section>' if sources else ''}
       <section class="share" aria-labelledby="share-h"><h2 class="share__title" id="share-h">Share this guide</h2>
         <div class="share__row"><button type="button" data-copy="url">Copy link</button><a href="https://www.linkedin.com/sharing/share-offsite/?url={q}" rel="noopener" target="_blank">LinkedIn</a><a href="https://x.com/intent/post?url={q}&amp;text={t}" rel="noopener" target="_blank">X</a><a href="mailto:?subject={t}&amp;body={q}">Email</a><a href="{d['path'].rstrip('/')}.md">Markdown</a></div></section>
-      <aside class="cta-cobalt"><h2>How much enablement work does your plan need?</h2><p>The Capacity Check takes 20 minutes with your CRO and head of enablement. You get a scored summary and a capacity estimate the next day. Free.</p><a class="btn-block" href="/#capacity-check">Book a Capacity Check</a></aside>
+      {guide_cta(d, related)}
     </div>
     <aside class="case__side">
-      {f'<section class="move" aria-labelledby="answer-h"><h2 class="move__title" id="answer-h">The short answer</h2><p class="move__text" id="short-answer">{inline_md(answer)}</p><button type="button" class="slab" data-copy="short-answer">Copy the answer</button><p class="move__hint">Quote it with a link to this page.</p></section>' if answer else ''}
       <dl class="specs"><div><dt>Updated</dt><dd>{fmt_date(d['updated'])}</dd></div><div><dt>Read</dt><dd>{d['minutes']} min</dd></div><div><dt>Topic</dt><dd>{esc(d.get('category', 'Guide'))}</dd></div><div><dt>Sources</dt><dd>{len(srcs)} linked</dd></div></dl>
       {f'<nav class="toc" aria-label="On this page"><h2>On this page</h2><ol>{toc}</ol></nav>' if toc else ''}
     </aside>
@@ -373,6 +388,29 @@ def render_doc(d, by_slug, crumbs):
     extra += f'<meta property="article:published_time" content="{d["published"]}"><meta property="article:modified_time" content="{d["updated"]}">\n'
     return page(d["path"], seo_title(d["title"]), d.get("description", ""), main, graph, og_image=f"/og/{d['slug']}.png", og_type="article",
                 current="/guides/" if d["kind"] == "guide" else d["path"], extra_head=extra, tone="light")
+
+
+CAPACITY_GUIDES = {"sales-enablement-team-size", "sales-enablement-roadmap", "outsourced-sales-enablement", "sales-enablement-roi",
+                   "sales-kickoff-follow-up", "sales-onboarding-program", "what-is-sales-enablement", "sales-enablement-vs-sales-training"}
+CPAU_GUIDES = {"cost-per-active-user", "ai-in-sales-enablement"}
+
+
+def guide_cta(d, related):
+    """One primary call to action per guide: the calculator that fits it, else the next guide."""
+    if d["slug"] in CAPACITY_GUIDES:
+        h, p, href, b = ("How many enablement people does your plan need?",
+                         "Enter your reps, hires, launches and kickoffs. See the hours your plan needs and the gap against your team. Free, about 3 minutes.",
+                         "/tools/enablement-capacity-calculator/", "Run your numbers in the capacity calculator")
+    elif d["slug"] in CPAU_GUIDES:
+        h, p, href, b = ("What does each active user really cost?",
+                         "Enter the cost, seats and active reps for each tool. See the real price per rep who uses it, and what idle seats cost you.",
+                         "/tools/cost-per-active-user-calculator/", "Run the cost per active user calculator")
+    elif related:
+        r = related[0]
+        h, p, href, b = (f"Next: {short_title(r['title'], r)}", card_line(r), r["path"], "Read the next guide")
+    else:
+        return ""
+    return f'<aside class="cta-cobalt"><h2>{esc(h)}</h2><p>{esc(p)}</p><a class="btn-block" href="{href}">{esc(b)}</a></aside>'
 
 
 def seo_title(title):
@@ -426,8 +464,8 @@ def main():
     by_slug = {d["slug"]: d for d in guides + pages_}
     glossary = load_yaml("glossary.yaml")
     faqs = load_yaml("faq.yaml")
-    FOOTER_GUIDES[:] = [(s, by_slug[s]["title"].split(":")[0]) for s in FEATURED if s in by_slug][:5]
-    TICKER[:] = [(d["path"], f'{d["minutes"]} min', d["title"].split(":")[0]) for d in guides]
+    FOOTER_GUIDES[:] = [(s, short_title(by_slug[s]["title"], by_slug[s])) for s in FEATURED if s in by_slug][:5]
+    TICKER[:] = [(d["path"], f'{d["minutes"]} min', short_title(d["title"], d)) for d in guides]
 
     ctx = dict(SITE=SITE, page=page, card=card, esc=esc, crumbs_html=crumbs_html, crumbs_node=crumbs_node, faq_html=faq_html,
                faq_node=faq_node, inline_md=inline_md, ORG_ID=ORG_ID, WEB_ID=WEB_ID, by_slug=by_slug, guides=guides,
@@ -436,10 +474,10 @@ def main():
     write("/", home_page(ctx), priority=1.0)
     write("/guides/", guides_hub(ctx), priority=0.9)
     for d in guides:
-        write(d["path"], render_doc(d, by_slug, [("/", "Home"), ("/guides/", "Guides"), (d["path"], d["title"].split(":")[0])]), d["updated"], 0.8)
+        write(d["path"], render_doc(d, by_slug, [("/", "Home"), ("/guides/", "Guides"), (d["path"], short_title(d["title"], d))]), d["updated"], 0.8)
         write(d["path"].rstrip("/") + ".md", doc_markdown(d), sitemap=False)
     for d in pages_:
-        write(d["path"], render_doc(d, by_slug, [("/", "Home"), (d["path"], d["title"].split(":")[0])]), d["updated"], 0.9)
+        write(d["path"], render_doc(d, by_slug, [("/", "Home"), (d["path"], short_title(d["title"], d))]), d["updated"], 0.9)
         write(d["path"].rstrip("/") + ".md", doc_markdown(d), sitemap=False)
     for path, html_ in tools_pages(ctx):
         write(path, html_, priority=0.8)
@@ -473,10 +511,10 @@ def videos_page(by_slug):
     graph = [crumbs_node(trail), {"@type": "CollectionPage", "@id": url, "url": url, "name": "Sales enablement videos", "isPartOf": {"@id": WEB_ID}}]
     graph += [video_node(slug, SITE["url"] + by_slug[slug]["path"]) for slug in VIDEOS if slug in by_slug]
     main = f'''<section class="board" aria-labelledby="v-h"><div class="wrap">
-<div class="board__head"><div><h1 class="board__title" id="v-h">Enablement in <span class="under-coral">under a minute.</span></h1><p class="board__sub">Short, captioned explainers. Each one goes with a full guide that has the formula, a worked example and its sources.</p></div></div>
+<div class="board__head"><div><h1 class="board__title" id="v-h">Three explainers, <span class="under-coral">one minute each.</span></h1><p class="board__sub">3 one-minute explainers and a 2½-minute overview, all captioned. Each explainer goes with a full guide that has the formula, a worked example and its sources.</p></div></div>
 <ol class="seats" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr))">{"".join(items)}</ol>
-<a class="cta-banner" href="/#video">Watch the 2-minute Enablement Works explainer</a></div></section>'''
-    return page("/videos/", "Sales enablement videos: short explainers", "Short, captioned sales enablement explainers: team size, the four levels of evidence and the 90 days after a sales kickoff.", main, graph, current="/videos/", tone="cobalt")
+<a class="cta-banner" href="/#video">Watch the 2½-minute Enablement Works overview</a></div></section>'''
+    return page("/videos/", "Sales enablement videos: short explainers", "Three one-minute, captioned sales enablement explainers: team size, what a CRO report should prove, and the 90 days after a sales kickoff. Plus a 2½-minute overview.", main, graph, current="/videos/", tone="cobalt")
 
 
 def video_sitemap(by_slug):
@@ -531,7 +569,7 @@ def site_files(guides, pages_, glossary, faqs):
         by_cat.setdefault(d.get("category", "Guides"), []).append(d)
     L = [f"# {SITE['name']}", "", f"> {SITE['description']}", "",
          "Enablement Works publishes practical, sourced guides on sales enablement: metrics, team sizing, ROI, onboarding, coaching, kickoff reinforcement, AI roleplay, AI agents and buying groups. Every guide opens with a direct answer. Quote freely with a link to the source page.", "",
-         "## Company", "", f"- [What we do]({SITE['url']}/): production and operations for sales enablement teams of B2B companies with 100 to 1,000 reps. Offers: a three-week Enablement Diagnostic and the Enablement Engine subscription. Free 20-minute Capacity Check.",
+         "## Company", "", f"- [What we do]({SITE['url']}/): we build and run sales enablement programs for B2B companies with 100 to 1,000 reps. Offers: a three-week Enablement Diagnostic and the Enablement Engine subscription. Free 20-minute Capacity Check.",
          f"- [About and editorial standards]({SITE['url']}/about/)", f"- Contact: {SITE['email']}", ""]
     for c in CATEGORY_ORDER:
         if c in by_cat:

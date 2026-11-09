@@ -44,7 +44,7 @@ sources:
 related: [sales-manager-reinforcement, sales-coaching-coverage, continuous-sales-training, enablement-pilot-design]
 ---
 
-Most sales organizations have bought, piloted or demoed an AI roleplay tool. The demos are convincing: a realistic buyer pushes back on price, the rep responds, the AI gives feedback. Then a common pattern follows. Usage peaks in launch week and falls away within a month. This guide explains the three conditions that decide whether AI roleplay pays back, how to run a pilot, and what to measure.
+AI roleplay pays back when reps practice often, every session is scored against a shared rubric, and managers ask about the scores. Most sales organizations have bought, piloted or demoed an AI roleplay tool, and the demos are convincing. Then a common pattern follows: usage peaks in launch week and falls away within a month. This guide explains the three conditions, how to run a pilot, and what to measure.
 
 ## What are the three conditions for AI roleplay payback?
 

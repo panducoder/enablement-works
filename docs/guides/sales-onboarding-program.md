@@ -12,7 +12,7 @@ Source: https://enablement.works/guides/sales-onboarding-program/ · Updated 202
 - Track time to first qualified meeting and time to first deal; module completion says little about ramp.
 - With fewer junior roles to learn in, scored simulations are how new reps get the repetitions that volume used to provide.
 
-Most sales onboarding programs start on day one with a laptop, a login list and a binder. The rep fills in forms about accounts the company already knows, and the manager is asked to build a plan from scratch in a busy week. The result is a slow first month and a long ramp. This guide shows what to set up before day one, gives a 30/60/90 ramp plan, and defines the metrics that show whether onboarding works.
+Sales onboarding should start before day one, with access, territory, accounts and a draft 30-day plan ready when the rep arrives. Most programs start on day one with a laptop, a login list and a binder. The rep fills in forms about accounts the company already knows, and the manager builds a plan from scratch in a busy week. The result is a slow first month and a long ramp. This guide shows what to set up before day one, gives a 30/60/90 ramp plan, and defines the metrics that show whether onboarding works.
 
 ## Why does sales onboarding take so long?
 

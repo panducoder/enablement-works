@@ -10,9 +10,9 @@ Source: https://enablement.works/guides/what-is-sales-enablement/ · Updated 202
 - The function owns six areas: content, training and certification, coaching support, onboarding, enablement tools and measurement.
 - Enablement works best when it reports to the leader who owns the number, usually the CRO or head of sales.
 - AI made enablement assets cheap; it did not make deciding, launching, reinforcing and measuring them cheap.
-- Strategy is the scarce part of enablement; production and operations can be done by others to the enablement leader's standard.
+- Strategy is the scarce part of enablement; production and operations can be done by others to the head of enablement's standard.
 
-Sales enablement is one of those terms that everyone in a revenue team uses and few define the same way. Some people mean a content library. Some mean training. Some mean a platform they bought. This page gives a plain definition, what the function owns, where it reports, and what changed when AI arrived.
+Sales enablement is the function that prepares sellers for better buyer conversations: it decides what sellers need, builds it, and proves behavior changed. The term gets used loosely. Some people mean a content library, some mean training, some mean a platform they bought. This page gives a plain definition, what the function owns, where it reports, and what changed when AI arrived.
 
 ## What is sales enablement, in one sentence?
 

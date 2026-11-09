@@ -27,7 +27,7 @@ import build as B  # noqa: E402
 OUT = ROOT / "static" / "shift"
 BASE = "/shift"
 URL = B.SITE["url"] + BASE
-VERSION = "1"
+VERSION = "2"
 esc = lambda s: html.escape(str(s), quote=True)  # noqa: E731
 
 FACETS = [
@@ -131,7 +131,7 @@ def landing(vs):
         ("The wave", "Forty-seven tabs before every call.", "Research, recaps, deal prep and forecast notes eat the hours sellers should spend with buyers. That clutter is the before.", "right", ""),
         ("The move", "One prompt changes the shape of the week.", "Every film shows the exact prompt, the tools behind it and the minutes it gave back, so nobody has to guess how it was done.", "left", ""),
         ("After", "Proof you can copy.", "Watch it, steal the prompt, and send it to your team. The link unfurls with the before and after already on it.", "right",
-         '<div class="film__actions"><a class="film-jump" href="#seam">Drag the seam yourself</a></div>'),
+         '<div class="film__actions"><a class="film-jump" href="#seam">Drag to compare before and after</a></div>'),
     ]
     arts = "".join(
         f'<article class="film__chapter" data-align="{al}" id="ch-{i+1}"><div class="film__copy">'
@@ -154,7 +154,7 @@ def landing(vs):
     seam_json = json.dumps([{"before": v["beforeText"], "after": v["afterText"], "href": vurl(v)} for v in cases]).replace("</", "<\\/")
     picks = "".join(f'<button type="button" aria-pressed="{"true" if i == 0 else "false"}">{esc(v["title"])}</button>' for i, v in enumerate(cases))
     seam = f"""<section class="ss ss--night" id="seam" aria-labelledby="seam-title">
-  <div class="ss__head"><h2 class="ss__title" id="seam-title">Drag the seam. Watch the week change.</h2>
+  <div class="ss__head"><h2 class="ss__title" id="seam-title">Drag to compare. Watch the week change.</h2>
   <p class="ss__lede">Every workflow in the library is framed the same way: what it cost before, what it costs now. Pick one and pull the divider.</p></div>
   <div class="seamblock">
     <div class="seam" data-seam>
@@ -384,8 +384,8 @@ def main():
     guides = B.load_docs("guides", "guide")
     pages_ = B.load_docs("pages", "page")
     by_slug = {d["slug"]: d for d in guides + pages_}
-    B.FOOTER_GUIDES[:] = [(s, by_slug[s]["title"].split(":")[0]) for s in B.FEATURED if s in by_slug][:5]
-    B.TICKER[:] = [(d["path"], f'{d["minutes"]} min', d["title"].split(":")[0]) for d in guides]
+    B.FOOTER_GUIDES[:] = [(s, B.short_title(by_slug[s]["title"], by_slug[s])) for s in B.FEATURED if s in by_slug][:5]
+    B.TICKER[:] = [(d["path"], f'{d["minutes"]} min', B.short_title(d["title"], d)) for d in guides]
 
     # Media (film/, media/, og/) lives only in static/shift/ and is never touched here.
     # Everything else under static/shift/ is generated and rewritten on each run.

@@ -12,7 +12,7 @@ Source: https://enablement.works/guides/ai-roleplay-sales-training/ · Updated 2
 - Manager reinforcement can be one question in the existing one-to-one: what did you score on this scenario, and what will you try next?
 - Judge a pilot on weekly active practice in week six and score change, not on launch-week logins.
 
-Most sales organizations have bought, piloted or demoed an AI roleplay tool. The demos are convincing: a realistic buyer pushes back on price, the rep responds, the AI gives feedback. Then a common pattern follows. Usage peaks in launch week and falls away within a month. This guide explains the three conditions that decide whether AI roleplay pays back, how to run a pilot, and what to measure.
+AI roleplay pays back when reps practice often, every session is scored against a shared rubric, and managers ask about the scores. Most sales organizations have bought, piloted or demoed an AI roleplay tool, and the demos are convincing. Then a common pattern follows: usage peaks in launch week and falls away within a month. This guide explains the three conditions, how to run a pilot, and what to measure.
 
 ## What are the three conditions for AI roleplay payback?
 

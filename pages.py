@@ -2,6 +2,10 @@
 import json
 import re
 
+
+def _short(t):
+    return re.sub(r"(\?) .*|: .*", r"\1", t)
+
 TRANSCRIPT = (
     "If you run sales enablement, you know this moment. The sales plan for next year lands, and it asks for more than last year: "
     "more hires, more launches, a kickoff, new talk tracks. Your team did not get bigger. So the work slips. Programs ship late. "
@@ -20,10 +24,10 @@ TRANSCRIPT = (
 MAILTO = "mailto:hello@enablement.works?subject=Capacity%20Check&body=Company%3A%20%0AQuota-carrying%20reps%3A%20%0AEnablement%20team%20size%3A%20%0APreferred%20times%3A%20"
 
 HOME_FAQS = [
-    {"q": "Are you replacing our enablement team?", "a": "No. Your enablement team sets the strategy, chooses the programs, approves every brief and presents the results to the CRO. We are the production and operations team behind them."},
+    {"q": "Are you replacing our enablement team?", "a": "No. Your head of enablement sets the strategy, chooses the programs, approves every project and presents the results to the CRO. We are the team that builds and runs the programs behind them."},
     {"q": "Which tools do you work in?", "a": "Yours. We work in depth in Mindtickle, Highspot, Seismic, Gong and Second Nature, and in most LMS platforms. We do not resell licenses, and in our first year we take no referral fees from any vendor, so our advice stays neutral."},
     {"q": "Do we need to record sales calls?", "a": "No. If you record calls, we can measure behaviors on real calls. If you do not, we measure with roleplay scores, certifications, manager observations and CRM data."},
-    {"q": "How do you decide how much work is included?", "a": "Your contract sets a monthly production volume from a fixed menu of assets, and a limit on how many briefs are in production at once. You see what is used and what is left at any time. Large items, such as a full onboarding program, can also be bought as a fixed-fee project."},
+    {"q": "How do you decide how much work is included?", "a": "Your contract sets a monthly production volume from a fixed menu of assets, and a limit on how many projects are in progress at a time. You see what is used and what is left at any time. Large items, such as a full onboarding program, can also be bought as a fixed-fee project."},
     {"q": "How do you keep the content right for our company?", "a": "We keep your methodology, personas, approved claims and scorecard in one client kit. Every asset is checked against it, approved by a senior reviewer, and then reviewed by your named approver in two consolidated rounds. Nothing goes live without your approval."},
     {"q": "How much of our time does it take?", "a": "In the first 30 days: about 3 to 4 hours of the CRO's time and 2 to 3 hours a week from the head of enablement. Managers and reps give 30 to 45 minutes each for interviews. After that, a 30-minute work review every one or two weeks and a 15-minute CRO report each month."},
     {"q": "How do you handle our data and AI?", "a": "We use AI models through enterprise agreements with zero data retention, and your data is never used to train a model. We sign a data protection agreement and share our sub-processor list. Sales behavior scores are for coaching only and are never used in performance reviews. You own all content and data and can export it at any time."},
@@ -44,26 +48,26 @@ TOOL_DOCS = [
 ]
 
 SEAM_CASES = [
-    {"id": "kickoff", "label": "Sales kickoff", "before_big": "Day 1.", "before": "A big event. Then nothing for 90 days.",
-     "after_big": "Day 90.", "after": "Certified in two weeks. A roleplay per play. A CRO report at day 30, 60 and 90.",
+    {"id": "kickoff", "label": "Sales kickoff", "before_big": "Kickoff day.", "before": "Big event. Then silence for 90 days.",
+     "after_big": "90 days later.", "after": "Every rep certified by week 2. One practice roleplay for each new talk track. Your CRO gets a report at days 30, 60 and 90.",
      "notes": ["SKO deck v9 FINAL (2)", "who owns follow-up??", "certification… later"], "tabs": "47 tabs open", "link": "/guides/sales-kickoff-follow-up/"},
     {"id": "onboarding", "label": "Onboarding", "before_big": "Shadow.", "before": "New reps ramp by shadowing whoever has time.",
      "after_big": "Ready.", "after": "Tools, plan and first calls set up before day one. Time to first deal tracked.",
      "notes": ["laptop arrives day 3", "ask Priya, she knows", "quota from week 1?"], "tabs": "12 onboarding docs", "link": "/guides/sales-onboarding-program/"},
-    {"id": "renewal", "label": "Tool renewal", "before_big": "Half-used.", "before": "Licences paid for every rep. Used by a few.",
-     "after_big": "Used.", "after": "Cost per active user known. Usage doubled before anyone talks about switching tools.",
+    {"id": "renewal", "label": "Tool renewal", "before_big": "Half-used.", "before": "Licenses paid for every rep. Used by a few.",
+     "after_big": "Used.", "after": "Cost per active user known. Goal: double active users before you talk about switching.",
      "notes": ["300 seats, 120 active", "renewal in 30 days", "nobody filled the LMS"], "tabs": "3 platforms, 0 owners", "link": "/guides/cost-per-active-user/"},
     {"id": "report", "label": "CRO report", "before_big": "94%?", "before": "Completion is up. The CRO asks what changed.",
-     "after_big": "4 levels.", "after": "Activity, practice, behavior and outcome, on one page, every month.",
+     "after_big": "4 steps.", "after": "Did they finish, can they do it, do they do it on calls, did the numbers move. One page, every month.",
      "notes": ["completion 94%!!", "logins up 12%", "is anyone selling differently?"], "tabs": "dashboard_final.xlsx", "link": "/guides/sales-enablement-metrics/"},
 ]
 
 METRICS = [
-    ("Enablement-to-rep ratio", "Is the team sized for the plan?", "quota-carrying reps ÷ enablement FTEs", "1 : 25–50", "/guides/sales-enablement-team-size/"),
-    ("Cost per active user", "What each tool really costs.", "annual licence ÷ reps active in last 30 days", "≥ 70% active", "/guides/cost-per-active-user/"),
+    ("Enablement-to-rep ratio", "Is the team sized for the plan?", "quota-carrying reps ÷ enablement people", "1 : 25–50", "/guides/sales-enablement-team-size/"),
+    ("Cost per active user", "What each tool really costs.", "annual license ÷ reps active in last 30 days", "≥ 70% active", "/guides/cost-per-active-user/"),
     ("Coaching coverage", "Do managers make it stick?", "reps coached on a real call or roleplay in 30 days ÷ active reps", "70–85%", "/guides/sales-coaching-coverage/"),
-    ("Enablement output per dollar", "Does spend reach the field?", "programs completed, practiced and used ÷ total enablement spend", "per quarter", "/guides/sales-enablement-roi/"),
-    ("Four levels of evidence", "What a CRO can fund.", "activity → practice → behavior → outcome, baseline first", "1 page / month", "/guides/sales-enablement-metrics/"),
+    ("What each enablement dollar delivers", "Does spend reach the field?", "programs completed, practiced and used ÷ total enablement spend", "up every quarter", "/guides/sales-enablement-roi/"),
+    ("Proof that behavior changed", "What a CRO can fund.", "activity → practice → behavior → outcome, baseline first", "1 page / month", "/guides/sales-enablement-metrics/"),
 ]
 
 SEAM_JS = r"""
@@ -100,10 +104,10 @@ def home_page(c):
                  "enablement": "Size the team, pick the programs, prove the impact and protect your hours for strategy.",
                  "manager": "Coach on real calls, reinforce one skill at a time, and keep new reps ramping.",
                  "revops": "Join the LMS to call data and the CRM, and measure tools by active use."}
-    seats = "".join(f'<li class="seat"><a class="seat__link" href="/guides/?role={r}"><span class="seat__count">{counts[r]:02d}</span><span class="seat__role">{esc(c["ROLE_NAMES"][r])}</span><span class="seat__copy">{esc(role_copy[r])}</span></a></li>' for r in c["ROLE_NAMES"])
+    seats = "".join(f'<li class="seat"><a class="seat__link" href="/guides/?role={r}"><span class="seat__role">{esc(c["ROLE_NAMES"][r])}</span><span class="seat__meta">{counts[r]} guides</span><span class="seat__copy">{esc(role_copy[r])}</span></a></li>' for r in c["ROLE_NAMES"])
     steps = [("01", "Diagnose", "Three weeks. What your plan needs, what your team can deliver, what your tools return. A 12-month roadmap."),
              ("02", "Build", "Microlearning, AI roleplays, talk tracks, launch kits, onboarding and certification, in your tools and methodology."),
-             ("03", "Run", "Launch with your sales leader, nudge reps in Slack or Teams, send managers who has not started, escalate."),
+             ("03", "Run", "Launch with your sales leader, chase reps who haven't finished in Slack or Teams, and tell their managers."),
              ("04", "Report", "One page to your CRO each month: activity, practice, behavior and outcomes.")]
     step_tiles = "".join(f'<li class="seat"><div class="seat__link"><span class="seat__count">{n}</span><span class="seat__role">{t}</span><span class="seat__copy">{esc(x)}</span></div></li>' for n, t, x in steps)
     featured = [c["by_slug"][s] for s in c["FEATURED"] if s in c["by_slug"]]
@@ -116,9 +120,9 @@ def home_page(c):
         "audience": {"@type": "BusinessAudience", "audienceType": "B2B sales organizations with 100 to 1,000 reps"},
         "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Enablement Works offers", "itemListElement": [
             {"@type": "Offer", "name": "Capacity Check", "price": "0", "priceCurrency": "USD", "description": "A free 20-minute session with your CRO and head of enablement. You get a scored summary and a capacity estimate the next day."},
-            {"@type": "Offer", "name": "Enablement Diagnostic", "price": "25000", "priceCurrency": "USD", "description": "Three weeks, fixed fee ($35,000 above 500 reps). Interviews, tool audit, content and behavior review, capacity model, 12-month roadmap and a readout to the CRO."},
-            {"@type": "Offer", "name": "Enablement Engine: Core", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "12500", "priceCurrency": "USD", "unitText": "MONTH"}, "description": "Production and program operations in two of your tools, three briefs in production at once, nudges, escalations, platform administration, quality review and a monthly CRO report."},
-            {"@type": "Offer", "name": "Enablement Engine: Scale", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "22000", "priceCurrency": "USD", "unitText": "MONTH"}, "description": "Everything in Core in up to four tools, six briefs at once, manager coaching packs, staggered launches, behavior measured on recorded calls and a weekly coaching card per rep."},
+            {"@type": "Offer", "name": "Enablement Diagnostic", "price": "25000", "priceCurrency": "USD", "description": "Three weeks. $25,000 fixed up to 500 reps, $35,000 above. Credited in full if you continue within 30 days. Interviews, tool audit, content and behavior review, capacity model, 12-month roadmap and a readout to the CRO."},
+            {"@type": "Offer", "name": "Enablement Engine: Core", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "12500", "priceCurrency": "USD", "unitText": "MONTH"}, "description": "For teams running two enablement tools. We build and run programs in two of your tools, 3 projects in progress at a time, chase reps who haven't finished and tell their managers, run platform administration and quality review, and send a monthly CRO report and a quarterly update on AI tools for your team."},
+            {"@type": "Offer", "name": "Enablement Engine: Scale", "priceSpecification": {"@type": "UnitPriceSpecification", "price": "22000", "priceCurrency": "USD", "unitText": "MONTH"}, "description": "For teams running three or four enablement tools. Everything in Core in up to four tools, 6 projects in progress at a time, manager coaching packs, staggered launches, a quarterly CRO review, behavior measured on recorded calls and a weekly coaching card per rep."},
         ]}}
     video = {"@type": "VideoObject", "@id": S["url"] + "/#explainer", "name": "Enablement Works in two and a half minutes",
              "description": "How Enablement Works builds and runs sales enablement programs for B2B sales teams: diagnose, build, run and report.",
@@ -126,18 +130,31 @@ def home_page(c):
              "duration": "PT2M35S", "contentUrl": S["url"] + "/media/enablement-works-explainer.mp4", "transcript": TRANSCRIPT,
              "publisher": {"@id": c["ORG_ID"]}}
     graph = [service, video, c["faq_node"](HOME_FAQS, url),
-             {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": "Enablement Works: your enablement strategy, built and run",
+             {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": "Enablement Works: your enablement team sets the strategy, we do the building and running",
               "isPartOf": {"@id": c["WEB_ID"]}, "about": {"@id": c["ORG_ID"]}, "primaryImageOfPage": S["url"] + "/og/default.png"}]
-    main = f"""<section class="hero" aria-labelledby="hero-h">
+    main = f"""<section class="hero hero--short" aria-labelledby="hero-h">
   <div class="wrap">
     <div class="hero__grid">
-      <h1 class="hero__title" id="hero-h">Your enablement strategy, <span class="after">built and run.</span></h1>
+      <h1 class="hero__title hero__title--long" id="hero-h">Your enablement team sets the strategy. <span class="after">We do the building and running.</span></h1>
       <div>
-        <p class="hero__lede">Enablement Works is the production and operations engine for sales enablement teams. Your team sets the strategy. We build the content, roleplays and programs in your tools, run them, drive completion and report the results to your CRO every month.</p>
-        <div class="hero__ctas"><a class="cta-enter" href="#capacity-check">Book a 20-minute Capacity Check <span class="cta-enter__arrow" aria-hidden="true">→</span></a><a class="cta-scroll" href="#seam">Drag the seam yourself</a></div>
-        <ul class="tags"><li>B2B teams, 100–1,000 reps</li><li>{len(c['guides'])} free guides</li><li>Free Capacity Check</li></ul>
+        <p class="hero__lede">For B2B sales teams of 100 to 1,000 reps. We build the training, roleplays and launch kits in your tools, chase completion, and send your CRO one page a month on what changed.</p>
+        <div class="hero__ctas"><a class="btn-block btn-block--coral" href="#capacity-check">Book a free 20-minute Capacity Check</a></div>
+        <ul class="tags"><li>{len(c['guides'])} free guides</li><li>2 free calculators</li></ul>
       </div>
     </div>
+  </div>
+</section>
+
+<section class="sec" id="how" aria-labelledby="how-h">
+  <div class="wrap">
+    <div class="sec__head"><h2 class="sec__title" id="how-h">The plan grew. The team did not.</h2><div class="sec__lede"><p>Every year the plan asks for more: onboarding, launches, a kickoff, certifications, new talk tracks. A team of one to four people cannot build all of it and also run it. So programs ship late, the kickoff gets no follow-up and the tools sit half-used.</p><p>AI made the asset the cheap part. The hours go into launching it, chasing completion and showing your CRO what changed.</p><p><strong>The problem is not the people. It is the hours.</strong> You keep the strategy. We take the hours: building, launching, chasing and reporting.</p></div></div>
+    <ol class="seats">{step_tiles}</ol>
+  </div>
+</section>
+
+<section class="sec sec--night" aria-labelledby="seam-h">
+  <div class="wrap">
+    <div class="sec__head"><h2 class="sec__title" id="seam-h">Before and after.</h2><p class="sec__lede">Drag to compare before and after. Pick a moment below to see a different one.</p></div>
     <div class="seamblock" id="seam">
       <div class="seam">
         <div class="seam__before">
@@ -147,7 +164,7 @@ def home_page(c):
         <div class="seam__after">
           <div class="seam__half seam__half--right"><span class="seam__tag seam__tag--after">After</span><div><p class="seam__big" data-k="after_big">{esc(k['after_big'])}</p><p class="seam__metric" data-k="after">{esc(k['after'])}</p></div></div>
         </div>
-        <input class="seam__range" type="range" min="4" max="96" value="50" aria-label="Move the line between before and after">
+        <input class="seam__range" type="range" min="4" max="96" value="50" aria-label="Drag to compare before and after">
         <span class="seam__line" aria-hidden="true"></span>
       </div>
       <div class="seamblock__foot"><div class="seamcases" role="group" aria-label="Pick a moment">{picks}</div><a class="btn-block seam-watch" href="{k['link']}">Read how it works</a></div>
@@ -157,16 +174,8 @@ def home_page(c):
 
 <section class="sec sec--cobalt" aria-labelledby="metrics-h">
   <div class="wrap">
-    <div class="sec__head"><h2 class="sec__title" id="metrics-h">Five numbers to put in front of your CRO.</h2><p class="sec__lede">Each has a formula, a target and a guide that shows how to measure it. The targets are our rules of thumb, and we say so wherever they appear.</p></div>
+    <div class="sec__head"><h2 class="sec__title" id="metrics-h">5 measures your CRO will actually read.</h2><p class="sec__lede">Each has a formula, a target and a guide that shows how to measure it. The targets are our rules of thumb, and we say so wherever they appear.</p></div>
     <ol class="ledger">{metrics}</ol>
-    <a class="cta-banner" href="/tools/enablement-capacity-calculator/">Run your own numbers in the capacity calculator</a>
-  </div>
-</section>
-
-<section class="sec" id="how" aria-labelledby="how-h">
-  <div class="wrap">
-    <div class="sec__head"><h2 class="sec__title" id="how-h">The plan grew. The team did not.</h2><div class="sec__lede"><p>Every year the plan asks for more: onboarding, launches, a kickoff, certifications, new talk tracks. A team of one to four people cannot build all of it and also run it. So programs ship late, the kickoff gets no follow-up and the tools sit half-used.</p><p><strong>The problem is not the people. It is the hours.</strong> So we take the hours.</p></div></div>
-    <ol class="seats">{step_tiles}</ol>
   </div>
 </section>
 
@@ -175,7 +184,7 @@ def home_page(c):
     <div>
       <span class="eyebrow">2 min 35 s · captions on</span>
       <h2 class="sec__title" id="video-h">What it looks like from the inside.</h2>
-      <ul class="ticklist"><li>Your enablement lead approves every brief.</li><li>A senior reviewer approves every asset before you see it.</li><li>Every month, one page to the CRO.</li></ul>
+      <ul class="ticklist"><li>Your head of enablement approves every project before work starts.</li><li>A senior reviewer approves every asset before you see it.</li><li>Every month, one page to the CRO.</li></ul>
       <details class="transcript"><summary>Read the transcript</summary><p>{esc(TRANSCRIPT)}</p></details>
     </div>
     <figure class="player" style="margin:0">
@@ -183,7 +192,7 @@ def home_page(c):
         <source src="/media/enablement-works-explainer.mp4" type="video/mp4">
         <track kind="captions" src="/media/enablement-works-explainer.vtt" srclang="en" label="English" default>
       </video>
-      <figcaption class="player__bar"><span>Enablement Works explainer</span><b>02:35</b></figcaption>
+      <figcaption class="player__bar"><span>Enablement Works overview</span><b>02:35</b></figcaption>
     </figure>
   </div>
 </section>
@@ -192,28 +201,27 @@ def home_page(c):
   <div class="wrap">
     <div class="sec__head"><h2 class="sec__title" id="offer-h">Start with a Diagnostic. Continue with the Engine.</h2><p class="sec__lede">Fixed fees, published prices. A sales kickoff in the next 90 days becomes your first program.</p></div>
     <div class="offer">
-      <article class="offer__card"><h3 class="offer__name">Enablement Diagnostic</h3><p class="offer__terms">fixed · three weeks · $35,000 above 500 reps</p><p class="offer__num">$25,000</p><p>Interviews, tool audit, content review, behavior review, capacity model, a 12-month roadmap and a readout to your CRO and head of enablement. The full fee is credited to the Engine if you continue within 30 days.</p></article>
+      <article class="offer__card"><h3 class="offer__name">Enablement Diagnostic</h3><p class="offer__terms">fixed fee · three weeks</p><p class="offer__num">$25,000</p><p><strong>$25,000 fixed (up to 500 reps; $35,000 above). Credited in full if you continue within 30 days.</strong></p><p>Interviews, tool audit, content review, behavior review, capacity model, a 12-month roadmap and a readout to your CRO and head of enablement.</p></article>
       <article class="offer__card offer__card--cobalt"><h3 class="offer__name">Enablement Engine</h3><p class="offer__terms">12-month subscription · billed each quarter</p>
         <div class="tiers">
-          <div><p class="offer__num">$12.5k<small>/ month</small></p><h4>Core</h4><p>Production and program operations in two of your tools, three briefs in production at once, nudges and escalations, platform administration, quality review, a monthly CRO report and a quarterly AI briefing.</p></div>
-          <div><p class="offer__num">$22k<small>/ month</small></p><h4>Scale</h4><p>Everything in Core in up to four tools, six briefs at once, manager coaching packs, staggered launches, a quarterly CRO review, behavior measured on recorded calls and a weekly coaching card per rep.</p></div>
+          <div><p class="offer__num">$12.5k<small>/ month</small></p><h4>Core</h4><p class="tiers__fit">For teams running two enablement tools.</p><p>We build and run programs in two of your tools, with 3 projects in progress at a time. We chase reps who haven't finished and tell their managers, run platform administration and quality review, and send a monthly CRO report and a quarterly update on AI tools for your team.</p></div>
+          <div><p class="offer__num">$22k<small>/ month</small></p><h4>Scale</h4><p class="tiers__fit">For teams running three or four enablement tools.</p><p>Everything in Core in up to four tools, with 6 projects in progress at a time. Plus manager coaching packs, staggered launches, a quarterly CRO review, behavior measured on recorded calls and a weekly coaching card per rep.</p></div>
         </div>
       </article>
     </div>
-    <p class="offer__note">Not sure yet? <a href="/guides/outsourced-sales-enablement/">What to keep in-house and what to hand off</a>.</p>
   </div>
 </section>
 
 <section class="sec sec--mist" id="guides" aria-labelledby="seats-h">
   <div class="wrap">
-    <div class="sec__head"><h2 class="sec__title" id="seats-h">Start where you sit.</h2><p class="sec__lede">{len(c['guides'])} guides, each with a short answer up top, a worked example and its sources. Filter them by role, topic or format.</p></div>
+    <div class="sec__head"><h2 class="sec__title" id="seats-h">Start where you sit.</h2><p class="sec__lede">{len(c['guides'])} guides, each with a short answer up top, a worked example and its sources. Pick your role to see the guides written for it.</p></div>
     <ol class="seats">{seats}</ol>
   </div>
 </section>
 
 <section class="sec sec--cobalt" aria-labelledby="popular-h">
   <div class="wrap">
-    <div class="sec__head"><h2 class="sec__title" id="popular-h">The questions we get asked most.</h2><p class="sec__lede">Straight answers, with the formula, the threshold and the limits.</p></div>
+    <div class="sec__head"><h2 class="sec__title" id="popular-h">Start here: 6 guides to read first.</h2><p class="sec__lede">Straight answers, with the formula, the threshold and the limits.</p></div>
     <ol class="ledger">{"".join(c["row"](d, i + 1) for i, d in enumerate(featured))}</ol>
     <a class="cta-banner" href="/guides/">Open the full guide board</a>
   </div>
@@ -221,21 +229,21 @@ def home_page(c):
 
 <section class="sec" id="faq" aria-labelledby="faq-h">
   <div class="wrap" style="max-width:980px">
-    <h2 class="sec__title" id="faq-h" style="margin-bottom:28px">Questions CROs and enablement leaders ask us.</h2>
+    <h2 class="sec__title" id="faq-h" style="margin-bottom:28px">Questions CROs and heads of enablement ask us.</h2>
     <div class="faq">{faqs}</div>
   </div>
 </section>
 
 <section class="sec sec--cobalt" id="capacity-check" aria-labelledby="cta-h">
   <div class="wrap">
-    <div class="sec__head"><h2 class="sec__title" id="cta-h">How much enablement work does your plan need?</h2>
-    <div><p class="sec__lede" style="margin-bottom:24px">The Capacity Check takes 20 minutes with your CRO and head of enablement. You get a scored summary and a capacity estimate the next day. Free, and yours to keep. Email us your rep count and a few times that suit you.</p>
-    <a class="btn-block" href="{MAILTO}">Book a 20-minute Capacity Check</a>
-    <p class="sec__lede" style="margin-top:22px;font-size:15px">Or write to <a href="mailto:{S['email']}">{S['email']}</a>. Want the numbers first? Try the <a href="/tools/enablement-capacity-calculator/">capacity calculator</a>.</p></div></div>
+    <div class="sec__head"><h2 class="sec__title" id="cta-h">Find out how many hours your plan is short.</h2>
+    <div><p class="sec__lede" style="margin-bottom:24px">20 minutes with your CRO and head of enablement. A scored capacity estimate the next day. Free, and yours to keep.</p>
+    <a class="btn-block" href="{MAILTO}">Email us to book your Capacity Check</a>
+    <p class="sec__lede" style="margin-top:22px;font-size:15px">Want the numbers first? Try the <a href="/tools/enablement-capacity-calculator/">capacity calculator</a>.</p></div></div>
   </div>
 </section>
 <script>{SEAM_JS.replace('__CASES__', json.dumps(SEAM_CASES))}</script>"""
-    return c["page"]("/", "Enablement Works: sales enablement, built and run", "The production and operations engine for B2B sales enablement teams. You set the strategy; we build, run and report to your CRO. Free guides and calculators.", main, graph, current="/", tone="dark")
+    return c["page"]("/", "Enablement Works: sales enablement, built and run for you", "For B2B sales teams of 100 to 1,000 reps. Your enablement team sets the strategy; we build and run the programs and report to your CRO. Free guides and calculators.", main, graph, current="/", tone="dark")
 
 
 # ---------------------------------------------------------------- the board (guides hub)
@@ -298,11 +306,13 @@ def guides_hub(c):
                   {"@type": "ListItem", "position": i + 1, "url": c["SITE"]["url"] + d["path"], "name": d["title"]} for i, d in enumerate(docs)]}},
              c["crumbs_node"](trail)]
     total = sum(d["minutes"] for d in docs)
+    n_g, n_t, n_p = len(c["guides"]), len(TOOL_DOCS), len(docs) - len(c["guides"]) - len(TOOL_DOCS)
+    mix = f"{len(docs)} resources: {n_g} guides, {n_t} calculators, {n_p} statistics {'library' if n_p == 1 else 'libraries'}."
     main = f"""<section class="board" aria-labelledby="board-h">
   <div class="wrap">
     <div class="board__head">
-      <div><h1 class="board__title" id="board-h">Every enablement question, <span class="under-coral">answered.</span></h1>
-      <p class="board__sub">{len(c['guides'])} guides, a statistics library and two calculators. Each guide opens with a short answer, then the formula, a worked example and its sources. Filter by who you are and what you need.</p></div>
+      <div><h1 class="board__title board__title--long" id="board-h">{n_g} short guides for heads of enablement and CROs. <span class="under-coral">Answer first, formula second.</span></h1>
+      <p class="board__sub">{mix} Each guide answers its question in the first paragraph, then shows the formula, a worked example and its sources. Filter by who you are and what you need.</p></div>
       <form class="board__search" id="board-form" role="search"><label class="board__searchlabel" for="board-q">Search the board</label><input id="board-q" type="search" placeholder="e.g. ramp time, coaching, ROI" autocomplete="off"><button class="board__go" type="submit">Find</button></form>
     </div>
     <div class="board__body">
@@ -344,9 +354,11 @@ CAPACITY_JS = r"""
     $('fte').textContent = fte.toFixed(1);
     $('ratio').textContent = team>0 ? '1:'+Math.round(reps/team) : 'n/a';
     $('band').textContent = lo.toFixed(1)+'–'+hi.toFixed(1);
-    $('gap').textContent = (gap>0?'+':'')+gap.toFixed(1);
+    $('gaplbl').textContent = gap>=0 ? 'Short by' : 'More than the plan needs by';
+    $('gap').innerHTML = Math.abs(gap).toFixed(1)+'<small>'+(Math.abs(gap).toFixed(1)==='1.0'?' person':' people')+'</small>';
     const pct = fte>0 ? Math.min(100, team/fte*100) : 100;
-    $('cover').style.width = pct+'%'; $('coverlbl').textContent = Math.round(pct)+'% of the hours your plan needs';
+    $('cover').style.width = pct+'%'; $('coverlbl').textContent = 'Your team covers '+Math.round(pct)+'% of the hours needed';
+    $('modelnote').textContent = 'Hours model: '+fte.toFixed(1)+'. Ratio rule of thumb: '+Math.round(lo)+'–'+Math.round(hi)+'. Use the hours model: it counts the work in your plan, not just your headcount.';
     $('verdict').textContent = team===0 ? 'Enter your current enablement headcount to see the gap.'
       : gap>1 ? 'Your plan needs about '+gap.toFixed(1)+' more enablement people than you have. That gap shows up as late programs, kickoffs with no follow-up and half-used tools.'
       : gap>0.25 ? 'You are a little short. Protect the 90 days after each launch and kickoff: that is the work that slips first.'
@@ -372,9 +384,10 @@ CPAU_JS = r"""
     $('total').textContent=money(total);
     $('idle').textContent=money(out.reduce((a,o)=>a+o.idle,0));
     const w=out.sort((a,b)=>a.use-b.use)[0];
-    $('verdict').textContent = !w ? '' : w.use<40 ? 'Act: your '+w.name+' is used by '+Math.round(w.use)+'% of licensed reps, so each active user costs '+w.mult.toFixed(1)+'x the seat price. Run a 90-day operations plan before renewal: ask what it would take to double active users, not which tool to switch to.'
-      : w.use<70 ? 'Watch: your '+w.name+' is at '+Math.round(w.use)+'% active use. Find which teams are inactive and why before the next renewal.'
-      : 'Healthy: every tool is above 70% active use. Keep measuring monthly, and count completions, not logins.';
+    const nm=w?w.name.charAt(0).toLowerCase()+w.name.slice(1):'';
+    $('verdict').textContent = !w ? '' : w.use<40 ? 'Act now. Only '+Math.round(w.use)+'% of reps use your '+nm+'. Each real user costs '+w.mult.toFixed(1)+'× the seat price. Before renewal, ask how to double usage, not which tool to switch to.'
+      : w.use<70 ? 'Watch. Your '+nm+' is at '+Math.round(w.use)+'% active use. Before the next renewal, find which teams are inactive and why.'
+      : 'Healthy. Every tool is above 70% active use. Keep measuring monthly. Count completions, not logins.';
   }
   document.querySelectorAll('.tool input').forEach(i=>i.addEventListener('input',calc)); calc();
 })();
@@ -405,21 +418,22 @@ def tools_pages(c):
     cap_body = """<section class="tool" aria-labelledby="calc-h"><h2 id="calc-h" class="sr">Calculator</h2>
 <div class="fields">
  <div class="field"><label for="reps">Quota-carrying reps</label><input id="reps" type="number" min="0" value="300" inputmode="numeric"><span class="hint">Everyone with a number, incl. SDRs</span></div>
- <div class="field"><label for="team">Enablement people today</label><input id="team" type="number" min="0" step="0.5" value="3" inputmode="decimal"><span class="hint">Full-time equivalents</span></div>
+ <div class="field"><label for="team">Enablement people today</label><input id="team" type="number" min="0" step="0.5" value="3" inputmode="decimal"><span class="hint">Count a half-time person as 0.5</span></div>
  <div class="field"><label for="hires">New reps, next 12 months</label><input id="hires" type="number" min="0" value="90" inputmode="numeric"><span class="hint">Hires plus backfills</span></div>
  <div class="field"><label for="launches">Launches a year</label><input id="launches" type="number" min="0" value="6" inputmode="numeric"><span class="hint">Products or new plays</span></div>
  <div class="field"><label for="skos">Kickoffs a year</label><input id="skos" type="number" min="0" value="1" inputmode="numeric"><span class="hint">Includes 90 days of reinforcement</span></div>
  <div class="field"><label for="coach">Coaching support</label><select id="coach"><option value="light">Light: managers coach alone</option><option value="standard" selected>Standard: scorecards and packs</option><option value="heavy">Heavy: weekly call reviews</option></select></div>
 </div>
+<p class="verdict verdict--lead" id="verdict" aria-live="polite"></p>
 <div class="results" aria-live="polite">
  <div class="result"><span class="k">Hours the plan needs</span><span class="v" id="need">0</span></div>
  <div class="result"><span class="k">People needed</span><span class="v" id="fte">0</span></div>
- <div class="result"><span class="k">Gap vs. your team</span><span class="v coral" id="gap">0</span></div>
+ <div class="result"><span class="k" id="gaplbl">Short by</span><span class="v coral" id="gap">0</span></div>
  <div class="result"><span class="k">Your ratio today</span><span class="v" id="ratio">0</span></div>
  <div class="result"><span class="k">Rule of thumb (1:25–1:50)</span><span class="v" id="band">0</span></div>
  <div class="result"><span class="k" id="coverlbl">Coverage</span><div class="bar"><i id="cover"></i></div></div>
 </div>
-<p class="verdict" id="verdict"></p></section>"""
+<p class="model-note" id="modelnote"></p></section>"""
     cap_howto = """<h2 id="how-it-works">How the calculator works</h2>
 <p>The calculator adds up the enablement hours your sales plan asks for, then divides by about 1,400 productive hours per enablement person per year. It compares the result with your team and with our rule of thumb of one enablement person for every 25 to 50 quota-carrying reps.</p>
 <div class="table-wrap"><table><thead><tr><th>Work in the plan</th><th>Hours assumed</th><th>Why</th></tr></thead><tbody>
@@ -439,10 +453,10 @@ def tools_pages(c):
                    for n, cost, seats, act in [("LMS", 60000, 300, 210), ("Content platform", 90000, 300, 120), ("Roleplay tool", 45000, 150, 40)])
     cpau_body = f"""<section class="tool" aria-labelledby="calc-h"><h2 id="calc-h" class="sr">Calculator</h2>
 <div style="overflow-x:auto"><table class="cpau-table"><thead><tr><th>Tool</th><th>Annual cost ($)</th><th>Licensed seats</th><th>Active, last 30 days</th><th>Usage</th><th>Per seat</th><th>Per active user</th></tr></thead><tbody>{rows}</tbody></table></div>
-<div class="results" aria-live="polite" style="margin-top:18px"><div class="result"><span class="k">Total annual spend</span><span class="v" id="total">0</span></div><div class="result"><span class="k">Spent on idle seats</span><span class="v coral" id="idle">0</span></div></div>
+<div class="results results--money" aria-live="polite" style="margin-top:18px"><div class="result result--hero"><span class="k">Paid for seats nobody used</span><span class="v coral" id="idle">0</span></div><div class="result"><span class="k">Total annual spend</span><span class="v" id="total">0</span></div></div>
 <p class="verdict" id="verdict"></p></section>"""
     cpau_howto = """<h2 id="formula">The formula</h2>
-<p><strong>Cost per active user = annual licence cost ÷ reps who used the tool and completed something in the last 30 days.</strong></p>
+<p><strong>Cost per active user = annual license cost ÷ reps who used the tool and completed something in the last 30 days.</strong></p>
 <p>Compare it with cost per seat (annual cost ÷ licensed seats). At 40% usage, each active user costs 2.5 times the seat price. Count a rep as active only if they completed something: a module, a roleplay, a certification or a shared asset. Logins alone flatter the number.</p>
 <div class="table-wrap"><table><thead><tr><th>Active use</th><th>Cost per active user vs. seat</th><th>Status</th><th>What to do</th></tr></thead><tbody>
 <tr><td>70% or more</td><td>Under 1.4x</td><td>Healthy</td><td>Keep measuring monthly</td></tr>
@@ -451,7 +465,7 @@ def tools_pages(c):
 </tbody></table></div>
 <p>Low usage rarely means a bad tool. It usually means nobody had the hours to fill it with current content, launch programs in it and chase completion. The tool was bought; the operations were not. Read more in <a href="/guides/cost-per-active-user/">Cost per active user: the enablement tool metric to check before renewal</a>.</p>"""
     cpau_faqs = [
-        {"q": "What is cost per active user for an enablement tool?", "a": "It is the annual licence cost divided by the number of reps who used the tool and completed something in the last 30 days. It shows what you really pay for each rep the tool reaches."},
+        {"q": "What is cost per active user for an enablement tool?", "a": "It is the annual license cost divided by the number of reps who used the tool and completed something in the last 30 days. It shows what you really pay for each rep the tool reaches."},
         {"q": "What counts as an active user?", "a": "A rep who completed something in the last 30 days: a module, a roleplay, a certification or an asset shared with a buyer. A login alone does not count."},
         {"q": "What usage rate should an enablement tool reach?", "a": "As our rule of thumb, 70% or more of licensed reps active each month is healthy for a core tool. Between 40% and 70%, find out which teams are inactive. Below 40%, fix the operations before you renew or switch."},
     ]
@@ -461,14 +475,14 @@ def tools_pages(c):
          "Free calculator: enter reps, hires, launches and kickoffs to see the enablement hours your sales plan needs and how many enablement people that takes.",
          cap_body, cap_howto, cap_faqs, CAPACITY_JS, "Enablement capacity calculator"),
         ("/tools/cost-per-active-user-calculator/", "Cost per active user calculator for enablement tools",
-         'What does each active user <span class="under-coral">really</span> cost?', "Enter the annual cost, licensed seats and active reps for each enablement tool. See the real price per rep who uses it, and what idle seats cost you.",
+         'What does each active user <span class="under-coral">really</span> cost?', "See the real price per rep who uses your LMS, content platform and roleplay tool, and what idle seats cost you.",
          "Free calculator: find the cost per active user of your LMS, content platform and roleplay tool before renewal. Formula, thresholds and what to do next.",
          cpau_body, cpau_howto, cpau_faqs, CPAU_JS, "Cost per active user calculator"),
     ]
     out = [(path, _tool_page(c, path, title, h1, sub, desc, body, howto, faqs, js, name)) for path, title, h1, sub, desc, body, howto, faqs, js, name in tools]
     trail = [("/", "Home"), ("/tools/", "Tools")]
     hub_main = f"""<section class="board" aria-labelledby="tools-h"><div class="wrap">
-<div class="board__head"><div><h1 class="board__title" id="tools-h">Put enablement in <span class="under-coral">numbers.</span></h1><p class="board__sub">Two free calculators that turn enablement into numbers a CRO reads. No sign-up. Nothing you type leaves your browser.</p></div></div>
+<div class="board__head"><div><h1 class="board__title board__title--long" id="tools-h">Two free calculators: how many enablement people you need, and <span class="under-coral">what each active tool user really costs.</span></h1><p class="board__sub">Each gives you a number you can show your CRO in about 3 minutes. No sign-up. Nothing you type leaves your browser.</p></div></div>
 <ol class="ledger">{"".join(c["row"](d, i + 1) for i, d in enumerate(TOOL_DOCS))}</ol>
 <a class="cta-banner" href="/guides/">Read the guides behind the numbers</a></div></section>"""
     out.append(("/tools/", c["page"]("/tools/", "Free sales enablement calculators", "Free sales enablement calculators: enablement team capacity and cost per active user for enablement tools. No sign-up.", hub_main, [c["crumbs_node"](trail)], current="/tools/", tone="cobalt")))
@@ -480,10 +494,13 @@ def tools_pages(c):
 def glossary_page(c):
     esc, S = c["esc"], c["SITE"]
     terms = sorted(c["glossary"], key=lambda g: g["term"].lower())
-    index = "".join(f'<a class="tag tag--ink" href="#{esc(g["id"])}">{esc(g["term"])}</a>' for g in terms)
+    letters = {}
+    for g in terms:
+        letters.setdefault(g["term"][0].upper(), []).append(g)
+    index = "".join(f'<div class="gl-letter"><span class="gl-letter__k">{k}</span><div class="gl-letter__terms">' + "".join(f'<a class="tag tag--ink" href="#{esc(g["id"])}">{esc(g["term"])}</a>' for g in v) + '</div></div>' for k, v in letters.items())
     items = []
     for g in terms:
-        rel = "".join(f'<a href="/guides/{s}/">{esc(c["by_slug"][s]["title"].split(":")[0])}</a>' for s in (g.get("related_guides") or []) if s in c["by_slug"])
+        rel = "".join(f'<a href="/guides/{s}/">{esc(_short(c["by_slug"][s]["title"]))}</a>' for s in (g.get("related_guides") or []) if s in c["by_slug"])
         more = f'<p class="more">Read: {rel}</p>' if rel else ""
         items.append(f'<section class="gl" id="{esc(g["id"])}"><h2>{esc(g["term"])}</h2><div><p class="short">{c["inline_md"](g.get("short", ""))}</p><p>{c["inline_md"](g.get("long", ""))}</p>{more}</div></section>')
     url = S["url"] + "/glossary/"
@@ -492,7 +509,7 @@ def glossary_page(c):
               "hasDefinedTerm": [{"@type": "DefinedTerm", "@id": url + "#" + g["id"], "name": g["term"], "description": g.get("short", ""),
                                   "url": url + "#" + g["id"], "inDefinedTermSet": url} for g in terms]}, c["crumbs_node"](trail)]
     main = f"""<article class="case wrap">{c['crumbs_html'](trail)}
-<header class="case__head"><h1 class="case__title">Sales enablement glossary.</h1><p class="case__byline"><span>{len(terms)} terms</span><span>one sentence each</span><span>formulas where there is one</span></p></header>
+<header class="case__head"><h1 class="case__title">Sales enablement glossary.</h1><p class="case__sub">{len(terms)} terms. One sentence each. Formulas where there is one.</p></header>
 <nav class="gl-index" aria-label="Terms">{index}</nav>{''.join(items)}</article>"""
     return c["page"]("/glossary/", "Sales enablement glossary: key terms defined", f"Sales enablement glossary: {len(terms)} terms defined in plain English, from coaching coverage and cost per active user to ramp time, MCP and skill sprints.", main, graph, current="/glossary/")
 
@@ -508,11 +525,12 @@ def faq_page(c):
         if gname not in groups:
             continue
         qs = "".join('<details class="faq__item"><summary>' + esc(f["q"]) + '</summary><p class="faq__a">' + c["inline_md"](f["a"]) + ((' <a href="' + esc(f["link"]) + '">Read the guide →</a>') if f.get("link") else "") + '</p></details>' for f in groups[gname])
-        secs.append(f'<h2 class="faq__group">{esc(gname)}</h2><div class="faq">{qs}</div>')
+        more = '<p class="faq__more">More on working with us, such as whether we replace your team, which tools we work in and how much of your time it takes: <a href="/#faq">see the questions on the home page</a>.</p>' if gname == "Working with a partner" else ""
+        secs.append(f'<h2 class="faq__group">{esc(gname)}</h2><div class="faq">{qs}</div>{more}')
     url = S["url"] + "/faq/"
     trail = [("/", "Home"), ("/faq/", "FAQ")]
     main = f"""<article class="case wrap" style="max-width:1040px">{c['crumbs_html'](trail)}
-<header class="case__head"><h1 class="case__title">Sales enablement, answered.</h1><p class="case__byline"><span>{len(c['faqs'])} questions</span><span>direct answers first</span><span>links to the full guide</span></p></header>
+<header class="case__head"><h1 class="case__title">{len(c['faqs'])} sales enablement questions, answered in 3 sentences or less.</h1><p class="case__sub">{len(c['faqs'])} questions. Direct answers first. A link to the full guide in each.</p></header>
 {''.join(secs)}</article>"""
     return c["page"]("/faq/", "Sales enablement FAQ: direct answers", f"Sales enablement FAQ: {len(c['faqs'])} direct answers on definitions, team size, budgets, metrics, coaching, onboarding and AI.", main, [c["faq_node"](c["faqs"], url), c["crumbs_node"](trail)], current="/faq/")
 
@@ -524,14 +542,14 @@ def about_page(c):
     trail = [("/", "Home"), ("/about/", "About")]
     url = S["url"] + "/about/"
     main = f"""<article class="case wrap">{c['crumbs_html'](trail)}
-<header class="case__head"><h1 class="case__title">The production and operations engine for enablement.</h1></header>
+<header class="case__head"><h1 class="case__title case__title--long">We build, run and report on sales enablement programs for B2B teams of 100 to 1,000 reps, so your enablement team can spend its hours on strategy.</h1></header>
 <div class="case__grid"><div class="case__main"><div class="body">
-<p>Enablement Works is the production and operations engine for B2B sales enablement teams. Your team sets the strategy. We build the content, roleplays and programs in your tools, run them, drive completion and report results to your CRO every month.</p>
+<p>Your head of enablement sets the strategy. We build the training, roleplays and launch kits in your tools, launch them, chase reps who haven't finished, tell their managers, and send your CRO one page a month on what changed.</p>
 <h2 id="what-we-do">What we do</h2>
-<p>We work with B2B sales organizations of 100 to 1,000 reps whose enablement team is too small for the plan. We start with a three-week Enablement Diagnostic and continue with the Enablement Engine, a 12-month subscription for production and program operations. We work in the tools you already own and in your methodology. We do not resell licences.</p>
+<p>We work with B2B sales organizations of 100 to 1,000 reps whose enablement team is too small for the plan. We start with a three-week Enablement Diagnostic and continue with the Enablement Engine, a 12-month subscription in which we build and run your programs. We work in the tools you already own and in your methodology. We do not resell licenses.</p>
 <h2 id="what-we-believe">What we believe</h2>
 <ul>
-<li><strong>Strategy is the scarce part.</strong> Enablement leaders should spend their hours on judgment: which behaviors matter, which programs come first. Production and operations can be done by others, to their standard.</li>
+<li><strong>Strategy is the scarce part.</strong> Heads of enablement should spend their hours on judgment: which behaviors matter, which programs come first. Production and operations can be done by others, to their standard.</li>
 <li><strong>The asset is the cheap part.</strong> AI made content cheap. Launching it, driving completion, getting managers to reinforce it and showing the CRO what changed are the expensive parts.</li>
 <li><strong>Report evidence, not activity.</strong> Activity, practice, behavior and outcomes, on one page, every month.</li>
 </ul>
@@ -544,11 +562,11 @@ def about_page(c):
 <li>Spotted an error? Email <a href="mailto:{S['email']}?subject=Correction">{S['email']}</a> and we will correct it and note the change.</li>
 </ul>
 <h2 id="contact">Contact</h2>
-<p>Email <a href="mailto:{S['email']}">{S['email']}</a>, or <a href="/#capacity-check">book a free 20-minute Capacity Check</a>.</p>
+<p>Email <a href="mailto:{S['email']}">{S['email']}</a>.</p>
 </div></div>
-<aside class="case__side"><section class="move"><h2 class="move__title">In one line</h2><p class="move__text" id="short-answer">Enablement Works builds, runs and reports on sales enablement programs for B2B teams of 100 to 1,000 reps, so the enablement team can spend its hours on strategy.</p><a class="slab" href="/#capacity-check">Book a Capacity Check</a></section></aside></div></article>"""
+<aside class="case__side"><section class="move"><h2 class="move__title">Find out how many hours your plan is short</h2><p class="move__text">20 minutes with your CRO and head of enablement. A scored capacity estimate the next day. Free, and yours to keep.</p><a class="slab" href="/#capacity-check">Book a free Capacity Check</a></section></aside></div></article>"""
     graph = [{"@type": "AboutPage", "@id": url, "url": url, "name": "About Enablement Works", "about": {"@id": c["ORG_ID"]}, "isPartOf": {"@id": c["WEB_ID"]}}, c["crumbs_node"](trail)]
-    return c["page"]("/about/", "About Enablement Works", "About Enablement Works, the production and operations engine for B2B sales enablement teams, and the editorial standards behind our guides.", main, graph, current="/about/")
+    return c["page"]("/about/", "About Enablement Works", "About Enablement Works: we build, run and report on sales enablement programs for B2B teams of 100 to 1,000 reps. Plus the editorial standards behind our guides.", main, graph, current="/about/")
 
 
 def privacy_page(c):
@@ -557,7 +575,7 @@ def privacy_page(c):
     main = f"""<article class="case wrap" style="max-width:900px">{c['crumbs_html'](trail)}
 <header class="case__head"><h1 class="case__title">Privacy.</h1><p class="case__byline"><span>Last updated 6 Nov 2026</span></p></header>
 <div class="body">
-<p>{"This website does not use cookies, advertising trackers or forms. It counts visits with Cloudflare Web Analytics, which sets no cookies and does not identify you." if S.get("cf_beacon_token") else "This website does not use cookies, analytics, advertising trackers or forms."} The calculators run in your browser; nothing you type is sent to us.</p>
+<p>{"This website does not use cookies or advertising trackers. It counts visits with Cloudflare Web Analytics, which sets no cookies and does not identify you." if S.get("cf_beacon_token") else "This website does not use cookies, analytics or advertising trackers."} We collect nothing you type: the calculators and the guide search run in your browser, and nothing is sent to us.</p>
 <p>The site is hosted on GitHub Pages, which may log visitor IP addresses for security. Fonts load from Google Fonts, which may receive your IP address. See the privacy policies of GitHub and Google for details.</p>
 <p>If you email us, we use your message only to reply and to provide the service you ask about. We do not sell or share it. To ask what we hold about you, or to have it deleted, email <a href="mailto:{S['email']}">{S['email']}</a>.</p>
 </div></article>"""

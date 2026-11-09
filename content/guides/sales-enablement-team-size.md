@@ -1,5 +1,6 @@
 ---
 title: "How many sales enablement people do you need? The 1:25–50 rule of thumb"
+short_title: "Team size: the 1:25–50 rule of thumb"
 slug: sales-enablement-team-size
 description: "How big should your sales enablement team be? Use the 1:25–50 rule of thumb, an hours model and a worked example to size enablement headcount for your plan."
 answer: "Our rule of thumb is one sales enablement person for every 25 to 50 quota-carrying reps. Divide your rep count by 25 and by 50 to get the range. Move toward 1:25 when you hire many reps, launch often or expect enablement to support coaching. Move toward 1:50 when the sales motion is stable and managers coach on their own."
@@ -44,7 +45,7 @@ sources:
 related: [sales-enablement-roadmap, outsourced-sales-enablement, sales-enablement-roi, what-is-sales-enablement]
 ---
 
-Most sales plans size the work for enablement in detail: new hires, launches, a kickoff, certifications. Few size the hours. This guide gives you a quick ratio, a more precise hours model and a worked example, so you can put both numbers on one page before the plan is final.
+Our rule of thumb is one sales enablement person for every 25 to 50 quota-carrying reps. Most sales plans size the work for enablement in detail: new hires, launches, a kickoff, certifications. Few size the hours. This guide gives you that quick ratio, a more precise hours model and a worked example, so you can put both numbers on one page before the plan is final.
 
 ## What is the rule of thumb for sales enablement team size?
 

@@ -1,7 +1,7 @@
 ---
-title: "How to measure sales training effectiveness (and where the signal dies)"
+title: "How to measure sales training: why most data stops at the LMS"
 slug: measuring-sales-training-effectiveness
-description: "How to measure sales training effectiveness: map Kirkpatrick to sales, find where the signal dies after the LMS, and track the behavior on real calls."
+description: "How to measure sales training effectiveness: map Kirkpatrick to sales, see why most data stops at the LMS, and track the behavior on real calls."
 answer: "Measure sales training effectiveness by following each skill from delivery to quota: completed, practiced, seen on real calls, then a deal stage that moved. Most reporting stops at completion because call and CRM data sit in other systems. Join training records to call evidence for one skill and one cohort, and measure at 30, 60 and 90 days."
 primary_query: "how to measure sales training effectiveness"
 related_queries:

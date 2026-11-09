@@ -1,12 +1,12 @@
 # Enablement Works: full guide text
 
-> Enablement Works is the production and operations engine for B2B sales enablement teams. Your team sets the strategy. We build the content, roleplays and programs in your tools, run them, drive completion and report results to your CRO every month.
+> Enablement Works builds and runs sales enablement programs for B2B sales teams of 100 to 1,000 reps. Your head of enablement sets the strategy. We build the training, roleplays and launch kits in your tools, chase reps who haven't finished, and send your CRO one page a month on what changed.
 
 ---
 
-# Sales enablement statistics for 2026: 50+ numbers with sources
+# 83 sales enablement statistics for 2026, each linked to its source
 
-> The 2026 sales enablement numbers point one way. Most B2B buyers now prefer a rep-free experience (Gartner: 67%). Training fades without practice and reinforcement. AI saves sellers about 4.8 hours a week, but 72% of sales organizations do not reinvest that time (Gartner). Every statistic below links to its source.
+> Buyers want fewer rep conversations, ramp is getting longer, and training fades without managers. The numbers below show it. Most B2B buyers now prefer a rep-free experience (Gartner: 67%). Training fades without practice and reinforcement. AI saves sellers about 4.8 hours a week, but 72% of sales organizations do not reinvest that time (Gartner). Every statistic links to its source.
 
 Source: https://enablement.works/sales-enablement-statistics/ · Updated 2026-11-06 · Enablement Works
 
@@ -18,33 +18,33 @@ Source: https://enablement.works/sales-enablement-statistics/ · Updated 2026-11
 - In an SBI and Revenue Enablement Society survey, the median enablement person supports 41 to 84 sellers, depending on team size.
 - Gartner found AI saves sellers 4.8 hours a week, yet 72% of sales organizations do not reinvest the time in high-value work.
 
-This page collects 83 sales enablement statistics, each checked against a public source on 6 November 2026. Each row names the source, links to it and gives the year it was published. Research from companies that sell sales or enablement software or services is marked "(vendor survey)". Predictions are marked as predictions.
+Buyers want fewer rep conversations, ramp is getting longer, and training fades without managers. This page collects 83 sales enablement statistics that show it, each checked against a public source on 6 November 2026. Each row names the source, with its year, and links to it. Research from companies that sell sales or enablement software or services is marked "(vendor survey)". Predictions are marked as predictions.
 
 ## Buying groups and buyer behavior
 
 B2B buying is a group decision, and most of it happens before a seller is involved. Gartner, Forrester and 6sense all find large buying groups, long self-directed research and a growing preference for buying without a rep.
 
-| Statistic | Source (linked) | Year |
-|---|---|---|
-| 67% of B2B buyers prefer a rep-free buying experience (survey of 646 buyers, August to September 2025). | [Gartner sales survey](https://www.gartner.com/en/newsroom/press-releases/2026-03-09-gartner-sales-survey-finds-67-percent-of-b2b-buyers-prefer-a-rep-free-experience) | 2026 |
-| 61% of B2B buyers preferred a rep-free buying experience in the previous survey (632 buyers, August to September 2024). | [Gartner sales survey](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-sales-survey-finds-61-percent-of-b2b-buyers-prefer-a-rep-free-buying-experience) | 2025 |
-| 73% of B2B buyers actively avoid suppliers who send irrelevant outreach. | [Gartner sales survey](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-sales-survey-finds-61-percent-of-b2b-buyers-prefer-a-rep-free-buying-experience) | 2025 |
-| 74% of B2B buying teams show "unhealthy conflict" during the decision process (632 buyers). | [Gartner sales survey](https://www.gartner.com/en/newsroom/press-releases/2025-05-07-gartner-sales-survey-finds-74-percent-of-b2b-buyer-teams-demonstrate-unhealthy-conflict-during-the-decision-process) | 2025 |
-| Buying groups that reach consensus are 2.5 times more likely to report a high-quality deal. | [Gartner sales survey](https://www.gartner.com/en/newsroom/press-releases/2025-05-07-gartner-sales-survey-finds-74-percent-of-b2b-buyer-teams-demonstrate-unhealthy-conflict-during-the-decision-process) | 2025 |
-| 69% of B2B buyers prefer to validate AI-generated insights with a sales rep (645 buyers). | [Gartner survey via Business Wire](https://www.businesswire.com/news/home/20260520585188/en/Gartner-Survey-Finds-69-of-B2B-Buyers-Turn-to-Sales-Reps-to-Validate-AI-Generated-Insights) | 2026 |
-| Buyers used an average of seven information sources during a recent purchase. | [Gartner survey via Business Wire](https://www.businesswire.com/news/home/20260520585188/en/Gartner-Survey-Finds-69-of-B2B-Buyers-Turn-to-Sales-Reps-to-Validate-AI-Generated-Insights) | 2026 |
-| On average, 13 people inside the buying organization are involved in a purchase decision. | [Forrester, State of Business Buying 2024](https://www.forrester.com/press-newsroom/forrester-the-state-of-business-buying-2024/) | 2024 |
-| 89% of B2B purchases involve two or more departments. | [Forrester, State of Business Buying 2024](https://www.forrester.com/press-newsroom/forrester-the-state-of-business-buying-2024/) | 2024 |
-| 86% of B2B purchases stall during the buying process. | [Forrester, State of Business Buying 2024](https://www.forrester.com/press-newsroom/forrester-the-state-of-business-buying-2024/) | 2024 |
-| 81% of buyers are dissatisfied with the provider they chose. | [Forrester, State of Business Buying 2024](https://www.forrester.com/press-newsroom/forrester-the-state-of-business-buying-2024/) | 2024 |
-| A typical buying decision involves 13 internal stakeholders and nine external influencers. | [Forrester, State of Business Buying 2026](https://www.forrester.com/press-newsroom/forrester-2026-the-state-of-business-buying/) | 2026 |
-| Procurement professionals are decision-makers in 53% of business buying cycles. | [Forrester, State of Business Buying 2026](https://www.forrester.com/press-newsroom/forrester-2026-the-state-of-business-buying/) | 2026 |
-| More than 60% of business buyers use a trial; 78% of buyers making purchases of $10 million or more run a trial first. | [Forrester, State of Business Buying 2026](https://www.forrester.com/press-newsroom/forrester-2026-the-state-of-business-buying/) | 2026 |
-| B2B buyers are nearly 70% through their purchasing process before they engage sellers. (vendor survey) | [6sense Buyer Experience Report](https://www.businesswire.com/news/home/20241009142556/en/6sense-Launches-2024-Buyer-Experience-Report-Unveiling-Global-B2B-Buyer-Trends) | 2024 |
-| Buyers initiate first contact with sellers more than 80% of the time. (vendor survey) | [6sense Buyer Experience Report](https://www.businesswire.com/news/home/20241009142556/en/6sense-Launches-2024-Buyer-Experience-Report-Unveiling-Global-B2B-Buyer-Trends) | 2024 |
-| 81% of buyers have a preferred vendor at the time of first contact. (vendor survey) | [6sense Buyer Experience Report](https://www.businesswire.com/news/home/20241009142556/en/6sense-Launches-2024-Buyer-Experience-Report-Unveiling-Global-B2B-Buyer-Trends) | 2024 |
-| B2B decision makers use about 10 channels to interact with suppliers, up from five in 2016 (nearly 4,000 decision makers). | [McKinsey B2B Pulse](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/five-fundamental-truths-how-b2b-winners-keep-growing) | 2024 |
-| B2B buyer interactions split roughly in thirds: in person, remote with a person, and digital self-service. | [McKinsey B2B Pulse](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/five-fundamental-truths-how-b2b-winners-keep-growing) | 2024 |
+| Statistic | Source (linked) |
+|---|---|
+| 67% of B2B buyers prefer a rep-free buying experience (survey of 646 buyers, August to September 2025). | [Gartner sales survey, 2026](https://www.gartner.com/en/newsroom/press-releases/2026-03-09-gartner-sales-survey-finds-67-percent-of-b2b-buyers-prefer-a-rep-free-experience) |
+| 61% of B2B buyers preferred a rep-free buying experience in the previous survey (632 buyers, August to September 2024). | [Gartner sales survey, 2025](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-sales-survey-finds-61-percent-of-b2b-buyers-prefer-a-rep-free-buying-experience) |
+| 73% of B2B buyers actively avoid suppliers who send irrelevant outreach. | [Gartner sales survey, 2025](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-sales-survey-finds-61-percent-of-b2b-buyers-prefer-a-rep-free-buying-experience) |
+| 74% of B2B buying teams show "unhealthy conflict" during the decision process (632 buyers). | [Gartner sales survey, 2025](https://www.gartner.com/en/newsroom/press-releases/2025-05-07-gartner-sales-survey-finds-74-percent-of-b2b-buyer-teams-demonstrate-unhealthy-conflict-during-the-decision-process) |
+| Buying groups that reach consensus are 2.5 times more likely to report a high-quality deal. | [Gartner sales survey, 2025](https://www.gartner.com/en/newsroom/press-releases/2025-05-07-gartner-sales-survey-finds-74-percent-of-b2b-buyer-teams-demonstrate-unhealthy-conflict-during-the-decision-process) |
+| 69% of B2B buyers prefer to validate AI-generated insights with a sales rep (645 buyers). | [Gartner survey via Business Wire, 2026](https://www.businesswire.com/news/home/20260520585188/en/Gartner-Survey-Finds-69-of-B2B-Buyers-Turn-to-Sales-Reps-to-Validate-AI-Generated-Insights) |
+| Buyers used an average of seven information sources during a recent purchase. | [Gartner survey via Business Wire, 2026](https://www.businesswire.com/news/home/20260520585188/en/Gartner-Survey-Finds-69-of-B2B-Buyers-Turn-to-Sales-Reps-to-Validate-AI-Generated-Insights) |
+| On average, 13 people inside the buying organization are involved in a purchase decision. | [Forrester, State of Business Buying 2024](https://www.forrester.com/press-newsroom/forrester-the-state-of-business-buying-2024/) |
+| 89% of B2B purchases involve two or more departments. | [Forrester, State of Business Buying 2024](https://www.forrester.com/press-newsroom/forrester-the-state-of-business-buying-2024/) |
+| 86% of B2B purchases stall during the buying process. | [Forrester, State of Business Buying 2024](https://www.forrester.com/press-newsroom/forrester-the-state-of-business-buying-2024/) |
+| 81% of buyers are dissatisfied with the provider they chose. | [Forrester, State of Business Buying 2024](https://www.forrester.com/press-newsroom/forrester-the-state-of-business-buying-2024/) |
+| A typical buying decision involves 13 internal stakeholders and nine external influencers. | [Forrester, State of Business Buying 2026](https://www.forrester.com/press-newsroom/forrester-2026-the-state-of-business-buying/) |
+| Procurement professionals are decision-makers in 53% of business buying cycles. | [Forrester, State of Business Buying 2026](https://www.forrester.com/press-newsroom/forrester-2026-the-state-of-business-buying/) |
+| More than 60% of business buyers use a trial; 78% of buyers making purchases of $10 million or more run a trial first. | [Forrester, State of Business Buying 2026](https://www.forrester.com/press-newsroom/forrester-2026-the-state-of-business-buying/) |
+| B2B buyers are nearly 70% through their purchasing process before they engage sellers. (vendor survey) | [6sense Buyer Experience Report, 2024](https://www.businesswire.com/news/home/20241009142556/en/6sense-Launches-2024-Buyer-Experience-Report-Unveiling-Global-B2B-Buyer-Trends) |
+| Buyers initiate first contact with sellers more than 80% of the time. (vendor survey) | [6sense Buyer Experience Report, 2024](https://www.businesswire.com/news/home/20241009142556/en/6sense-Launches-2024-Buyer-Experience-Report-Unveiling-Global-B2B-Buyer-Trends) |
+| 81% of buyers have a preferred vendor at the time of first contact. (vendor survey) | [6sense Buyer Experience Report, 2024](https://www.businesswire.com/news/home/20241009142556/en/6sense-Launches-2024-Buyer-Experience-Report-Unveiling-Global-B2B-Buyer-Trends) |
+| B2B decision makers use about 10 channels to interact with suppliers, up from five in 2016 (nearly 4,000 decision makers). | [McKinsey B2B Pulse, 2024](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/five-fundamental-truths-how-b2b-winners-keep-growing) |
+| B2B buyer interactions split roughly in thirds: in person, remote with a person, and digital self-service. | [McKinsey B2B Pulse, 2024](https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/five-fundamental-truths-how-b2b-winners-keep-growing) |
 
 For what these numbers mean for deal strategy, see [selling to buying groups](/guides/buying-group-consensus/).
 
@@ -52,18 +52,18 @@ For what these numbers mean for deal strategy, see [selling to buying groups](/g
 
 People forget training unless they practice and use it soon. The strongest evidence here is peer-reviewed learning research, not sales surveys, and it favors spaced practice and testing over re-reading.
 
-| Statistic | Source (linked) | Year |
-|---|---|---|
-| Training professionals in 150 organizations estimated that 62% of employees apply training on the job immediately, 44% after six months and 34% after one year. | [Saks and Belcourt, Human Resource Management](https://doi.org/10.1002/hrm.20135) | 2006 |
-| One week after reading a passage, people who had taken a recall test remembered 56% of it; people who restudied it remembered 42%. | [Roediger and Karpicke, Psychological Science](https://doi.org/10.1111/j.1467-9280.2006.01693.x) | 2006 |
-| With repeated testing, recall after one week was 61%, against 40% with repeated study, although the tested group read the passage 3.4 times and the study group 14.2 times. | [Roediger and Karpicke, Psychological Science](https://doi.org/10.1111/j.1467-9280.2006.01693.x) | 2006 |
-| Over one week, the study-only group forgot 52% of what it first recalled; the repeated-testing group forgot 14%. | [Roediger and Karpicke, Psychological Science](https://doi.org/10.1111/j.1467-9280.2006.01693.x) | 2006 |
-| A review of 839 assessments in 317 experiments found that the best gap between study sessions grows as the time until the test grows. | [Cepeda et al., Psychological Bulletin](https://pubmed.ncbi.nlm.nih.gov/16719566/) | 2006 |
-| The best gap between study sessions was about 20% to 40% of the test delay for a test one week away, and about 5% to 10% for a test one year away (more than 1,350 learners). | [Cepeda et al., Psychological Science](https://pubmed.ncbi.nlm.nih.gov/19076480/) | 2008 |
-| Organizational training has a medium-to-large effect on behavior on the job (mean effect size d = 0.62, meta-analysis). | [Arthur et al., Journal of Applied Psychology](https://doi.org/10.1037/0021-9010.88.2.234) | 2003 |
-| 47% of sellers do not get enough roleplay practice before customer calls. (vendor survey) | [Salesforce State of Sales, 7th edition](https://www.salesforce.com/news/stories/state-of-sales-report-announcement-2026/) | 2026 |
-| 51% of enablement teams trained all of their sellers in the previous 12 months (134 companies). (vendor survey) | [SBI and Revenue Enablement Society benchmarks](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) | 2025 |
-| US employees received 40 hours of training a year in 2025, down from 47 hours the year before. | [Training magazine, Training Industry Report](https://trainingmag.com/2025-training-industry-report/) | 2025 |
+| Statistic | Source (linked) |
+|---|---|
+| Training professionals in 150 organizations estimated that 62% of employees apply training on the job immediately, 44% after six months and 34% after one year. | [Saks and Belcourt, Human Resource Management, 2006](https://doi.org/10.1002/hrm.20135) |
+| One week after reading a passage, people who had taken a recall test remembered 56% of it; people who restudied it remembered 42%. | [Roediger and Karpicke, Psychological Science, 2006](https://doi.org/10.1111/j.1467-9280.2006.01693.x) |
+| With repeated testing, recall after one week was 61%, against 40% with repeated study, although the tested group read the passage 3.4 times and the study group 14.2 times. | [Roediger and Karpicke, Psychological Science, 2006](https://doi.org/10.1111/j.1467-9280.2006.01693.x) |
+| Over one week, the study-only group forgot 52% of what it first recalled; the repeated-testing group forgot 14%. | [Roediger and Karpicke, Psychological Science, 2006](https://doi.org/10.1111/j.1467-9280.2006.01693.x) |
+| A review of 839 assessments in 317 experiments found that the best gap between study sessions grows as the time until the test grows. | [Cepeda et al., Psychological Bulletin, 2006](https://pubmed.ncbi.nlm.nih.gov/16719566/) |
+| The best gap between study sessions was about 20% to 40% of the test delay for a test one week away, and about 5% to 10% for a test one year away (more than 1,350 learners). | [Cepeda et al., Psychological Science, 2008](https://pubmed.ncbi.nlm.nih.gov/19076480/) |
+| Organizational training has a medium-to-large effect on behavior on the job (mean effect size d = 0.62, meta-analysis). | [Arthur et al., Journal of Applied Psychology, 2003](https://doi.org/10.1037/0021-9010.88.2.234) |
+| 47% of sellers do not get enough roleplay practice before customer calls. (vendor survey) | [Salesforce State of Sales, 7th edition, 2026](https://www.salesforce.com/news/stories/state-of-sales-report-announcement-2026/) |
+| 51% of enablement teams trained all of their sellers in the previous 12 months (134 companies). (vendor survey) | [SBI and Revenue Enablement Society benchmarks, 2025](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) |
+| US employees received 40 hours of training a year in 2025, down from 47 hours the year before. | [Training magazine, Training Industry Report, 2025](https://trainingmag.com/2025-training-industry-report/) |
 
 The often-quoted claim that "reps forget 70% of training within a week" has no primary source we could find, so it is not on this page.
 
@@ -71,16 +71,16 @@ The often-quoted claim that "reps forget 70% of training within a week" has no p
 
 New account executives now take longer to reach full productivity than at any point in The Bridge Group's research. SDR ramp has moved the other way.
 
-| Statistic | Source (linked) | Year |
-|---|---|---|
-| Average account executive ramp time to full productivity is 6.2 months, the highest in the study's history (158 companies). (vendor survey) | [The Bridge Group, AE Models, Motions and Metrics](https://www.bridgegroupinc.com/research/2026-ae-models-motions-metrics) | 2026 |
-| Account executives are hired with 3.7 years of experience on average, up from 2.7 years in 2022. (vendor survey) | [The Bridge Group, AE Models, Motions and Metrics](https://www.bridgegroupinc.com/research/2026-ae-models-motions-metrics) | 2026 |
-| 48% of account executives are at quota, down from 51% in 2024. (vendor survey) | [The Bridge Group, AE Models, Motions and Metrics](https://www.bridgegroupinc.com/research/2026-ae-models-motions-metrics) | 2026 |
-| Average SDR ramp time is 3.0 months, the lowest since 2010 (351 companies). (vendor survey) | [The Bridge Group, SDR Models and Metrics](https://www.bridgegroupinc.com/research/2025-sdr-models-metrics-report-the-bridge-group) | 2025 |
-| Average SDR tenure is 1.9 years. (vendor survey) | [The Bridge Group, SDR Models and Metrics](https://www.bridgegroupinc.com/research/2025-sdr-models-metrics-report-the-bridge-group) | 2025 |
-| Median annual SDR attrition is 40%. (vendor survey) | [The Bridge Group, SDR Models and Metrics](https://www.bridgegroupinc.com/research/2025-sdr-models-metrics-report-the-bridge-group) | 2025 |
-| The median expected seller ramp time is 3 months (mean 3.5 months); 24% of companies expect 6 months or more. (vendor survey) | [SBI and Revenue Enablement Society benchmarks](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) | 2025 |
-| 54% of companies use time to productivity to judge enablement, and 54% use time to first sale. (vendor survey) | [SBI and Revenue Enablement Society benchmarks](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) | 2025 |
+| Statistic | Source (linked) |
+|---|---|
+| Average account executive ramp time to full productivity is 6.2 months, the highest in the study's history (158 companies). (vendor survey) | [The Bridge Group, AE Models, Motions and Metrics, 2026](https://www.bridgegroupinc.com/research/2026-ae-models-motions-metrics) |
+| Account executives are hired with 3.7 years of experience on average, up from 2.7 years in 2022. (vendor survey) | [The Bridge Group, AE Models, Motions and Metrics, 2026](https://www.bridgegroupinc.com/research/2026-ae-models-motions-metrics) |
+| 48% of account executives are at quota, down from 51% in 2024. (vendor survey) | [The Bridge Group, AE Models, Motions and Metrics, 2026](https://www.bridgegroupinc.com/research/2026-ae-models-motions-metrics) |
+| Average SDR ramp time is 3.0 months, the lowest since 2010 (351 companies). (vendor survey) | [The Bridge Group, SDR Models and Metrics, 2025](https://www.bridgegroupinc.com/research/2025-sdr-models-metrics-report-the-bridge-group) |
+| Average SDR tenure is 1.9 years. (vendor survey) | [The Bridge Group, SDR Models and Metrics, 2025](https://www.bridgegroupinc.com/research/2025-sdr-models-metrics-report-the-bridge-group) |
+| Median annual SDR attrition is 40%. (vendor survey) | [The Bridge Group, SDR Models and Metrics, 2025](https://www.bridgegroupinc.com/research/2025-sdr-models-metrics-report-the-bridge-group) |
+| The median expected seller ramp time is 3 months (mean 3.5 months); 24% of companies expect 6 months or more. (vendor survey) | [SBI and Revenue Enablement Society benchmarks, 2025](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) |
+| 54% of companies use time to productivity to judge enablement, and 54% use time to first sale. (vendor survey) | [SBI and Revenue Enablement Society benchmarks, 2025](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) |
 
 [Ramp time](/glossary/#ramp-time) is worth tracking per cohort. A six-month ramp means half a year of salary before full quota.
 
@@ -88,16 +88,16 @@ New account executives now take longer to reach full productivity than at any po
 
 Managers say they coach. Sellers say they rarely get feedback. The gap shows up in every recent survey.
 
-| Statistic | Source (linked) | Year |
-|---|---|---|
-| 46% of sellers rarely get feedback on their sales conversations. (vendor survey) | [Salesforce State of Sales, 7th edition](https://www.salesforce.com/news/stories/state-of-sales-report-announcement-2026/) | 2026 |
-| 94% of sales managers say regular coaching is part of their process, but 53% of sellers say they get coaching quarterly or less (100 sellers and managers). (vendor survey) | [Salesloft Sales Skills Gap research](https://www.salesloft.com/company/newsroom/new-salesloft-research-uncovers-the-most-critical-sales-skill-gaps-in-2025) | 2025 |
-| 37% of sellers rarely or never receive personalized feedback. (vendor survey) | [Salesloft Sales Skills Gap research](https://www.salesloft.com/company/newsroom/new-salesloft-research-uncovers-the-most-critical-sales-skill-gaps-in-2025) | 2025 |
-| 62% of sales organizations have a dedicated sales manager training program; of those, 34% trained all managers in the previous 12 months. (vendor survey) | [SBI and Revenue Enablement Society benchmarks](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) | 2025 |
-| Sales coaching is a top-three manager training priority for 72% of teams with a manager program. (vendor survey) | [SBI and Revenue Enablement Society benchmarks](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) | 2025 |
-| 60% of sales organizations have no sales manager playbook. (vendor survey) | [SBI and Revenue Enablement Society benchmarks](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) | 2025 |
-| 46% of commercial leaders rate their sales managers as effective at managing sales performance. (vendor survey) | [SBI and Revenue Enablement Society benchmarks](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) | 2025 |
-| Sellers talk 57% of the time on calls in won deals and 62% in lost deals (326,000 recorded calls). (vendor survey) | [Gong, talk-to-listen ratio analysis](https://www.gong.io/blog/talk-to-listen-conversion-ratio) | 2025 |
+| Statistic | Source (linked) |
+|---|---|
+| 46% of sellers rarely get feedback on their sales conversations. (vendor survey) | [Salesforce State of Sales, 7th edition, 2026](https://www.salesforce.com/news/stories/state-of-sales-report-announcement-2026/) |
+| 94% of sales managers say regular coaching is part of their process, but 53% of sellers say they get coaching quarterly or less (100 sellers and managers). (vendor survey) | [Salesloft Sales Skills Gap research, 2025](https://www.salesloft.com/company/newsroom/new-salesloft-research-uncovers-the-most-critical-sales-skill-gaps-in-2025) |
+| 37% of sellers rarely or never receive personalized feedback. (vendor survey) | [Salesloft Sales Skills Gap research, 2025](https://www.salesloft.com/company/newsroom/new-salesloft-research-uncovers-the-most-critical-sales-skill-gaps-in-2025) |
+| 62% of sales organizations have a dedicated sales manager training program; of those, 34% trained all managers in the previous 12 months. (vendor survey) | [SBI and Revenue Enablement Society benchmarks, 2025](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) |
+| Sales coaching is a top-three manager training priority for 72% of teams with a manager program. (vendor survey) | [SBI and Revenue Enablement Society benchmarks, 2025](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) |
+| 60% of sales organizations have no sales manager playbook. (vendor survey) | [SBI and Revenue Enablement Society benchmarks, 2025](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) |
+| 46% of commercial leaders rate their sales managers as effective at managing sales performance. (vendor survey) | [SBI and Revenue Enablement Society benchmarks, 2025](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) |
+| Sellers talk 57% of the time on calls in won deals and 62% in lost deals (326,000 recorded calls). (vendor survey) | [Gong, talk-to-listen ratio analysis, 2025](https://www.gong.io/blog/talk-to-listen-conversion-ratio) |
 
 Survey answers about coaching frequency are self-reported. A measured version is [coaching coverage](/guides/sales-coaching-coverage/): the share of reps with at least one documented coaching conversation in the last 30 days.
 
@@ -105,17 +105,17 @@ Survey answers about coaching frequency are self-reported. A measured version is
 
 Most enablement teams are small, and each person supports dozens of sellers. Teams carry a wide scope but rate themselves weakest at measurement.
 
-| Statistic | Source (linked) | Year |
-|---|---|---|
-| The most common enablement team size is 2 to 4 people (33.8% of teams), followed by one-person teams (31%) (150 respondents). (community survey) | [Sales Enablement Collective, Landscape Report](https://www.salesenablementcollective.com/sales-enablement-landscape-report-2023/) | 2023 |
-| The median number of quota-carrying sellers per enablement FTE is 41 on teams of 2 to 4, 53 on teams of 5 to 9 and 84 on teams of 10 or more (118 companies). (vendor survey) | [SBI and Revenue Enablement Society benchmarks](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) | 2025 |
-| 89% of enablement teams have measurement and analytics in scope, but only 44% rate their proficiency at it as high or very high. (vendor survey) | [SBI and Revenue Enablement Society benchmarks](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) | 2025 |
-| Quota attainment is the most used measure of enablement (78% of companies), followed by sales activity KPIs (77%) and training completion rates (74%). (vendor survey) | [SBI and Revenue Enablement Society benchmarks](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) | 2025 |
-| 96% of enablement professionals receive performance-based variable pay. (vendor survey) | [SBI and Revenue Enablement Society benchmarks](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) | 2025 |
-| 84% of enablement professionals have quota-carrying sales experience. (vendor survey) | [SBI and Revenue Enablement Society benchmarks](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) | 2025 |
-| 41.9% of enablement teams reported increased budgets in 2025 (more than 100 enablement professionals). (vendor survey) | [Spekit and Sales Enablement Collective, Impact of Enablement](https://www.newswire.com/news/new-research-reveals-the-hidden-cost-of-traditional-enablement-22554701) | 2025 |
-| Fewer than one in four companies invest in enablement or alignment systems (463 sales and revenue leaders). (vendor survey) | [Highspot, GTM Performance Gap Report](https://www.highspot.com/blog/highspot-study-finds-ai-failing-sales-teams/) | 2025 |
-| US training expenditure rose 4.9% to $102.8 billion in 2025; spend per learner was $874, up from $774. | [Training magazine, Training Industry Report](https://trainingmag.com/2025-training-industry-report/) | 2025 |
+| Statistic | Source (linked) |
+|---|---|
+| The most common enablement team size is 2 to 4 people (33.8% of teams), followed by one-person teams (31%) (150 respondents). (community survey) | [Sales Enablement Collective, Landscape Report, 2023](https://www.salesenablementcollective.com/sales-enablement-landscape-report-2023/) |
+| The median number of quota-carrying sellers per enablement person is 41 on teams of 2 to 4, 53 on teams of 5 to 9 and 84 on teams of 10 or more (118 companies). (vendor survey) | [SBI and Revenue Enablement Society benchmarks, 2025](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) |
+| 89% of enablement teams have measurement and analytics in scope, but only 44% rate their proficiency at it as high or very high. (vendor survey) | [SBI and Revenue Enablement Society benchmarks, 2025](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) |
+| Quota attainment is the most used measure of enablement (78% of companies), followed by sales activity KPIs (77%) and training completion rates (74%). (vendor survey) | [SBI and Revenue Enablement Society benchmarks, 2025](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) |
+| 96% of enablement professionals receive performance-based variable pay. (vendor survey) | [SBI and Revenue Enablement Society benchmarks, 2025](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) |
+| 84% of enablement professionals have quota-carrying sales experience. (vendor survey) | [SBI and Revenue Enablement Society benchmarks, 2025](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) |
+| 41.9% of enablement teams reported increased budgets in 2025 (more than 100 enablement professionals). (vendor survey) | [Spekit and Sales Enablement Collective, Impact of Enablement, 2025](https://www.newswire.com/news/new-research-reveals-the-hidden-cost-of-traditional-enablement-22554701) |
+| Fewer than one in four companies invest in enablement or alignment systems (463 sales and revenue leaders). (vendor survey) | [Highspot, GTM Performance Gap Report, 2025](https://www.highspot.com/blog/highspot-study-finds-ai-failing-sales-teams/) |
+| US training expenditure rose 4.9% to $102.8 billion in 2025; spend per learner was $874, up from $774. | [Training magazine, Training Industry Report, 2025](https://trainingmag.com/2025-training-industry-report/) |
 
 Our own rule of thumb is one enablement person per 25 to 50 reps. The [team size guide](/guides/sales-enablement-team-size/) shows how to size it against your plan.
 
@@ -123,16 +123,16 @@ Our own rule of thumb is one enablement person per 25 to 50 reps. The [team size
 
 Sellers have more tools than they use, and tool overload is linked to missed quota. Low adoption usually means nobody had time to fill and run the tool.
 
-| Statistic | Source (linked) | Year |
-|---|---|---|
-| 50% of sellers feel overwhelmed by the amount of technology their job requires; these sellers are 45% less likely to attain quota (1,026 sellers). | [Gartner sales survey](https://www.gartner.com/en/newsroom/press-releases/2024-09-16-gartner-sales-survey-reveals-sellers-who-partner-with-ai-re-three-point-seven-times-more-likely-to-meet-quota) | 2024 |
-| 72% of sellers feel overwhelmed by the number of skills their job requires. | [Gartner sales survey](https://www.gartner.com/en/newsroom/press-releases/2024-09-16-gartner-sales-survey-reveals-sellers-who-partner-with-ai-re-three-point-seven-times-more-likely-to-meet-quota) | 2024 |
-| 80% of enablement professionals say reps do not use at least 40% of their platform's features. (vendor survey) | [Spekit and Sales Enablement Collective, Impact of Enablement](https://www.newswire.com/news/new-research-reveals-the-hidden-cost-of-traditional-enablement-22554701) | 2025 |
-| Fewer than 23% of enablement teams use a platform that supports just-in-time content delivery. (vendor survey) | [Spekit and Sales Enablement Collective, Impact of Enablement](https://www.newswire.com/news/new-research-reveals-the-hidden-cost-of-traditional-enablement-22554701) | 2025 |
-| Reps spend 70% of their time on non-selling tasks (5,500 sales professionals). (vendor survey) | [Salesforce State of Sales, 6th edition](https://www.salesforce.com/news/stories/sales-ai-statistics-2024/) | 2024 |
-| The average seller spends 40% of their time selling; Gen Z reps spend 35% (4,050 sales professionals). (vendor survey) | [Salesforce State of Sales, 7th edition](https://www.salesforce.com/news/stories/state-of-sales-report-announcement-2026/) | 2026 |
-| Only 35% of sales professionals completely trust the accuracy of their organization's data. (vendor survey) | [Salesforce State of Sales, 6th edition](https://www.salesforce.com/news/stories/sales-ai-statistics-2024/) | 2024 |
-| 51% of sales leaders with AI say disconnected systems are slowing their AI initiatives. (vendor survey) | [Salesforce State of Sales, 7th edition](https://www.salesforce.com/news/stories/state-of-sales-report-announcement-2026/) | 2026 |
+| Statistic | Source (linked) |
+|---|---|
+| 50% of sellers feel overwhelmed by the amount of technology their job requires; these sellers are 45% less likely to attain quota (1,026 sellers). | [Gartner sales survey, 2024](https://www.gartner.com/en/newsroom/press-releases/2024-09-16-gartner-sales-survey-reveals-sellers-who-partner-with-ai-re-three-point-seven-times-more-likely-to-meet-quota) |
+| 72% of sellers feel overwhelmed by the number of skills their job requires. | [Gartner sales survey, 2024](https://www.gartner.com/en/newsroom/press-releases/2024-09-16-gartner-sales-survey-reveals-sellers-who-partner-with-ai-re-three-point-seven-times-more-likely-to-meet-quota) |
+| 80% of enablement professionals say reps do not use at least 40% of their platform's features. (vendor survey) | [Spekit and Sales Enablement Collective, Impact of Enablement, 2025](https://www.newswire.com/news/new-research-reveals-the-hidden-cost-of-traditional-enablement-22554701) |
+| Fewer than 23% of enablement teams use a platform that supports just-in-time content delivery. (vendor survey) | [Spekit and Sales Enablement Collective, Impact of Enablement, 2025](https://www.newswire.com/news/new-research-reveals-the-hidden-cost-of-traditional-enablement-22554701) |
+| Reps spend 70% of their time on non-selling tasks (5,500 sales professionals). (vendor survey) | [Salesforce State of Sales, 6th edition, 2024](https://www.salesforce.com/news/stories/sales-ai-statistics-2024/) |
+| The average seller spends 40% of their time selling; Gen Z reps spend 35% (4,050 sales professionals). (vendor survey) | [Salesforce State of Sales, 7th edition, 2026](https://www.salesforce.com/news/stories/state-of-sales-report-announcement-2026/) |
+| Only 35% of sales professionals completely trust the accuracy of their organization's data. (vendor survey) | [Salesforce State of Sales, 6th edition, 2024](https://www.salesforce.com/news/stories/sales-ai-statistics-2024/) |
+| 51% of sales leaders with AI say disconnected systems are slowing their AI initiatives. (vendor survey) | [Salesforce State of Sales, 7th edition, 2026](https://www.salesforce.com/news/stories/state-of-sales-report-announcement-2026/) |
 
 To test your own tools, divide annual license cost by reps active in the last 30 days. The [cost per active user calculator](/tools/cost-per-active-user-calculator/) does the arithmetic.
 
@@ -140,23 +140,23 @@ To test your own tools, divide annual license cost by reps active in the last 30
 
 Nearly every sales organization now uses AI, and agents are spreading fast. The evidence that AI improves revenue is weaker, and most of it is correlational.
 
-| Statistic | Source (linked) | Year |
-|---|---|---|
-| 87% of sales organizations use some form of AI. (vendor survey) | [Salesforce State of Sales, 7th edition](https://www.salesforce.com/news/stories/state-of-sales-report-announcement-2026/) | 2026 |
-| 54% of sellers have used AI agents, and nearly 9 in 10 plan to by 2027. (vendor survey) | [Salesforce State of Sales, 7th edition](https://www.salesforce.com/news/stories/state-of-sales-report-announcement-2026/) | 2026 |
-| Sellers expect AI agents to cut prospect research time by 34% and email drafting time by 36%. (vendor survey) | [Salesforce State of Sales, 7th edition](https://www.salesforce.com/news/stories/state-of-sales-report-announcement-2026/) | 2026 |
-| 83% of sales teams with AI saw revenue growth, against 66% of teams without AI. (vendor survey) | [Salesforce State of Sales, 6th edition](https://www.salesforce.com/news/stories/sales-ai-statistics-2024/) | 2024 |
-| Sellers who effectively partner with AI tools are 3.7 times more likely to meet quota. | [Gartner sales survey](https://www.gartner.com/en/newsroom/press-releases/2024-09-16-gartner-sales-survey-reveals-sellers-who-partner-with-ai-re-three-point-seven-times-more-likely-to-meet-quota) | 2024 |
-| AI tools save sellers an average of 4.8 hours a week (210 sales leaders, January to February 2026). | [Gartner survey](https://www.gartner.com/en/newsroom/press-releases/2026-05-19-gartner-survey-finds-ai-saves-sellers-nearly-five-hours-per-week-yet-seventy-two-percent-of-sales-organizations-fail-to-reinvest-time-in-high-value-activities) | 2026 |
-| 72% of sales organizations fail to reinvest AI time savings in high-value activities. | [Gartner survey](https://www.gartner.com/en/newsroom/press-releases/2026-05-19-gartner-survey-finds-ai-saves-sellers-nearly-five-hours-per-week-yet-seventy-two-percent-of-sales-organizations-fail-to-reinvest-time-in-high-value-activities) | 2026 |
-| Organizations that upskill sellers on AI are 2.4 times more likely to achieve strong revenue growth (227 chief sales officers). | [Gartner survey](https://www.gartner.com/en/newsroom/press-releases/2026-05-20-gartner-survey-finds-sales-organizations-that-provide-ai-enabled-next-best-actions-are-two-point-six-times-more-likely-to-achieve-commercial-growth) | 2026 |
-| Prediction: by 2027, 95% of sellers' research workflows will begin with AI, up from less than 20% in 2024. | [Gartner](https://www.gartner.com/en/newsroom/press-releases/2026-05-20-gartner-survey-finds-sales-organizations-that-provide-ai-enabled-next-best-actions-are-two-point-six-times-more-likely-to-achieve-commercial-growth) | 2026 |
-| Prediction: by 2028, AI agents will outnumber sellers ten to one, yet fewer than 40% of sellers will report that agents improved their productivity. | [Gartner](https://www.gartner.com/en/newsroom/press-releases/2025-11-18-gartner-predicts-by-2028-ai-agents-will-outnumber-sellers-by-10x-yet-fewer-than-40-percent-of-sellers-will-report-ai-agents-improved-productivity) | 2025 |
-| Prediction: by 2029, sales organizations with AI-driven enablement will achieve 40% faster sales stage velocity than those using traditional enablement. | [Gartner](https://www.gartner.com/en/newsroom/press-releases/2026-04-01-gartner-predicts-ai-driven-sales-enablement-will-deliver-40-percent-faster-sales-stage-velocity-than-traditional-enablement-methods-by-20291) | 2026 |
-| Only 28% of sales and revenue leaders say AI is improving revenue-driving sales performance (463 leaders, June 2025). (vendor survey) | [Highspot, GTM Performance Gap Report](https://www.highspot.com/blog/highspot-study-finds-ai-failing-sales-teams/) | 2025 |
-| Account executives in the top third for AI engagement were at quota 57% of the time, against 39% for the bottom third (observational). (vendor survey) | [The Bridge Group, AE Models, Motions and Metrics](https://www.bridgegroupinc.com/research/2026-ae-models-motions-metrics) | 2026 |
-| 89% of B2B buyers used generative AI in at least one stage of their purchasing process. | [Forrester, Buyers' Journey Survey 2024](https://www.forrester.com/blogs/the-future-of-b2b-buying-will-come-slowly-and-then-all-at-once/) | 2024 |
-| Almost 95% of buyers expect to use generative AI to support their purchase decisions within 12 months. | [Forrester, State of Business Buying 2024](https://www.forrester.com/press-newsroom/forrester-the-state-of-business-buying-2024/) | 2024 |
+| Statistic | Source (linked) |
+|---|---|
+| 87% of sales organizations use some form of AI. (vendor survey) | [Salesforce State of Sales, 7th edition, 2026](https://www.salesforce.com/news/stories/state-of-sales-report-announcement-2026/) |
+| 54% of sellers have used AI agents, and nearly 9 in 10 plan to by 2027. (vendor survey) | [Salesforce State of Sales, 7th edition, 2026](https://www.salesforce.com/news/stories/state-of-sales-report-announcement-2026/) |
+| Sellers expect AI agents to cut prospect research time by 34% and email drafting time by 36%. (vendor survey) | [Salesforce State of Sales, 7th edition, 2026](https://www.salesforce.com/news/stories/state-of-sales-report-announcement-2026/) |
+| 83% of sales teams with AI saw revenue growth, against 66% of teams without AI. (vendor survey) | [Salesforce State of Sales, 6th edition, 2024](https://www.salesforce.com/news/stories/sales-ai-statistics-2024/) |
+| Sellers who effectively partner with AI tools are 3.7 times more likely to meet quota. | [Gartner sales survey, 2024](https://www.gartner.com/en/newsroom/press-releases/2024-09-16-gartner-sales-survey-reveals-sellers-who-partner-with-ai-re-three-point-seven-times-more-likely-to-meet-quota) |
+| AI tools save sellers an average of 4.8 hours a week (210 sales leaders, January to February 2026). | [Gartner survey, 2026](https://www.gartner.com/en/newsroom/press-releases/2026-05-19-gartner-survey-finds-ai-saves-sellers-nearly-five-hours-per-week-yet-seventy-two-percent-of-sales-organizations-fail-to-reinvest-time-in-high-value-activities) |
+| 72% of sales organizations fail to reinvest AI time savings in high-value activities. | [Gartner survey, 2026](https://www.gartner.com/en/newsroom/press-releases/2026-05-19-gartner-survey-finds-ai-saves-sellers-nearly-five-hours-per-week-yet-seventy-two-percent-of-sales-organizations-fail-to-reinvest-time-in-high-value-activities) |
+| Organizations that upskill sellers on AI are 2.4 times more likely to achieve strong revenue growth (227 chief sales officers). | [Gartner survey, 2026](https://www.gartner.com/en/newsroom/press-releases/2026-05-20-gartner-survey-finds-sales-organizations-that-provide-ai-enabled-next-best-actions-are-two-point-six-times-more-likely-to-achieve-commercial-growth) |
+| Prediction: by 2027, 95% of sellers' research workflows will begin with AI, up from less than 20% in 2024. | [Gartner, 2026](https://www.gartner.com/en/newsroom/press-releases/2026-05-20-gartner-survey-finds-sales-organizations-that-provide-ai-enabled-next-best-actions-are-two-point-six-times-more-likely-to-achieve-commercial-growth) |
+| Prediction: by 2028, AI agents will outnumber sellers ten to one, yet fewer than 40% of sellers will report that agents improved their productivity. | [Gartner, 2025](https://www.gartner.com/en/newsroom/press-releases/2025-11-18-gartner-predicts-by-2028-ai-agents-will-outnumber-sellers-by-10x-yet-fewer-than-40-percent-of-sellers-will-report-ai-agents-improved-productivity) |
+| Prediction: by 2029, sales organizations with AI-driven enablement will achieve 40% faster sales stage velocity than those using traditional enablement. | [Gartner, 2026](https://www.gartner.com/en/newsroom/press-releases/2026-04-01-gartner-predicts-ai-driven-sales-enablement-will-deliver-40-percent-faster-sales-stage-velocity-than-traditional-enablement-methods-by-20291) |
+| Only 28% of sales and revenue leaders say AI is improving revenue-driving sales performance (463 leaders, June 2025). (vendor survey) | [Highspot, GTM Performance Gap Report, 2025](https://www.highspot.com/blog/highspot-study-finds-ai-failing-sales-teams/) |
+| Account executives in the top third for AI engagement were at quota 57% of the time, against 39% for the bottom third (observational). (vendor survey) | [The Bridge Group, AE Models, Motions and Metrics, 2026](https://www.bridgegroupinc.com/research/2026-ae-models-motions-metrics) |
+| 89% of B2B buyers used generative AI in at least one stage of their purchasing process. | [Forrester, Buyers' Journey Survey 2024](https://www.forrester.com/blogs/the-future-of-b2b-buying-will-come-slowly-and-then-all-at-once/) |
+| Almost 95% of buyers expect to use generative AI to support their purchase decisions within 12 months. | [Forrester, State of Business Buying 2024](https://www.forrester.com/press-newsroom/forrester-the-state-of-business-buying-2024/) |
 
 For where AI pays in enablement work, and where it does not, see [AI in sales enablement](/guides/ai-in-sales-enablement/).
 
@@ -164,14 +164,14 @@ For where AI pays in enablement work, and where it does not, see [AI in sales en
 
 Buyers notice when supplier content and seller messages disagree, and consistency pays. Inside the company, much of what enablement teams produce is out of date or unused.
 
-| Statistic | Source (linked) | Year |
-|---|---|---|
-| 69% of B2B buyers report inconsistencies between a supplier's website and what its sellers tell them. | [Gartner sales survey](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-sales-survey-finds-61-percent-of-b2b-buyers-prefer-a-rep-free-buying-experience) | 2025 |
-| Buyers who encounter consistent information from supplier sources are 2.89 times more likely to complete a high-quality, low-regret deal. | [Gartner](https://www.gartner.com/en/newsroom/press-releases/2023-05-17-how-revenue-enablement-helps-sales-organizations-exceed-performance-targets) | 2023 |
-| 24.2% of enablement professionals say more than 80% of the content they create goes unused. (vendor survey) | [Spekit and Sales Enablement Collective, Impact of Enablement](https://www.newswire.com/news/new-research-reveals-the-hidden-cost-of-traditional-enablement-22554701) | 2025 |
-| 48.8% of enablement professionals say at least 40% of their collateral is out of date. (vendor survey) | [Spekit and Sales Enablement Collective, Impact of Enablement](https://www.newswire.com/news/new-research-reveals-the-hidden-cost-of-traditional-enablement-22554701) | 2025 |
-| 90% of enablement teams are responsible for content creation and curation. (vendor survey) | [SBI and Revenue Enablement Society benchmarks](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) | 2025 |
-| 57% of companies use content utilization rates to judge enablement. (vendor survey) | [SBI and Revenue Enablement Society benchmarks](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) | 2025 |
+| Statistic | Source (linked) |
+|---|---|
+| 69% of B2B buyers report inconsistencies between a supplier's website and what its sellers tell them. | [Gartner sales survey, 2025](https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-sales-survey-finds-61-percent-of-b2b-buyers-prefer-a-rep-free-buying-experience) |
+| Buyers who encounter consistent information from supplier sources are 2.89 times more likely to complete a high-quality, low-regret deal. | [Gartner, 2023](https://www.gartner.com/en/newsroom/press-releases/2023-05-17-how-revenue-enablement-helps-sales-organizations-exceed-performance-targets) |
+| 24.2% of enablement professionals say more than 80% of the content they create goes unused. (vendor survey) | [Spekit and Sales Enablement Collective, Impact of Enablement, 2025](https://www.newswire.com/news/new-research-reveals-the-hidden-cost-of-traditional-enablement-22554701) |
+| 48.8% of enablement professionals say at least 40% of their collateral is out of date. (vendor survey) | [Spekit and Sales Enablement Collective, Impact of Enablement, 2025](https://www.newswire.com/news/new-research-reveals-the-hidden-cost-of-traditional-enablement-22554701) |
+| 90% of enablement teams are responsible for content creation and curation. (vendor survey) | [SBI and Revenue Enablement Society benchmarks, 2025](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) |
+| 57% of companies use content utilization rates to judge enablement. (vendor survey) | [SBI and Revenue Enablement Society benchmarks, 2025](https://index.sbigrowth.com/hubfs/Modern%20Enablement%20Benchmarks%20Report%20-%20February%202025.pdf) |
 
 ## How to use these numbers
 
@@ -190,7 +190,7 @@ If you want to see how your team's capacity compares with what your sales plan n
 
 We checked every statistic on 6 November 2026. Each number was confirmed in the linked source, or in the publisher's own press release or announcement for that research, before it was added. We dropped any number we could not trace to a primary or publisher source, including several widely repeated sales statistics.
 
-- **Year** is the year the source was published. Survey fieldwork is often the year before.
+- **The year after each source** is the year it was published. Survey fieldwork is often the year before.
 - **(vendor survey)** marks research published by a company that sells sales or enablement software or services. **(community survey)** marks research from a practitioner membership group. Unmarked rows come from analyst firms, an industry publication or peer-reviewed journals.
 - Where a source gives a sample size, we include it. Percentages are as published; we have not recalculated them.
 - Gartner and Forrester full reports are paywalled. For those rows we rely on the publisher's public press release.
@@ -212,7 +212,7 @@ The Bridge Group's 2026 study puts average account executive ramp at 6.2 months,
 
 ### How many sellers does one enablement person support?
 
-An SBI and Revenue Enablement Society survey from 2025 found a median of 41 sellers per enablement FTE on teams of 2 to 4 people, 53 on teams of 5 to 9, and 84 on teams of 10 or more. Our own rule of thumb is one enablement person per 25 to 50 reps, depending on how much onboarding, launch and coaching work the plan needs.
+An SBI and Revenue Enablement Society survey from 2025 found a median of 41 sellers per enablement person on teams of 2 to 4 people, 53 on teams of 5 to 9, and 84 on teams of 10 or more. Our own rule of thumb is one enablement person per 25 to 50 reps, depending on how much onboarding, launch and coaching work the plan needs.
 
 ### How quickly do salespeople forget training?
 
@@ -258,7 +258,7 @@ Gartner's 2026 survey of 210 sales leaders found AI tools save sellers an averag
 
 ---
 
-# Preparing sales enablement for AI agents: playbooks, permissions and MCP
+# Getting your sales playbook ready for AI agents
 
 > To prepare sales enablement for AI agents, do four things. Rewrite the playbook so software can check it: named behaviors, scored rubrics, clear stages. Publish a permission table for what agents may read, draft, update or never touch. Expose content through MCP connectors with precise tool descriptions. Then measure behavior and outcomes, because agents make login metrics meaningless.
 
@@ -272,7 +272,7 @@ Source: https://enablement.works/guides/ai-agents-sales-enablement/ · Updated 2
 - When agents do the clicking, login and usage metrics fade, so enablement must report behavior on calls and outcomes.
 - Gartner predicts AI agents will outnumber sellers 10 to 1 by 2028, yet fewer than 40 percent of sellers will say the agents improved productivity.
 
-[AI agents](/glossary/#ai-agent) are moving into sales work: preparing calls, drafting follow-ups, updating the CRM, scoring practice. Gartner predicts that by 2028 AI agents will outnumber sellers 10 to 1, yet fewer than 40 percent of sellers will say the agents improved their productivity. Gartner's analyst put the reason plainly: agents are only as effective as the systems they operate within. This guide covers what enablement must change so agents help rather than add noise: the playbook, the permissions, the connectors and the metrics.
+Sales enablement gets ready for [AI agents](/glossary/#ai-agent) by fixing four things: the playbook, the permissions, the connectors and the metrics. Agents are moving into sales work: preparing calls, drafting follow-ups, updating the CRM, scoring practice. Gartner predicts that by 2028 AI agents will outnumber sellers 10 to 1, yet fewer than 40 percent of sellers will say the agents improved their productivity. Gartner's analyst put the reason plainly: agents are only as effective as the systems they operate within. This guide shows what to change in each of the four.
 
 ## What is MCP, in plain terms?
 
@@ -426,7 +426,7 @@ Source: https://enablement.works/guides/ai-in-sales-enablement/ · Updated 2026-
 - Hours saved by AI raise enablement output per dollar only if they move into launch, reinforcement and measurement.
 - The main risk in AI-drafted enablement content is false precision: plausible dates, owners and claims that no source supports.
 
-AI has made sales enablement assets cheap. A battlecard, a call script, a roleplay scenario or a short training video took days a few years ago. Now a first draft takes minutes. Yet in many teams, the return on enablement has not moved. This guide explains why, shows where AI saves real money, and shows where it does not.
+AI saves sales enablement money on drafting, and very little on the work that comes after the draft. A battlecard, a call script, a roleplay scenario or a short training video took days a few years ago. Now a first draft takes minutes. Yet in many teams, the return on enablement has not moved, because the expensive work is deciding what the field needs, launching it and chasing completion. This guide shows where AI saves real money and where it does not.
 
 ## Why hasn't cheaper content made enablement cheaper?
 
@@ -566,7 +566,7 @@ Source: https://enablement.works/guides/ai-roleplay-sales-training/ · Updated 2
 - Manager reinforcement can be one question in the existing one-to-one: what did you score on this scenario, and what will you try next?
 - Judge a pilot on weekly active practice in week six and score change, not on launch-week logins.
 
-Most sales organizations have bought, piloted or demoed an AI roleplay tool. The demos are convincing: a realistic buyer pushes back on price, the rep responds, the AI gives feedback. Then a common pattern follows. Usage peaks in launch week and falls away within a month. This guide explains the three conditions that decide whether AI roleplay pays back, how to run a pilot, and what to measure.
+AI roleplay pays back when reps practice often, every session is scored against a shared rubric, and managers ask about the scores. Most sales organizations have bought, piloted or demoed an AI roleplay tool, and the demos are convincing. Then a common pattern follows: usage peaks in launch week and falls away within a month. This guide explains the three conditions, how to run a pilot, and what to measure.
 
 ## What are the three conditions for AI roleplay payback?
 
@@ -730,7 +730,7 @@ Source: https://enablement.works/guides/buying-group-consensus/ · Updated 2026-
 - The seller's job shifts from winning the champion to helping the group agree on the problem and what it costs.
 - Ask one question on every call: who else needs to agree with this?
 
-Most sales methods still center on the [champion](/glossary/#champion): the person inside the buyer who wants the change. The champion matters. But the champion is now one voice in a crowded room, and most of that room never meets the seller. This guide gives the current numbers on [buying groups](/glossary/#buying-group), explains why consensus predicts deal quality, and sets out a practical kit for selling to the whole group.
+A champion cannot carry a B2B deal alone: you have to sell to the whole [buying group](/glossary/#buying-group). Most sales methods still center on the [champion](/glossary/#champion), the person inside the buyer who wants the change. The champion matters, but is now one voice in a crowded room, and most of that room never meets the seller. This guide gives the current numbers on buying groups, explains why consensus predicts deal quality, and sets out a practical kit for selling to the whole group.
 
 ## How big is a B2B buying group in 2026?
 
@@ -879,7 +879,7 @@ Source: https://enablement.works/guides/continuous-sales-training/ · Updated 20
 - Our rule: if a skill comes up on fewer than one call a week, practice it in a scored simulation first.
 - Research on spaced practice finds that spreading practice over time beats the same practice massed into one block.
 
-A two-day sales workshop can be excellent. The room is engaged, the roleplays are sharp, and the feedback forms are glowing. Then Monday arrives, the pipeline review starts, and nobody mentions the workshop again until next year's refresher. The problem is not the quality of the session. It is the shape. This guide explains why one-time events cannot change behavior, how a six-week skill sprint works, and how to plan a year of them.
+One-time sales workshops cannot change behavior. Repeating six-week skill sprints can. A two-day workshop can be excellent: the room is engaged, the roleplays are sharp, and the feedback forms are glowing. Then Monday arrives, the pipeline review starts, and nobody mentions the workshop again until next year's refresher. The problem is not the quality of the session. It is the shape. This guide explains why events fade, how a six-week skill sprint works, and how to plan a year of them.
 
 ## Why do one-time sales training events fail to change behavior?
 
@@ -1032,7 +1032,7 @@ Source: https://enablement.works/guides/cost-per-active-user/ · Updated 2026-11
 - Low usage rarely means a bad tool; it usually means nobody had the hours to fill it, launch programs in it and chase completion.
 - Before a renewal, ask what it would take to double the number of active users, not which tool to switch to.
 
-Every enablement tool has a renewal date, and most renewal conversations start with the wrong number: the price per seat. The number that matters is what each rep who actually uses the tool costs you. This guide gives you the formula, thresholds, a worked example across three tools and a plan for when the number is high.
+Before you renew an enablement tool, check what each rep who actually uses it costs you, not the price per seat. Most renewal conversations start with the seat price, which hides how many seats sit idle. This guide gives you the formula, thresholds, a worked example across three tools and a plan for when the number is high.
 
 ## What is cost per active user?
 
@@ -1091,7 +1091,7 @@ For context across all software, not only enablement: Zylo's 2026 SaaS Managemen
 
 Low usage rarely means a bad tool. It usually means nobody had the hours to fill the tool with current content, build programs in it, launch them properly and chase completion. The tool was bought; the operations were not.
 
-Enablement leaders know this pattern. They were sold a platform and handed a second job: running it. The public data points the same way. In the 2025 Impact of Enablement report from Spekit and the Sales Enablement Collective, 80% of enablement professionals said reps do not use at least 40% of their platform's features, and 48.8% said at least 40% of their collateral is out of date. (The report was co-produced by a platform vendor, so read it as directional.)
+Heads of enablement know this pattern. They were sold a platform and handed a second job: running it. The public data points the same way. In the 2025 Impact of Enablement report from Spekit and the Sales Enablement Collective, 80% of enablement professionals said reps do not use at least 40% of their platform's features, and 48.8% said at least 40% of their collateral is out of date. (The report was co-produced by a platform vendor, so read it as directional.)
 
 There is a cost on the rep side too. Gartner's 2024 survey of 1,026 B2B sellers found that 50% feel overwhelmed by the amount of technology their job needs, and Gartner reported that overwhelmed sellers are 45% less likely to attain quota. A half-used tool is not neutral. It is one more login competing for attention.
 
@@ -1173,7 +1173,7 @@ As AI agents do more work inside sales tools on a rep's behalf, logins may fall 
 
 ---
 
-# How to design a sales enablement pilot that answers the scale question
+# How to run a sales training pilot that tells you whether to roll it out
 
 > Design a sales enablement pilot around the question it must answer, then size it. A readiness pilot of 15–30 reps tests logistics. A proof pilot needs enough reps to compare groups, usually 100 or more, a pre-launch baseline, a team that starts 30 days later, agreed data access and a scale rule written down before launch.
 
@@ -1187,7 +1187,7 @@ Source: https://enablement.works/guides/enablement-pilot-design/ · Updated 2026
 - Low pilot completion is usually a sponsor-network problem, not a content problem; name the three peer leaders the sponsor will enlist.
 - Report week-2 usage against week 1, and relaunch fixes personally to the reps the first version lost.
 
-Pilots get kept small to lower the risk. Then a skeptical sales leader asks whether the program works at 100 reps or more, and the pilot has no answer either way. The risk you avoided by keeping it small comes back as doubt. This guide shows how to design a pilot that answers the question the scale decision depends on.
+A sales training pilot is only worth running if it tells you whether to roll the program out. Pilots get kept small to lower the risk. Then a skeptical sales leader asks whether the program works at 100 reps or more, and the pilot has no answer either way. The risk you avoided comes back as doubt. This guide shows how to size a pilot so it answers that question.
 
 ## What question must the pilot answer?
 
@@ -1341,7 +1341,7 @@ Source: https://enablement.works/guides/enablement-report-for-cro/ · Updated 20
 - Open with a single headline sentence and end with no more than two decisions you need from the CRO.
 - Name one owner for the chain from training to behavior to quota, or the report will keep stopping at completion.
 
-Enablement reports what happened. The CRO asked what changed. That gap explains why so many monthly reports go unread: completion at 94%, attendance up, content views up, and nothing that answers the question a CRO funds, which is whether more sellers will hit quota. This guide gives you a one-page template, a formula for the headline and a filled-in example.
+A monthly enablement report a CRO will read fits on one page and opens with what changed. Most reports show what happened instead: completion at 94%, attendance up, content views up, and nothing that answers the question a CRO funds, which is whether more sellers will hit quota. This guide gives you a one-page template, a formula for the headline and a filled-in example.
 
 ## Why don't CROs read most enablement reports?
 
@@ -1349,7 +1349,7 @@ CROs skip most enablement reports because the reports stop at activity. Completi
 
 The root cause is ownership, not data. Training sits with enablement, behavior sits with frontline managers and quota sits with sales leadership. Nobody owns the hand-off between them, so each piece gets reported alone. The first fix is not a better dashboard. It is naming one owner for the chain from training to quota. If that answer takes more than five seconds, that is the problem.
 
-The reverse error also costs trust. Gartner found that more than two-thirds of enablement leaders measure their impact by pipeline conversion rates, which enablement has little direct effect on ([Gartner](https://www.gartner.com/en/sales/trends/sales-enablement-metrics)). A report that claims whole-funnel numbers gets challenged, and the CRO stops reading the rest.
+The reverse error also costs trust. Gartner found that more than two-thirds of heads of enablement measure their impact by pipeline conversion rates, which enablement has little direct effect on ([Gartner](https://www.gartner.com/en/sales/trends/sales-enablement-metrics)). A report that claims whole-funnel numbers gets challenged, and the CRO stops reading the rest.
 
 The upside is real. Forrester's 2025 B2B Sales Survey found that high-performing sales teams were 37% more likely to measure enablement's impact on the wider organization ([Forrester, 2026](https://www.forrester.com/blogs/from-dread-to-confidence-what-a-live-experiment-revealed-about-revenue-enablements-secret-powers/)).
 
@@ -1490,7 +1490,7 @@ The monthly page tracks programs that are running and asks for small decisions. 
 
 ---
 
-# How to measure sales training effectiveness (and where the signal dies)
+# How to measure sales training: why most data stops at the LMS
 
 > Measure sales training effectiveness by following each skill from delivery to quota: completed, practiced, seen on real calls, then a deal stage that moved. Most reporting stops at completion because call and CRM data sit in other systems. Join training records to call evidence for one skill and one cohort, and measure at 30, 60 and 90 days.
 
@@ -1650,13 +1650,13 @@ Source: https://enablement.works/guides/outsourced-sales-enablement/ · Updated 
 
 ## Key takeaways
 
-- Strategy is the scarce part of enablement; production and operations can be done by others to the enablement leader's standard.
+- Strategy is the scarce part of enablement; production and operations can be done by others to the head of enablement's standard.
 - Keep the decide, approve and present work in-house; hand off the build, load, launch, chase and compile work.
 - Marketing already works this way: an ANA survey found 82% of members run an in-house agency and 92% also use external agencies.
 - Judge a partner on whether it works in your tools and methodology, reviews quality before you see it, and measures beyond completion.
 - A subscription with a fixed production menu and a cap on work in progress keeps scope and cost predictable.
 
-Outsourcing sales enablement does not mean handing your sales strategy to an outside firm. Done well, it means the reverse: your enablement leader keeps the judgment work and stops spending it on production. This guide sets out what to keep, what to hand off, how to choose a partner, which contracts work and what can go wrong.
+Keep the strategy in-house and hand off the production and operations. Outsourcing sales enablement does not mean handing your sales strategy to an outside firm. Done well, it means the reverse: your head of enablement keeps the judgment work and stops spending it on production. This guide sets out what to keep, what to hand off, how to choose a partner, which contracts work and what can go wrong.
 
 ## What is outsourced sales enablement?
 
@@ -1667,7 +1667,7 @@ There are five common forms:
 - **Sales training firms** bring their own methodology and deliver workshops.
 - **Content agencies** design decks, videos and battlecards to a brief.
 - **Freelancers and contractors** add hours for a specific project.
-- **Fractional enablement leaders** provide part-time strategy.
+- **Fractional heads of enablement** provide part-time strategy.
 - **Production and operations partners** build, launch and run programs in your tools, under your strategy.
 
 This guide focuses on the last form, because it addresses the most common gap: the hours between a good plan and a finished, adopted program.
@@ -1692,7 +1692,7 @@ Keep the work that needs your company's judgment and authority. Hand off the wor
 | Choosing three priority behaviors with the CRO | Yes | | Needs authority and access to sales leadership |
 | Approving briefs, claims and final assets | Yes | | Accuracy and compliance are your accountability |
 | Relationships with front-line managers | Yes | | Reinforcement depends on trust |
-| Presenting results to the CRO | Yes | | The enablement leader should own the story |
+| Presenting results to the CRO | Yes | | The head of enablement should own the story |
 | Writing, designing and recording assets | | Yes | Skilled, but repeatable to a standard |
 | Building modules, roleplays and certifications in your tools | | Yes | Hours-heavy and tool-specific |
 | Launching programs, nudging reps, manager lists | | Yes | Routine but time-critical |
@@ -1731,7 +1731,7 @@ Five contract models are common. The right one depends on whether your need is a
 | Subscription with production menu | Monthly fee for a defined volume of assets and a cap on work in progress | Continuous program flow | Needs a clear menu and a visible usage log |
 | Outcome-linked fee | Part of the fee depends on agreed results | Mature measurement | Disputes over attribution |
 
-As one example of the subscription model, Enablement Works starts with a three-week [Diagnostic](/glossary/#enablement-diagnostic) and then runs a 12-month subscription with a fixed production menu, a cap on briefs in production at once, and a monthly report to the CRO.
+As one example of the subscription model, Enablement Works starts with a three-week [Diagnostic](/glossary/#enablement-diagnostic) and then runs a 12-month subscription with a fixed production menu, a cap on projects in progress at a time, and a monthly report to the CRO.
 
 ## Example: what changes when production moves out
 
@@ -1794,7 +1794,7 @@ They should not need to. Programs launch under your sales leader's name, in your
 
 ### What is a fractional head of enablement?
 
-A fractional head of enablement is an experienced enablement leader who works part-time for several companies, usually setting strategy and building the first programs. It suits companies too small for a full-time leader. It is the opposite of a production partner: it outsources strategy rather than production.
+A fractional head of enablement is an experienced enablement professional who works part-time for several companies, usually setting strategy and building the first programs. It suits companies too small for a full-time leader. It is the opposite of a production partner: it outsources strategy rather than production.
 
 ## Sources
 
@@ -1804,7 +1804,7 @@ A fractional head of enablement is an experienced enablement leader who works pa
 
 ---
 
-# Problem-first selling: what buyers still need from sellers when AI handles the information
+# What buyers still need from reps when AI answers the product questions
 
 > Problem-first selling means opening with the buyer's problem, in their words and with their number, before showing your product. When AI handles product information, buyers still need sellers for six jobs: name the problem, put a cost on it, bring one insight they lacked, build consensus, de-risk the plan, and help them justify it internally.
 
@@ -1818,7 +1818,7 @@ Source: https://enablement.works/guides/problem-first-selling/ · Updated 2026-1
 - Gartner found 73% of B2B buyers actively avoid suppliers who send irrelevant outreach; default AI-written email is a fast way to become irrelevant.
 - Build lookalike target lists from why customers changed, not from their firmographic profile.
 
-A buyer can now ask an AI assistant to compare five vendors, summarize their reviews and draft questions for the demo. The product facts that sellers used to carry are a prompt away. So what do buyers still need from a seller? The answer is help with their problem, not more about your catalog. This guide sets out the six jobs that remain, shows what changes in a first meeting, and gives a worked example.
+When AI answers the product questions, buyers still need a rep for one thing: help with their problem. A buyer can now ask an AI assistant to compare five vendors, summarize their reviews and draft questions for the demo. The product facts that sellers used to carry are a prompt away. This guide sets out the six jobs that remain for the rep, a way of selling we call problem-first selling, shows what changes in a first meeting, and gives a worked example.
 
 ## What do buyers still need from sellers when AI handles the information?
 
@@ -1974,7 +1974,7 @@ Source: https://enablement.works/guides/sales-coaching-coverage/ · Updated 2026
 - Three changes make coverage measurable and higher: one shared three-behavior scorecard, a weekly note to each manager, and coverage reported by team.
 - Coverage measures reach, not quality, so pair it with follow-through and call evidence.
 
-Ask a CRO one question: in the last 30 days, what share of your reps had at least one documented coaching conversation with their manager, based on a real call or a roleplay? Most cannot answer it. That number is coaching coverage, and it tells you more about whether enablement will stick than any completion rate. This guide defines it, gives the formula and target ranges, and shows the three changes that make it measurable and higher.
+Coaching coverage is the share of your reps who had a documented coaching conversation with their manager in the last 30 days, and most CROs cannot say what it is. Ask a CRO: in the last 30 days, what share of your reps had at least one documented coaching conversation with their manager, based on a real call or a roleplay? Most cannot answer. That number tells you more about whether enablement will stick than any completion rate. This guide gives the formula and target ranges, and shows the three changes that make it measurable and higher.
 
 ## What is coaching coverage?
 
@@ -2130,7 +2130,7 @@ Source: https://enablement.works/guides/sales-enablement-metrics/ · Updated 202
 - Set every baseline before launch; a baseline taken after launch is already contaminated by the program.
 - Starting one team 30 days before another gives you a comparison group at no extra cost.
 
-Most enablement dashboards report what is easy to count: completions, logins and content views. Those numbers prove that work was delivered. They do not prove that anything changed in the field, and a CRO funds change. This guide sets out the four levels of evidence, the formulas for each, and a simple way to build a comparison that a skeptical finance partner will accept.
+Measure sales enablement at four levels of evidence: activity, practice, behavior on real calls and outcome. Most enablement dashboards report only what is easy to count: completions, logins and content views. Those numbers prove that work was delivered. They do not prove that anything changed in the field, and a CRO funds change. This guide sets out the formula for each level and a simple way to build a comparison that a skeptical finance partner will accept.
 
 ## What are the four levels of evidence?
 
@@ -2151,7 +2151,7 @@ The levels follow the logic of the Kirkpatrick Model, which also moves from lear
 
 Activity metrics do not get funded because they measure what enablement produced, not what the field changed. A CRO plans against quota. A 94% completion rate says nothing about whether more sellers will reach it.
 
-The opposite mistake is just as common. Gartner's research on [sales enablement metrics](https://www.gartner.com/en/sales/trends/sales-enablement-metrics) found that more than two-thirds of enablement leaders measure their impact by pipeline conversion rates, a number enablement has little direct effect on. Overall conversion depends on pricing, product, competition and lead quality. Claiming it invites a fair challenge, and losing that challenge costs credibility.
+The opposite mistake is just as common. Gartner's research on [sales enablement metrics](https://www.gartner.com/en/sales/trends/sales-enablement-metrics) found that more than two-thirds of heads of enablement measure their impact by pipeline conversion rates, a number enablement has little direct effect on. Overall conversion depends on pricing, product, competition and lead quality. Claiming it invites a fair challenge, and losing that challenge costs credibility.
 
 The four levels sit between those two errors. They connect what enablement controls (levels 1 and 2) to what managers control (level 3), then to one business number the behavior should move (level 4). The discipline pays: Forrester's 2025 B2B Sales Survey found that high-performing sales teams were 37% more likely to measure the impact of enablement on the wider organization ([Forrester, 2026](https://www.forrester.com/blogs/from-dread-to-confidence-what-a-live-experiment-revealed-about-revenue-enablements-secret-powers/)).
 
@@ -2287,7 +2287,7 @@ Source: https://enablement.works/guides/sales-enablement-roadmap/ · Updated 202
 - Every program on the roadmap should carry its own reinforcement: practice, a manager ask and checks at day 30, 60 and 90.
 - Keep about 15% of hours in reserve, because sales organizations change direction several times a year.
 
-Most enablement roadmaps are lists of good ideas with dates attached. They fail in the same way: the ideas outnumber the hours, the follow-up is cut first, and by the third quarter the plan is a record of what slipped. This guide builds the roadmap the other way round, starting from capacity and three agreed behaviors.
+A 12-month sales enablement roadmap works when it starts from capacity, not ideas. Most enablement roadmaps are lists of good ideas with dates attached. They fail the same way: the ideas outnumber the hours, the follow-up is cut first, and by the third quarter the plan is a record of what slipped. This guide builds the roadmap the other way round, from capacity and three agreed behaviors.
 
 ## What is a sales enablement roadmap?
 
@@ -2430,7 +2430,7 @@ Review it every quarter with the CRO and re-plan the next quarter in detail. Kee
 
 ---
 
-# Sales enablement ROI: how to measure enablement output per dollar
+# Sales enablement ROI: how to measure what each enablement dollar delivers
 
 > Measure sales enablement ROI in two steps. First, calculate enablement output per dollar: total annual enablement spend set against the outputs that reached the field and were used, such as programs completed on time, reps certified and behaviors seen on calls. Second, link one program to one business outcome, such as ramp time, against a baseline set beforehand.
 
@@ -2443,7 +2443,7 @@ Source: https://enablement.works/guides/sales-enablement-roi/ · Updated 2026-11
 - Classic training ROI is (net program benefits ÷ program costs) × 100, and it only works for one program measured against a baseline or a comparison group.
 - AI made assets cheap, but the asset was never the expensive part, so output per dollar rises only when saved hours go into operations and measurement.
 
-Sales leaders track cost per lead, cost per meeting and cost per closed deal. Almost nobody tracks what each enablement dollar produces. This guide gives you a formula you can run this quarter, the three places the money usually leaks, and an honest way to link one program to revenue.
+Measure sales enablement ROI by setting your total enablement spend against the programs that reached the field and were used. Sales leaders track cost per lead, cost per meeting and cost per closed deal. Almost nobody tracks what each enablement dollar delivers. This guide gives you a formula you can run this quarter, the three places the money usually leaks, and an honest way to link one program to revenue.
 
 ## Why is sales enablement ROI hard to measure?
 
@@ -2492,7 +2492,7 @@ A program without practice and reinforcement fades. Memory research has said thi
 
 ### Leak 3: skilled people doing production work
 
-The third leak is quieter. Enablement leaders, hired for judgment, spend their weeks formatting slides, loading modules, chasing completion and pulling reports by hand. Those hours are paid at strategist rates and produce work that others could do to the same standard.
+The third leak is quieter. Heads of enablement, hired for judgment, spend their weeks formatting slides, loading modules, chasing completion and pulling reports by hand. Those hours are paid at strategist rates and produce work that others could do to the same standard.
 
 ## Why didn't AI raise enablement output per dollar?
 
@@ -2610,7 +2610,7 @@ Source: https://enablement.works/guides/sales-enablement-team-size/ · Updated 2
 - A capacity gap does not disappear; it shows up as kickoffs with no follow-up, late launches and new hires who ramp by shadowing.
 - No verified public benchmark for the enablement-to-rep ratio exists, so treat any single number, including ours, as a starting point.
 
-Most sales plans size the work for enablement in detail: new hires, launches, a kickoff, certifications. Few size the hours. This guide gives you a quick ratio, a more precise hours model and a worked example, so you can put both numbers on one page before the plan is final.
+Our rule of thumb is one sales enablement person for every 25 to 50 quota-carrying reps. Most sales plans size the work for enablement in detail: new hires, launches, a kickoff, certifications. Few size the hours. This guide gives you that quick ratio, a more precise hours model and a worked example, so you can put both numbers on one page before the plan is final.
 
 ## What is the rule of thumb for sales enablement team size?
 
@@ -2792,7 +2792,7 @@ Source: https://enablement.works/guides/sales-enablement-vs-sales-training/ · U
 - If reps can pass the roleplay but do not do it on calls, you have an enablement problem, not a training problem.
 - Revenue enablement extends the same discipline to every customer-facing role, not only sellers.
 
-Sales enablement and sales training are often used as if they mean the same thing. They do not, and the confusion has a cost: companies buy a training program to fix a problem that training cannot fix, then wonder why nothing changed on calls. This guide gives a plain definition of each, a side-by-side comparison, a way to decide which one you need, and how the two work together.
+Sales training builds skills. Sales enablement is the wider, ongoing discipline that gives sellers training plus the content, tools and coaching to use it. The two are often used as if they mean the same thing, and the confusion has a cost: companies buy a training program to fix a problem that training cannot fix, then wonder why nothing changed on calls. This guide gives a plain definition of each, a side-by-side comparison, a way to decide which one you need, and how the two work together.
 
 ## What is the difference between sales enablement and sales training?
 
@@ -2928,7 +2928,7 @@ It can teach a skill, but it often fades. Without content that supports the skil
 
 # After the sales kickoff: a 90-day reinforcement plan
 
-> A sales kickoff follow-up plan turns the event into behavior on calls. Certify every rep on the core message within 14 days, run one scored roleplay per new play with a scorecard managers also use, nudge non-starters weekly with a list for each manager, and report activity, practice and call behavior to the CRO at days 30, 60 and 90.
+> A sales kickoff follow-up plan turns the event into behavior on calls. Certify every rep on the core message within 14 days, run one scored roleplay for each new talk track with a scorecard managers also use, chase reps who have not started each week and send each manager the list, and report activity, practice and call behavior to the CRO at days 30, 60 and 90.
 
 Source: https://enablement.works/guides/sales-kickoff-follow-up/ · Updated 2026-11-06 · Enablement Works
 
@@ -2936,11 +2936,11 @@ Source: https://enablement.works/guides/sales-kickoff-follow-up/ · Updated 2026
 
 - The kickoff gets the budget, but the 90 days after it decide whether the money pays off.
 - Certify every rep on the core message within 14 days, while the event is still fresh.
-- Build one scored roleplay per new play and give managers the same scorecard reps are scored on.
+- Build one scored roleplay for each new talk track and give managers the same scorecard reps are scored on.
 - Report to the CRO at days 30, 60 and 90 with activity, practice, behavior on calls and early outcomes.
 - Our rule of thumb: plan as many enablement hours for the 90 days after the kickoff as for building the event.
 
-Every year, sales organizations spend heavily on a kickoff: new messaging, new plays, a big room and a lot of energy. Then the next month starts. The event gets the budget, and the 90 days after it get almost nothing: no practice, no manager follow-up and no check of whether the new message is used on calls. This guide gives you a week-by-week plan for those 90 days, the reports your CRO should see, and a worked example with hours and numbers.
+A sales kickoff only changes calls if the 90 days after it are planned: certification, practice, manager follow-up and a check of real calls. Every year, sales organizations spend heavily on the event: new messaging, new plays, a big room and a lot of energy. The 90 days after it get almost nothing. This guide gives you a week-by-week plan for those 90 days, the reports your CRO should see, and a worked example with hours and numbers.
 
 ## Why does sales kickoff content fade so fast?
 
@@ -2960,14 +2960,14 @@ Budget the hours at the same time as the event. Our rule of thumb: plan as many 
 
 ## The 90-day kickoff reinforcement plan, week by week
 
-The plan has four parts: a short certification in the first two weeks, one roleplay per new play, weekly nudges with a list for each manager, and a CRO report at days 30, 60 and 90. The table shows when each part runs.
+The plan has four parts: a short certification in the first two weeks, one practice roleplay for each new talk track, weekly nudges with a list for each manager, and a CRO report at days 30, 60 and 90. The table shows when each part runs.
 
 | Window | What happens | Owner | Evidence produced |
 |---|---|---|---|
 | Weeks -4 to 0 | Agree the three behaviors the kickoff must change. Build the certification and roleplays. Pull a baseline from recorded calls or manager observation. | Enablement, CRO | Baseline for behavior and stage conversion |
 | Kickoff week | CRO announces the certification on stage. Certification opens on the last day of the event. | CRO, enablement | Launch message sent |
 | Days 1–14 | Every rep completes the certification on the core message. Nudges on days 3, 7 and 10. Manager lists every Monday. | Enablement, managers | Certification rate and scores |
-| Weeks 3–6 | One scored roleplay per new play, one play a week. Managers use the same scorecard in one-to-ones. | Managers, enablement | Practice attempts and scores per play |
+| Weeks 3–6 | One scored roleplay for each new talk track, one a week. Managers use the same scorecard in one-to-ones. | Managers, enablement | Practice attempts and scores per play |
 | Day 30 | First CRO report: activity and practice. | Head of enablement | One-page report |
 | Weeks 5–8 | Managers coach one live deal per rep using the new plays. Enablement checks a sample of recorded calls. | Managers, enablement | Coaching coverage, call evidence |
 | Day 60 | Second CRO report: adds behavior on calls. | Head of enablement | One-page report |
@@ -2978,11 +2978,11 @@ The plan has four parts: a short certification in the first two weeks, one rolep
 
 Test the situation, not the knowledge. A good kickoff certification asks the rep to deliver the core message to a realistic buyer: a recorded two-minute opening, or a short roleplay where the buyer pushes back once. Score it from 0 to 100 on three behaviors, with a pass line at 70. A quiz about the new messaging framework tells you who can recognize the right answer. It does not tell you who will say it to a CFO. See the [glossary entry on certification](/glossary/#certification) for the difference.
 
-### One roleplay per new play
+### One practice roleplay for each new talk track
 
 If the kickoff introduced three plays, build three roleplays, and release one a week. Each roleplay uses the same three-behavior scorecard that managers use when they listen to calls. One shared scorecard is what turns practice into coaching: the rep, the roleplay tool and the manager are all grading the same thing.
 
-### Nudges and manager lists
+### Chasing reps who have not started, and telling their managers
 
 Send reps who have not started a short nudge on days 3, 7 and 10, from their sales leader rather than from "Enablement". Send each manager a list every Monday: who has not started, who failed, who scored highest. If completion is below 80% at day 14, escalate to the second-line manager. Most completion problems are manager problems, and a manager who sees a named list acts faster than one who sees a percentage.
 
@@ -3075,7 +3075,7 @@ Source: https://enablement.works/guides/sales-manager-reinforcement/ · Updated 
 - The six jobs take a manager with ten reps about 60 to 90 minutes a week if enablement prepares the inputs.
 - Design the manager's view of a program first; the rep's view follows.
 
-A well-built sales training program can fade within weeks. The content is fine, the launch goes well, and usage drops after week two. The most common cause is not the program. It is that the rep's manager never asks about it. This guide explains why managers decide whether training sticks, what the research says, and the six manager jobs that make reinforcement happen in about an hour a week.
+Sales training sticks when the rep's manager asks about it, and fades within weeks when the manager does not. A well-built program can have fine content and a good launch, and usage still drops after week two. The most common cause is not the program. This guide explains why managers decide whether training sticks, what the research says, and the six manager jobs that make reinforcement happen in about an hour a week.
 
 ## Why does sales training fade without manager reinforcement?
 
@@ -3087,7 +3087,7 @@ Alan Saks and Monica Belcourt's 2006 study of 150 organizations in Human Resourc
 
 Sales-specific research points the same way. A 2025 working paper by Johannes Habel, Michael Ahearne and colleagues, posted on SSRN, studied almost 2,000 salespeople at a large US industrial firm. AI roleplay training lifted performance by about 2% on average. Gains were larger for reps with weaker prior performance, and larger when their supervisors were high performers or had a narrow span of control. In plain terms: the same tool did more under managers who had the skill and the time to back it.
 
-The gap is often a relationship gap. The CSO Insights 2019 Sales Enablement Report found that 73.7% of respondents said they include front-line managers in their enablement efforts. The same report noted that enablement leaders often have almost no relationship with those managers.
+The gap is often a relationship gap. The CSO Insights 2019 Sales Enablement Report found that 73.7% of respondents said they include front-line managers in their enablement efforts. The same report noted that heads of enablement often have almost no relationship with those managers.
 
 ## Is the tool or the manager the problem when usage drops?
 
@@ -3211,7 +3211,7 @@ Source: https://enablement.works/guides/sales-onboarding-program/ · Updated 202
 - Track time to first qualified meeting and time to first deal; module completion says little about ramp.
 - With fewer junior roles to learn in, scored simulations are how new reps get the repetitions that volume used to provide.
 
-Most sales onboarding programs start on day one with a laptop, a login list and a binder. The rep fills in forms about accounts the company already knows, and the manager is asked to build a plan from scratch in a busy week. The result is a slow first month and a long ramp. This guide shows what to set up before day one, gives a 30/60/90 ramp plan, and defines the metrics that show whether onboarding works.
+Sales onboarding should start before day one, with access, territory, accounts and a draft 30-day plan ready when the rep arrives. Most programs start on day one with a laptop, a login list and a binder. The rep fills in forms about accounts the company already knows, and the manager builds a plan from scratch in a busy week. The result is a slow first month and a long ramp. This guide shows what to set up before day one, gives a 30/60/90 ramp plan, and defines the metrics that show whether onboarding works.
 
 ## Why does sales onboarding take so long?
 
@@ -3345,7 +3345,7 @@ Source: https://enablement.works/guides/sales-skills-scorecard/ · Updated 2026-
 - Score per speaker, not per call, or team selling will inflate the rep's scorecard.
 - Skills that come up less than once a week should be scored in roleplays first, not waited for on live calls.
 
-A sales skills scorecard is only useful if two very different readers use it. The rep needs to know what to do on the next call. The CRO needs to know which teams are short of which skills, and whether closing the gap moves quota. Most scorecards serve neither, because they use adjective bands that nobody can tell apart. This guide shows how to build one that serves both.
+A sales skills scorecard works when both the rep and the CRO use it: the rep to plan the next call, the CRO to see which teams are short of which skills. Most scorecards serve neither, because they use adjective bands that nobody can tell apart. This guide shows how to build one that serves both, in five layers.
 
 ## What is a sales skills scorecard?
 
@@ -3504,9 +3504,9 @@ Source: https://enablement.works/guides/what-is-sales-enablement/ · Updated 202
 - The function owns six areas: content, training and certification, coaching support, onboarding, enablement tools and measurement.
 - Enablement works best when it reports to the leader who owns the number, usually the CRO or head of sales.
 - AI made enablement assets cheap; it did not make deciding, launching, reinforcing and measuring them cheap.
-- Strategy is the scarce part of enablement; production and operations can be done by others to the enablement leader's standard.
+- Strategy is the scarce part of enablement; production and operations can be done by others to the head of enablement's standard.
 
-Sales enablement is one of those terms that everyone in a revenue team uses and few define the same way. Some people mean a content library. Some mean training. Some mean a platform they bought. This page gives a plain definition, what the function owns, where it reports, and what changed when AI arrived.
+Sales enablement is the function that prepares sellers for better buyer conversations: it decides what sellers need, builds it, and proves behavior changed. The term gets used loosely. Some people mean a content library, some mean training, some mean a platform they bought. This page gives a plain definition, what the function owns, where it reports, and what changed when AI arrived.
 
 ## What is sales enablement, in one sentence?
 
@@ -3650,7 +3650,7 @@ The common categories are a learning management system (LMS), a content manageme
 
 **Enablement capacity**: A planning measure of how many hours of enablement work a team can deliver in a period, compared with the hours the sales plan needs. Estimate the hours each program needs to build, launch, run and report, then add them up for the year. Compare the total with the productive hours your enablement people actually have after meetings and admin. The gap does not disappear: it shows up as late programs, kickoffs without follow-up and low completion.
 
-**Enablement-to-rep ratio**: A staffing ratio that shows how many quota-carrying reps each enablement person supports. Our rule of thumb is one enablement person per 25 to 50 reps, depending on how much onboarding, launch and coaching work the plan needs. An SBI and Revenue Enablement Society survey from 2025 found medians of 41 to 84 sellers per enablement FTE, rising with team size. Divide your rep count by 25 and by 50 to see the range of people your plan assumes.
+**Enablement-to-rep ratio**: A staffing ratio that shows how many quota-carrying reps each enablement person supports. Our rule of thumb is one enablement person per 25 to 50 reps, depending on how much onboarding, launch and coaching work the plan needs. An SBI and Revenue Enablement Society survey from 2025 found medians of 41 to 84 sellers per enablement person, rising with team size. Divide your rep count by 25 and by 50 to see the range of people your plan assumes.
 
 **Cost per active user**: A metric that shows what an enablement tool really costs for each rep who actually used it recently. Formula: annual license cost divided by the number of reps who logged in and completed something in the last 30 days. Calculate it for your LMS, content platform and roleplay tool before each renewal. A high figure rarely means a bad tool; it usually means nobody had time to fill it with current programs and drive completion.
 

@@ -26,7 +26,7 @@
 - id: enablement-to-rep-ratio
   term: "Enablement-to-rep ratio"
   short: "A staffing ratio that shows how many quota-carrying reps each enablement person supports."
-  long: "Our rule of thumb is one enablement person per 25 to 50 reps, depending on how much onboarding, launch and coaching work the plan needs. An SBI and Revenue Enablement Society survey from 2025 found medians of 41 to 84 sellers per enablement FTE, rising with team size. Divide your rep count by 25 and by 50 to see the range of people your plan assumes."
+  long: "Our rule of thumb is one enablement person per 25 to 50 reps, depending on how much onboarding, launch and coaching work the plan needs. An SBI and Revenue Enablement Society survey from 2025 found medians of 41 to 84 sellers per enablement person, rising with team size. Divide your rep count by 25 and by 50 to see the range of people your plan assumes."
   related_guides: [sales-enablement-team-size, outsourced-sales-enablement]
 
 - id: cost-per-active-user

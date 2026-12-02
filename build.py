@@ -29,7 +29,7 @@ SITE = {
     "email": "hello@enablement.works",
     "description": "Enablement Works builds custom, interactive e-learning for sales teams, by subscription. Request as many courses as you like, get a reviewable piece every 2–3 business days, and run every course in any LMS. Pilot $5,000; plans from $4,500 a month. Pause or cancel anytime.",
     # Cal.com or Calendly link for the intro call. Empty = the homepage shows an email-to-book card instead.
-    "booking_url": "https://calendly.com/preetam4569/enablement-works-introductory-call?embed_type=Inline&embed_domain=enablement.works&hide_gdpr_banner=1&primary_color=c6f24e",
+    "booking_url": "https://calendly.com/preetam4569/enablement-works-introductory-call?embed_type=Inline&embed_domain=enablement.works&hide_gdpr_banner=1&primary_color=4f6a0f",
     "indexnow_key": "8f3c1e7a52b94d06a1e2c9f4b7d05e63",
     "today": "2026-12-02",
     # Cookie-free Cloudflare Web Analytics. Paste the site token here to turn it on; the privacy page updates itself.

@@ -135,4 +135,4 @@ The spend is the same in both options. Only Option B raises output per dollar. Y
 - **Measuring prompts, not behavior.** Report on the [four levels of evidence](/guides/sales-enablement-metrics/): activity, practice, behavior and outcome.
 - **Leaving saved hours unassigned.** Decide in advance where saved hours go, or they go into more content.
 
-If you want to see how many hours your team has against what the sales plan needs, a free [Capacity Check](/#capacity-check) takes 20 minutes.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).

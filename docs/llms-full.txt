@@ -1,6 +1,6 @@
 # Enablement Works: full guide text
 
-> Enablement Works builds and runs sales enablement programs for B2B sales teams of 100 to 1,000 reps. Your head of enablement sets the strategy. We build the training, roleplays and launch kits in your tools, chase reps who haven't finished, and send your CRO one page a month on what changed.
+> Enablement Works builds custom, interactive e-learning for sales teams, by subscription. Request as many courses as you like, get a reviewable piece every 2–3 business days, and run every course in any LMS. Pilot $5,000; plans from $4,500 a month. Pause or cancel anytime.
 
 ---
 
@@ -184,7 +184,7 @@ Use external statistics to frame a decision, then replace them with your own dat
 5. **Label predictions.** A forecast for 2028 is not a finding. Say "Gartner predicts", not "Gartner found".
 6. **Build your own baseline next.** Measure ramp, coaching coverage and completion before a program starts. The [four levels of evidence](/guides/sales-enablement-metrics/) show what to measure at each stage.
 
-If you want to see how your team's capacity compares with what your sales plan needs, the free [Capacity Check](/#capacity-check) takes 20 minutes.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## Methodology
 
@@ -371,7 +371,7 @@ Example: a team of 40 reps pilots a call-prep agent for six weeks. Enablement wr
 5. Pilot one agent workflow with one team, and require an audit trail.
 6. Add behavior and outcome measures to your monthly report to the CRO.
 
-If you want to check whether your team has the hours to do this alongside current programs, start with a free [Capacity Check](/#capacity-check).
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 
@@ -515,7 +515,7 @@ The spend is the same in both options. Only Option B raises output per dollar. Y
 - **Measuring prompts, not behavior.** Report on the [four levels of evidence](/guides/sales-enablement-metrics/): activity, practice, behavior and outcome.
 - **Leaving saved hours unassigned.** Decide in advance where saved hours go, or they go into more content.
 
-If you want to see how many hours your team has against what the sales plan needs, a free [Capacity Check](/#capacity-check) takes 20 minutes.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 
@@ -680,7 +680,7 @@ Example: a company licenses AI roleplay for 200 reps at $150 per rep per year, o
 - **Skipping the manager briefing.** Managers who hear about the tool from their reps will not reinforce it.
 - **Judging the tool on week-one usage.** Week six tells you whether the conditions are in place.
 
-If you want to know whether your team has the hours to run practice, scoring and reinforcement at scale, book a free [Capacity Check](/#capacity-check).
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 
@@ -828,7 +828,7 @@ See [problem-first selling](/guides/problem-first-selling/) for how to open the 
 - **Emailing the proposal.** Walk it through on a call where you can hear objections.
 - **Valuing only the full program.** Price phase one on its own, including the buyer's time.
 
-If you want to know whether your team has the hours to build and coach this, start with a free [Capacity Check](/#capacity-check).
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 
@@ -982,7 +982,7 @@ Events still work for launching something new, building energy and bringing peop
 
 The biggest limit is the manager. A sprint needs a manager who shows up every week; if you cannot get that, fix it first with the [six manager jobs](/guides/sales-manager-reinforcement/). Second, some skills barely show up on live calls. For those, lean on simulation and accept slower evidence. Third, behavior evidence needs recorded calls or structured manager observation. And the spacing research cited here comes mostly from lab and task studies, not sales floors, so treat it as a strong direction, not a precise prescription. A shared [sales skills scorecard](/guides/sales-skills-scorecard/) keeps sprints comparable over a year.
 
-If you want to know whether your team has the hours to run continuous sprints, start with a free [20-minute Capacity Check](/#capacity-check).
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 
@@ -1137,7 +1137,7 @@ Cost per active user measures use, not value. A rep who opens a battlecard every
 - **Buying seats for next year's headcount.** Pay for active use plus a buffer, and step up as you hire.
 - **Using a 30-day window for burst tools.** Measure onboarding and certification tools against the reps who had work assigned.
 
-If your tools are half-used because the hours to run them do not exist, the free [20-minute Capacity Check](/#capacity-check) estimates how many hours your plan needs.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 
@@ -1290,7 +1290,7 @@ Wave 1 rose 20 points and wave 2 rose 2, a difference of 18 points. With 60 reps
 
 The limit: even a well-designed proof pilot shows that a program works in your conditions this quarter. It does not guarantee the effect holds at ten times the size without the operations behind it.
 
-If you are deciding whether you have the hours to run a pilot like this properly, the free 20-minute [Capacity Check](/#capacity-check) is a useful first conversation.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 
@@ -1453,7 +1453,7 @@ The first month takes longer, because the join between training records and call
 
 The limit: one page will not prove a perfect causal link from a module to a closed deal. It can show a believable chain, month after month, and that is what earns the next budget. If you are planning a new program, design the test first with the [enablement pilot guide](/guides/enablement-pilot-design/).
 
-If producing this page every month is the part your team never has hours for, the free 20-minute [Capacity Check](/#capacity-check) will show where the time could come from.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 
@@ -1605,7 +1605,7 @@ Call data access is usually a legal and IT conversation before it is an analytic
 
 The limit: you will not get a perfect causal link from a module to a closed deal. You can get a believable chain, from training to behavior seen on calls to movement in the deals where it showed up, and that is what a CRO asks for.
 
-If you want a second view on where your own training signal stops, the free 20-minute [Capacity Check](/#capacity-check) covers it.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 
@@ -1768,7 +1768,7 @@ Do not outsource when nobody inside owns strategy, when your methodology is not 
 - **Measuring the partner on volume.** Measure on programs completed and behaviors seen on calls.
 - **Adding a new platform with the partner.** Use the tools you already pay for first.
 
-To see how many enablement hours your plan needs before you decide what to hand off, the free [20-minute Capacity Check](/#capacity-check) gives you a scored estimate.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 
@@ -1924,7 +1924,7 @@ Start in [onboarding](/guides/sales-onboarding-program/), where habits form fast
 - **Bringing ten insights.** Bring one. A number, not a deck.
 - **Sending default AI-written follow-ups.** Feed the model the buyer's words and the next decision.
 
-If you want to know whether your enablement team has the hours to build and coach this, a free [Capacity Check](/#capacity-check) takes 20 minutes.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 
@@ -2079,7 +2079,7 @@ The team introduces a three-behavior scorecard, a Monday manager note and team-l
 
 Coverage measures reach, not quality. A manager can hit 100% with weak conversations. That is why follow-through and call evidence matter: they show whether the coached behavior appears on the next calls. Coverage also depends on honest logging, so sample a few conversations each month. For the bigger picture of what managers must do beyond coaching, read [why sales training fades without managers](/guides/sales-manager-reinforcement/).
 
-If you want to know your coaching coverage and the hours it would take to raise it, start with a free [20-minute Capacity Check](/#capacity-check).
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 
@@ -2236,7 +2236,7 @@ The signal usually dies where the data changes systems: from the LMS, which enab
 
 The limit: no metric set gives a perfect causal link from a module to a closed deal. What it gives you is a chain a CRO can follow, from practice to behavior to a stage that moved, with a comparison group beside it.
 
-If you want to see which of the four levels your current reporting reaches, the free 20-minute [Capacity Check](/#capacity-check) is a quick place to start.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 
@@ -2393,7 +2393,7 @@ The CRO makes four decisions. Drop the third skill sprint (saves 300 hours). Hir
 5. Set baselines for the first two programs.
 6. Book the four quarterly reviews now.
 
-If you want an outside view of step 1, the free [20-minute Capacity Check](/#capacity-check) gives you a scored capacity estimate the next day.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 
@@ -2563,7 +2563,7 @@ These numbers are honest only if you state their limits. Comparison cohorts are 
 - **Claiming all revenue growth.** A CFO will discount the whole report. Claim one program's effect, with its method.
 - **Putting AI-saved hours into more content.** Put them into launch, reinforcement and measurement instead.
 
-If you want to see how your enablement hours and spend compare with what your plan needs, the free [20-minute Capacity Check](/#capacity-check) gives you a first estimate.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 
@@ -2742,7 +2742,7 @@ The ratio does not tell you about skill mix, quality or where hours actually go.
 5. Put the hours needed and the hours available on one slide for your CRO, with the three options you recommend to close the gap.
 6. Use the result as the first input to your [12-month enablement roadmap](/guides/sales-enablement-roadmap/).
 
-If you want a second opinion on your numbers, a free [20-minute Capacity Check](/#capacity-check) with your CRO and head of enablement produces a capacity estimate you can keep.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 
@@ -2889,7 +2889,7 @@ The extra 100 hours buy the evidence. Without them, the launch report says only 
 
 The line between training and enablement blurs in small teams, where one person does both. That is fine, as long as someone owns the full loop from diagnosis to measurement. The survey data cited here shows association, not cause. And enablement cannot fix a weak product, a bad territory plan or a broken compensation plan. To plan both together, start with a [12-month sales enablement roadmap](/guides/sales-enablement-roadmap/).
 
-If you want to see how much enablement work your plan needs beyond training, book a free [20-minute Capacity Check](/#capacity-check).
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 
@@ -3024,7 +3024,7 @@ Now compare the cost per rep who uses the message. If 30% of reps use the new op
 
 The plan shows a believable chain from kickoff to calls, not proof that the kickoff caused a change in win rate. Seasonality, new hires and pricing changes all move outcomes in the same quarter. Behavior evidence also depends on recorded calls. Where calls are not recorded, use roleplay scores, manager observations and CRM stage data, and say so in the report. And the plan needs managers who show up. If managers will not coach for 30 minutes a week, read [why sales training fades without managers](/guides/sales-manager-reinforcement/) before you plan the next event, and track [coaching coverage](/guides/sales-coaching-coverage/) from day one.
 
-If you are not sure your team has the hours to run the 90 days after your next kickoff, a free [20-minute Capacity Check](/#capacity-check) will show you the gap.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 
@@ -3160,7 +3160,7 @@ Make the manager's own leader ask the same questions. If a second-line manager a
 
 Managers cannot fix a weak program, a wrong skill choice or a team with too many reps per manager. Habel and colleagues' finding on span of control is a warning: a manager with 15 reps has less time per rep than one with 8. And the research here is mostly correlational, apart from the quasi-experiment in the 2025 working paper, so treat effect sizes as directional.
 
-If you want to see how many manager and enablement hours your training plan really needs, book a free [20-minute Capacity Check](/#capacity-check).
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 
@@ -3295,7 +3295,7 @@ The cost side is mostly hours: about 6 enablement hours per new hire to prepare 
 
 A ramp plan cannot fix a bad territory, an unclear ideal customer profile or a broken lead flow. It also depends on CRM data quality for the pre-start pack. Ramp benchmarks vary widely by deal size and segment, so treat the Bridge Group's 6.2 months as context and set your own baseline by role. And onboarding takes enablement hours: if you are hiring faster than your team can prepare, check your [enablement team size](/guides/sales-enablement-team-size/) against the plan, and read [why training fades without managers](/guides/sales-manager-reinforcement/).
 
-If you want to know whether your team has the hours to run onboarding this way, a free [20-minute Capacity Check](/#capacity-check) gives you the estimate.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 
@@ -3456,7 +3456,7 @@ The manager row connects directly to [coaching coverage](/guides/sales-coaching-
 
 The limit: a scorecard measures behaviors you can observe. Judgment that happens before any call, such as account research and prospecting choices, mostly stays invisible. Keep managers' judgment in the loop.
 
-If you want help sizing the work of building and running a scorecard like this, the free 20-minute [Capacity Check](/#capacity-check) is a good first step.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 
@@ -3603,7 +3603,7 @@ You know it is working when you can show evidence beyond activity. We use four l
 - **Ignoring capacity.** A sales plan that adds 80 reps and four launches but no enablement hours will get late programs and no follow-up. Check your ratio in [how many sales enablement people you need](/guides/sales-enablement-team-size/).
 - **Leaving managers out.** Programs teach. Managers make the behavior stick.
 
-If you want to see how much enablement work your plan needs against what your team can deliver, a free [20-minute Capacity Check](/#capacity-check) gives you that estimate.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 

@@ -1,0 +1,126 @@
+{
+  "voice": "Vesper (Higgsfield preset voice, id c3204739-4084-41a3-9dc5-c805b307ec18)",
+  "model": "ElevenLabs Eleven v4 (elevenlabs_v4 via Higgsfield; stability 0.55, similarity 0.75)",
+  "lines": {
+    "boot_01": {
+      "file": "boot_01.mp3",
+      "duration": 4.44
+    },
+    "boot_02": {
+      "file": "boot_02.mp3",
+      "duration": 10.92
+    },
+    "boot_callsign": {
+      "file": "boot_callsign.mp3",
+      "duration": 4.94
+    },
+    "boot_role": {
+      "file": "boot_role.mp3",
+      "duration": 9.44
+    },
+    "boot_region": {
+      "file": "boot_region.mp3",
+      "duration": 5.32
+    },
+    "boot_ready": {
+      "file": "boot_ready.mp3",
+      "duration": 4.15
+    },
+    "hub_intro": {
+      "file": "hub_intro.mp3",
+      "duration": 9.6
+    },
+    "hub_return": {
+      "file": "hub_return.mp3",
+      "duration": 4.38
+    },
+    "m1_intro": {
+      "file": "m1_intro.mp3",
+      "duration": 10.91
+    },
+    "m1_predict": {
+      "file": "m1_predict.mp3",
+      "duration": 4.64
+    },
+    "m1_outro": {
+      "file": "m1_outro.mp3",
+      "duration": 10.83
+    },
+    "m2_intro": {
+      "file": "m2_intro.mp3",
+      "duration": 9.85
+    },
+    "m2_lightning": {
+      "file": "m2_lightning.mp3",
+      "duration": 4.85
+    },
+    "m2_outro": {
+      "file": "m2_outro.mp3",
+      "duration": 4.26
+    },
+    "m3_intro": {
+      "file": "m3_intro.mp3",
+      "duration": 10.16
+    },
+    "m3_lightning": {
+      "file": "m3_lightning.mp3",
+      "duration": 4.72
+    },
+    "m3_outro": {
+      "file": "m3_outro.mp3",
+      "duration": 5.93
+    },
+    "m4_intro": {
+      "file": "m4_intro.mp3",
+      "duration": 10.38
+    },
+    "m4_objections": {
+      "file": "m4_objections.mp3",
+      "duration": 4.81
+    },
+    "m4_live": {
+      "file": "m4_live.mp3",
+      "duration": 5.44
+    },
+    "m4_outro": {
+      "file": "m4_outro.mp3",
+      "duration": 4.26
+    },
+    "m5_intro": {
+      "file": "m5_intro.mp3",
+      "duration": 14.94
+    },
+    "m5_cfo": {
+      "file": "m5_cfo.mp3",
+      "duration": 6.78
+    },
+    "m5_proc": {
+      "file": "m5_proc.mp3",
+      "duration": 5.01
+    },
+    "m5_win": {
+      "file": "m5_win.mp3",
+      "duration": 4.47
+    },
+    "m5_lose": {
+      "file": "m5_lose.mp3",
+      "duration": 7.84
+    },
+    "final_01": {
+      "file": "final_01.mp3",
+      "duration": 4.48
+    },
+    "final_02": {
+      "file": "final_02.mp3",
+      "duration": 6.15
+    },
+    "booster": {
+      "file": "booster.mp3",
+      "duration": 3.29
+    },
+    "levelup": {
+      "file": "levelup.mp3",
+      "duration": 2.72
+    }
+  }
+}

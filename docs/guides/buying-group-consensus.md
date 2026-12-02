@@ -110,7 +110,7 @@ See [problem-first selling](/guides/problem-first-selling/) for how to open the 
 - **Emailing the proposal.** Walk it through on a call where you can hear objections.
 - **Valuing only the full program.** Price phase one on its own, including the buyer's time.
 
-If you want to know whether your team has the hours to build and coach this, start with a free [Capacity Check](/#capacity-check).
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 

@@ -117,7 +117,7 @@ The team introduces a three-behavior scorecard, a Monday manager note and team-l
 
 Coverage measures reach, not quality. A manager can hit 100% with weak conversations. That is why follow-through and call evidence matter: they show whether the coached behavior appears on the next calls. Coverage also depends on honest logging, so sample a few conversations each month. For the bigger picture of what managers must do beyond coaching, read [why sales training fades without managers](/guides/sales-manager-reinforcement/).
 
-If you want to know your coaching coverage and the hours it would take to raise it, start with a free [20-minute Capacity Check](/#capacity-check).
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 

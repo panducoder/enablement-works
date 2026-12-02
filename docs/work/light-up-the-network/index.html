@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Light Up the Network: FY27 Sales Kickoff</title>
+  <link rel="stylesheet" href="css/game.css">
+  <script type="importmap">
+  { "imports": { "three": "./lib/three/three.module.js", "three/addons/": "./lib/three/addons/" } }
+  </script>
+</head>
+<body>
+  <canvas id="globe" aria-hidden="true"></canvas>
+  <div id="vignette" aria-hidden="true"></div>
+  <div id="beacons" aria-hidden="false"></div>
+  <header id="hud" class="hidden"></header>
+  <main id="screen" aria-live="polite"></main>
+  <div id="captions" class="hidden" role="status" aria-live="polite"><span class="cap-who">VEGA</span><span class="cap-text"></span></div>
+  <div id="toasts" aria-live="polite"></div>
+  <div id="dash" class="hidden" role="dialog" aria-modal="true" aria-label="Operator dashboard"></div>
+  <canvas id="fx" aria-hidden="true"></canvas>
+  <div id="scan" aria-hidden="true"></div>
+  <noscript><p style="color:#fff;padding:2rem">This kickoff needs JavaScript enabled.</p></noscript>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

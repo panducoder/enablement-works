@@ -143,4 +143,4 @@ The extra 100 hours buy the evidence. Without them, the launch report says only 
 
 The line between training and enablement blurs in small teams, where one person does both. That is fine, as long as someone owns the full loop from diagnosis to measurement. The survey data cited here shows association, not cause. And enablement cannot fix a weak product, a bad territory plan or a broken compensation plan. To plan both together, start with a [12-month sales enablement roadmap](/guides/sales-enablement-roadmap/).
 
-If you want to see how much enablement work your plan needs beyond training, book a free [20-minute Capacity Check](/#capacity-check).
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).

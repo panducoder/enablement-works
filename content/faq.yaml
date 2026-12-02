@@ -155,12 +155,7 @@
   link: "/guides/ai-agents-sales-enablement/"
 
 - q: "What does Enablement Works do?"
-  a: "Enablement Works builds and runs sales enablement programs for B2B sales teams with 100 to 1,000 reps. Your team sets the strategy; we build content, roleplays and programs in your tools, run them, chase reps who haven't finished and report results to your CRO every month. Engagements start with a three-week Enablement Diagnostic or a free 20-minute Capacity Check."
+  a: "Enablement Works builds custom, interactive e-learning for sales teams (AEs, SDRs and SEs) by subscription. You request as many courses as you like, get a reviewable piece every 2–3 business days, and every course ships as SCORM for any LMS. A pilot is $5,000; plans start at $4,500 a month, with no minimum term. [See pricing](/#pricing)."
   group: "Working with a partner"
-  link: "/guides/outsourced-sales-enablement/"
-
-- q: "What is the Enablement Diagnostic?"
-  a: "The Enablement Diagnostic is a three-week, fixed-fee assessment of what your sales plan needs from enablement, what your team can deliver, what your tools return and which sales behaviors are missing. It includes interviews, a tool audit, a content review, a behavior review and a capacity model. You get a 12-month roadmap with the first two programs defined, presented to your CRO and head of enablement."
-  group: "Working with a partner"
-  link: "/guides/sales-enablement-roadmap/"
+  link: "/"
 

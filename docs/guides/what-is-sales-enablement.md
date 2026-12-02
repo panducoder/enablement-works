@@ -109,7 +109,7 @@ You know it is working when you can show evidence beyond activity. We use four l
 - **Ignoring capacity.** A sales plan that adds 80 reps and four launches but no enablement hours will get late programs and no follow-up. Check your ratio in [how many sales enablement people you need](/guides/sales-enablement-team-size/).
 - **Leaving managers out.** Programs teach. Managers make the behavior stick.
 
-If you want to see how much enablement work your plan needs against what your team can deliver, a free [20-minute Capacity Check](/#capacity-check) gives you that estimate.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 

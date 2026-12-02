@@ -115,7 +115,7 @@ Wave 1 rose 20 points and wave 2 rose 2, a difference of 18 points. With 60 reps
 
 The limit: even a well-designed proof pilot shows that a program works in your conditions this quarter. It does not guarantee the effect holds at ten times the size without the operations behind it.
 
-If you are deciding whether you have the hours to run a pilot like this properly, the free 20-minute [Capacity Check](/#capacity-check) is a useful first conversation.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 

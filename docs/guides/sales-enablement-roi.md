@@ -131,7 +131,7 @@ These numbers are honest only if you state their limits. Comparison cohorts are 
 - **Claiming all revenue growth.** A CFO will discount the whole report. Claim one program's effect, with its method.
 - **Putting AI-saved hours into more content.** Put them into launch, reinforcement and measurement instead.
 
-If you want to see how your enablement hours and spend compare with what your plan needs, the free [20-minute Capacity Check](/#capacity-check) gives you a first estimate.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 

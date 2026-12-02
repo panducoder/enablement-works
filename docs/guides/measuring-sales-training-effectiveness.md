@@ -113,7 +113,7 @@ Call data access is usually a legal and IT conversation before it is an analytic
 
 The limit: you will not get a perfect causal link from a module to a closed deal. You can get a believable chain, from training to behavior seen on calls to movement in the deals where it showed up, and that is what a CRO asks for.
 
-If you want a second view on where your own training signal stops, the free 20-minute [Capacity Check](/#capacity-check) covers it.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 

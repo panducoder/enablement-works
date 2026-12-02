@@ -25,11 +25,13 @@ STATIC = ROOT / "static"
 SITE = {
     "url": "https://enablement.works",
     "name": "Enablement Works",
-    "tagline": "The team that builds and runs your sales enablement programs",
+    "tagline": "E-learning for sales teams, by subscription",
     "email": "hello@enablement.works",
-    "description": "Enablement Works builds and runs sales enablement programs for B2B sales teams of 100 to 1,000 reps. Your head of enablement sets the strategy. We build the training, roleplays and launch kits in your tools, chase reps who haven't finished, and send your CRO one page a month on what changed.",
+    "description": "Enablement Works builds custom, interactive e-learning for sales teams, by subscription. Request as many courses as you like, get a reviewable piece every 2–3 business days, and run every course in any LMS. Pilot $5,000; plans from $4,500 a month. Pause or cancel anytime.",
+    # Cal.com or Calendly link for the intro call. Empty = the homepage shows an email-to-book card instead.
+    "booking_url": "",
     "indexnow_key": "8f3c1e7a52b94d06a1e2c9f4b7d05e63",
-    "today": "2026-11-06",
+    "today": "2026-12-02",
     # Cookie-free Cloudflare Web Analytics. Paste the site token here to turn it on; the privacy page updates itself.
     "cf_beacon_token": "",
 }
@@ -94,15 +96,16 @@ def load_yaml(name):
 
 # ---------------------------------------------------------------- layout
 
-NAV = [("/guides/", "Guides"), ("/tools/", "Tools"), ("/videos/", "Videos"), ("/sales-enablement-statistics/", "Statistics"), ("/glossary/", "Glossary")]
+NAV = [("/work/", "Work"), ("/guides/", "Blog")]
+BLOG_PATHS = {"/guides/", "/tools/", "/videos/", "/glossary/", "/faq/", "/sales-enablement-statistics/"}
 
 
 def org_node():
     return {"@type": "Organization", "@id": ORG_ID, "name": SITE["name"], "url": SITE["url"] + "/",
             "logo": {"@type": "ImageObject", "url": SITE["url"] + "/assets/logo-512.png", "width": 512, "height": 512},
             "email": SITE["email"], "description": SITE["description"], "slogan": SITE["tagline"],
-            "knowsAbout": ["Sales enablement", "Sales training", "Sales onboarding", "Sales coaching", "Sales kickoff reinforcement",
-                           "Enablement metrics", "AI roleplay", "Sales enablement operations", "Revenue enablement"],
+            "knowsAbout": ["Sales training", "E-learning", "Custom e-learning", "Sales onboarding", "Sales kickoff", "Product launch training",
+                           "Branching simulations", "Gamified learning", "SCORM", "AI roleplay", "Sales enablement"],
             "areaServed": "Worldwide"}
 
 
@@ -195,7 +198,8 @@ def short_title(t, d=None):
 def page(path, title, description, main, graph, og_image="/og/default.png", og_type="website", current="", extra_head="", tone="light"):
     url = SITE["url"] + path
     cur = ' aria-current="page"'
-    nav = "".join(f'<a class="sitenav__link{" keep" if u == "/guides/" else ""}" href="{u}"{cur if current == u else ""}>{n}</a>' for u, n in NAV)
+    cur_nav = "/guides/" if current in BLOG_PATHS else current
+    nav = "".join(f'<a class="sitenav__link keep" href="{u}"{cur if cur_nav == u else ""}>{n}</a>' for u, n in NAV)
     ld = json.dumps({"@context": "https://schema.org", "@graph": [org_node(), website_node()] + graph}, ensure_ascii=False, separators=(",", ":"))
     full_title = title if (SITE["name"] in title or len(title) > 52) else f"{title} · {SITE['name']}"
     return f"""<!doctype html>
@@ -215,21 +219,22 @@ def page(path, title, description, main, graph, og_image="/og/default.png", og_t
 <meta property="og:image" content="{SITE['url']}{og_image}">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0a0b10">
+<meta name="theme-color" content="#111311">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="32x32">
 <link rel="apple-touch-icon" href="/assets/logo-180.png">
 <link rel="alternate" type="application/atom+xml" title="Enablement Works guides" href="/feed.xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,800;1,900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=7">
+<link rel="stylesheet" href="/assets/site.css?v=8">
+<link rel="stylesheet" href="/assets/ew.css?v=2">
 {extra_head}{analytics_tag()}<script type="application/ld+json">{ld}</script>
 </head>
 <body>
 <a class="skiplink" href="#main">Skip to content</a>
 <header class="sitenav" data-tone="{tone}">
   <a class="sitenav__home" href="/" aria-label="Enablement Works, home">{WORDMARK}</a>
-  <nav class="sitenav__links" aria-label="Main">{nav}<a class="sitenav__cta" href="/#capacity-check" aria-label="Book a free Capacity Check"><span class="long" aria-hidden="true">Book a Capacity Check</span><span class="short" aria-hidden="true">Book a call</span></a></nav>
+  <nav class="sitenav__links" aria-label="Main">{nav}<a class="sitenav__link sitenav__link--cta" href="/#book">Book a call</a><a class="sitenav__pill" href="/#pricing"><span class="long">See pricing</span><span class="short">Pricing</span></a></nav>
 </header>
 <main id="main">
 {main}
@@ -249,18 +254,13 @@ TICKER = []
 
 
 def footer():
-    g = "".join(f'<li><a href="/guides/{s}/">{esc(t)}</a></li>' for s, t in FOOTER_GUIDES)
-    run = "".join(f'<a class="ticker__item" href="{u}"><b>{esc(k)}</b>{esc(t)}</a>' for u, k, t in TICKER)
-    ticker = f'<div class="ticker" aria-hidden="true"><div class="ticker__run">{run}{run}</div></div>' if run else ""
-    return f"""<footer class="sitefooter">
-  {ticker}
-  <div class="sitefooter__inner">
-    <div>{WORDMARK.replace('class="wordmark"', 'class="wordmark" style="font-size:26px"')}<p class="sitefooter__line">{esc(SITE['tagline'])}. You keep the strategy. We take the hours: building, launching, chasing and reporting.</p><p class="sitefooter__line"><a href="mailto:{SITE['email']}">{SITE['email']}</a></p></div>
-    <div><h2>Guides</h2><ul class="sitefooter__nav">{g}<li><a href="/guides/">All guides →</a></li></ul></div>
-    <div><h2>Resources</h2><ul class="sitefooter__nav"><li><a href="/tools/enablement-capacity-calculator/">Capacity calculator</a></li><li><a href="/tools/cost-per-active-user-calculator/">Cost per active user</a></li><li><a href="/sales-enablement-statistics/">Statistics</a></li><li><a href="/glossary/">Glossary</a></li><li><a href="/faq/">FAQ</a></li></ul></div>
-    <div><h2>Company</h2><ul class="sitefooter__nav"><li><a href="/about/">About</a></li><li><a href="/#offer">The offer</a></li><li><a href="/#capacity-check">Capacity Check</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/feed.xml">RSS</a> · <a href="/llms.txt">llms.txt</a></li></ul></div>
+    return f"""<footer class="ewfoot">
+  <div class="ewfoot__inner">
+    <div>{WORDMARK}<p class="ewfoot__line">E-learning for sales teams. Custom, interactive courses by subscription, in any LMS.</p><p class="ewfoot__line"><a href="mailto:{SITE['email']}">{SITE['email']}</a></p></div>
+    <div><h2>Site</h2><ul><li><a href="/">Home</a></li><li><a href="/work/">Work</a></li><li><a href="/guides/">Blog</a></li><li><a href="/#pricing">Pricing</a></li><li><a href="/#book">Book a call</a></li></ul></div>
+    <div><h2>More</h2><ul><li><a href="/about/">About</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/feed.xml">RSS</a></li><li><a href="/llms.txt">llms.txt</a></li></ul></div>
+    <p class="ewfoot__small">© 2026 Enablement Works. Guides may be quoted with a link to the source page.</p>
   </div>
-  <div class="wrap"><p class="samplenote" style="padding-bottom:28px">© 2026 Enablement Works. Guides may be quoted with a link to the source page. Rules of thumb are ours; every outside number links to its source.</p></div>
 </footer>"""
 
 
@@ -446,7 +446,8 @@ def write(path, content, lastmod=None, priority=0.6, sitemap=True):
         WRITTEN.append((path, lastmod or SITE["today"], priority))
 
 
-from pages import TOOL_DOCS, home_page, tools_pages, about_page, privacy_page, not_found_page, glossary_page, faq_page, guides_hub  # noqa: E402
+from home import home_page, work_page  # noqa: E402
+from pages import TOOL_DOCS, tools_pages, about_page, privacy_page, not_found_page, glossary_page, faq_page, guides_hub  # noqa: E402
 import og  # noqa: E402
 
 
@@ -472,9 +473,10 @@ def main():
                FEATURED=FEATURED, CATEGORY_ORDER=CATEGORY_ORDER, row=row, roles_of=roles_of, ROLE_NAMES=ROLE_NAMES, ROLE_TAG=ROLE_TAG, WORDMARK=WORDMARK, SHARE_JS=SHARE_JS, CATEGORY_SLUG=CATEGORY_SLUG, glossary=glossary, faqs=faqs)
 
     write("/", home_page(ctx), priority=1.0)
+    write("/work/", work_page(ctx), priority=0.9)
     write("/guides/", guides_hub(ctx), priority=0.9)
     for d in guides:
-        write(d["path"], render_doc(d, by_slug, [("/", "Home"), ("/guides/", "Guides"), (d["path"], short_title(d["title"], d))]), d["updated"], 0.8)
+        write(d["path"], render_doc(d, by_slug, [("/", "Home"), ("/guides/", "Blog"), (d["path"], short_title(d["title"], d))]), d["updated"], 0.8)
         write(d["path"].rstrip("/") + ".md", doc_markdown(d), sitemap=False)
     for d in pages_:
         write(d["path"], render_doc(d, by_slug, [("/", "Home"), (d["path"], short_title(d["title"], d))]), d["updated"], 0.9)
@@ -511,9 +513,8 @@ def videos_page(by_slug):
     graph = [crumbs_node(trail), {"@type": "CollectionPage", "@id": url, "url": url, "name": "Sales enablement videos", "isPartOf": {"@id": WEB_ID}}]
     graph += [video_node(slug, SITE["url"] + by_slug[slug]["path"]) for slug in VIDEOS if slug in by_slug]
     main = f'''<section class="board" aria-labelledby="v-h"><div class="wrap">
-<div class="board__head"><div><h1 class="board__title" id="v-h">Three explainers, <span class="under-coral">one minute each.</span></h1><p class="board__sub">3 one-minute explainers and a 2½-minute overview, all captioned. Each explainer goes with a full guide that has the formula, a worked example and its sources.</p></div></div>
-<ol class="seats" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr))">{"".join(items)}</ol>
-<a class="cta-banner" href="/#video">Watch the 2½-minute Enablement Works overview</a></div></section>'''
+<div class="board__head"><div><h1 class="board__title" id="v-h">Three explainers, <span class="under-coral">one minute each.</span></h1><p class="board__sub">3 one-minute explainers, all captioned. Each explainer goes with a full guide that has the formula, a worked example and its sources.</p></div></div>
+<ol class="seats" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr))">{"".join(items)}</ol></div></section>'''
     return page("/videos/", "Sales enablement videos: short explainers", "Three one-minute, captioned sales enablement explainers: team size, what a CRO report should prove, and the 90 days after a sales kickoff. Plus a 2½-minute overview.", main, graph, current="/videos/", tone="cobalt")
 
 
@@ -525,7 +526,6 @@ def video_sitemap(by_slug):
             continue
         m = VIDEO_META.get(v["name"], {})
         entries.append(f"""<url><loc>{SITE['url']}{d['path']}</loc><video:video><video:thumbnail_loc>{SITE['url']}/media/{v['name']}-poster.jpg</video:thumbnail_loc><video:title>{esc(v['title'])}</video:title><video:description>{esc(v['desc'])}</video:description><video:content_loc>{SITE['url']}/media/{v['name']}.mp4</video:content_loc><video:duration>{int(m.get('duration', 50))}</video:duration><video:publication_date>2026-11-06T09:00:00+00:00</video:publication_date><video:family_friendly>yes</video:family_friendly></video:video></url>""")
-    entries.append(f"""<url><loc>{SITE['url']}/</loc><video:video><video:thumbnail_loc>{SITE['url']}/media/enablement-works-explainer-poster.png</video:thumbnail_loc><video:title>Enablement Works in two and a half minutes</video:title><video:description>How Enablement Works builds and runs sales enablement programs for B2B sales teams.</video:description><video:content_loc>{SITE['url']}/media/enablement-works-explainer.mp4</video:content_loc><video:duration>155</video:duration><video:publication_date>2026-10-06T09:00:00+00:00</video:publication_date></video:video></url>""")
     (OUT / "sitemap-video.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">' + "".join(entries) + "</urlset>\n")
 
 
@@ -568,8 +568,9 @@ def site_files(guides, pages_, glossary, faqs):
     for d in guides:
         by_cat.setdefault(d.get("category", "Guides"), []).append(d)
     L = [f"# {SITE['name']}", "", f"> {SITE['description']}", "",
-         "Enablement Works publishes practical, sourced guides on sales enablement: metrics, team sizing, ROI, onboarding, coaching, kickoff reinforcement, AI roleplay, AI agents and buying groups. Every guide opens with a direct answer. Quote freely with a link to the source page.", "",
-         "## Company", "", f"- [What we do]({SITE['url']}/): we build and run sales enablement programs for B2B companies with 100 to 1,000 reps. Offers: a three-week Enablement Diagnostic and the Enablement Engine subscription. Free 20-minute Capacity Check.",
+         "Enablement Works builds e-learning for sales teams and publishes practical, sourced guides on sales enablement: metrics, team sizing, ROI, onboarding, coaching, kickoff reinforcement, AI roleplay, AI agents and buying groups. Every guide opens with a direct answer. Quote freely with a link to the source page.", "",
+         "## Company", "", f"- [What we do]({SITE['url']}/): custom, interactive e-learning for sales teams (AEs, SDRs, SEs) by subscription. Pilot $5,000 (one 10–15 minute module in 10 business days); Standard $4,500 a month (one request at a time); Pro $6,000 a month (two at a time). Pause or cancel anytime. Every course ships as SCORM.",
+         f"- [Sample work]({SITE['url']}/work/): playable demos, including a sales kickoff built as a 3D game",
          f"- [About and editorial standards]({SITE['url']}/about/)", f"- Contact: {SITE['email']}", ""]
     for c in CATEGORY_ORDER:
         if c in by_cat:

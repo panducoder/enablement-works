@@ -148,4 +148,4 @@ Cost per active user measures use, not value. A rep who opens a battlecard every
 - **Buying seats for next year's headcount.** Pay for active use plus a buffer, and step up as you hire.
 - **Using a 30-day window for burst tools.** Measure onboarding and certification tools against the reps who had work assigned.
 
-If your tools are half-used because the hours to run them do not exist, the free [20-minute Capacity Check](/#capacity-check) estimates how many hours your plan needs.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).

@@ -157,4 +157,4 @@ The first month takes longer, because the join between training records and call
 
 The limit: one page will not prove a perfect causal link from a module to a closed deal. It can show a believable chain, month after month, and that is what earns the next budget. If you are planning a new program, design the test first with the [enablement pilot guide](/guides/enablement-pilot-design/).
 
-If producing this page every month is the part your team never has hours for, the free 20-minute [Capacity Check](/#capacity-check) will show where the time could come from.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).

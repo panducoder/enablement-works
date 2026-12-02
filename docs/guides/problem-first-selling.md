@@ -118,7 +118,7 @@ Start in [onboarding](/guides/sales-onboarding-program/), where habits form fast
 - **Bringing ten insights.** Bring one. A number, not a deck.
 - **Sending default AI-written follow-ups.** Feed the model the buyer's words and the next decision.
 
-If you want to know whether your enablement team has the hours to build and coach this, a free [Capacity Check](/#capacity-check) takes 20 minutes.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 

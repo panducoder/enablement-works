@@ -123,7 +123,7 @@ The manager row connects directly to [coaching coverage](/guides/sales-coaching-
 
 The limit: a scorecard measures behaviors you can observe. Judgment that happens before any call, such as account research and prospecting choices, mostly stays invisible. Keep managers' judgment in the loop.
 
-If you want help sizing the work of building and running a scorecard like this, the free 20-minute [Capacity Check](/#capacity-check) is a good first step.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 

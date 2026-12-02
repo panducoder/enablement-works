@@ -128,4 +128,4 @@ The cost side is mostly hours: about 6 enablement hours per new hire to prepare 
 
 A ramp plan cannot fix a bad territory, an unclear ideal customer profile or a broken lead flow. It also depends on CRM data quality for the pre-start pack. Ramp benchmarks vary widely by deal size and segment, so treat the Bridge Group's 6.2 months as context and set your own baseline by role. And onboarding takes enablement hours: if you are hiring faster than your team can prepare, check your [enablement team size](/guides/sales-enablement-team-size/) against the plan, and read [why training fades without managers](/guides/sales-manager-reinforcement/).
 
-If you want to know whether your team has the hours to run onboarding this way, a free [20-minute Capacity Check](/#capacity-check) gives you the estimate.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).

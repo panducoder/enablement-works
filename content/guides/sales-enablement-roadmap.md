@@ -152,4 +152,4 @@ The CRO makes four decisions. Drop the third skill sprint (saves 300 hours). Hir
 5. Set baselines for the first two programs.
 6. Book the four quarterly reviews now.
 
-If you want an outside view of step 1, the free [20-minute Capacity Check](/#capacity-check) gives you a scored capacity estimate the next day.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).

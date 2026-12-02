@@ -126,7 +126,7 @@ Example: a company licenses AI roleplay for 200 reps at $150 per rep per year, o
 - **Skipping the manager briefing.** Managers who hear about the tool from their reps will not reinforce it.
 - **Judging the tool on week-one usage.** Week six tells you whether the conditions are in place.
 
-If you want to know whether your team has the hours to run practice, scoring and reinforcement at scale, book a free [Capacity Check](/#capacity-check).
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 

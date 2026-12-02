@@ -1,12 +1,13 @@
 # Enablement Works
 
-> Enablement Works builds and runs sales enablement programs for B2B sales teams of 100 to 1,000 reps. Your head of enablement sets the strategy. We build the training, roleplays and launch kits in your tools, chase reps who haven't finished, and send your CRO one page a month on what changed.
+> Enablement Works builds custom, interactive e-learning for sales teams, by subscription. Request as many courses as you like, get a reviewable piece every 2–3 business days, and run every course in any LMS. Pilot $5,000; plans from $4,500 a month. Pause or cancel anytime.
 
-Enablement Works publishes practical, sourced guides on sales enablement: metrics, team sizing, ROI, onboarding, coaching, kickoff reinforcement, AI roleplay, AI agents and buying groups. Every guide opens with a direct answer. Quote freely with a link to the source page.
+Enablement Works builds e-learning for sales teams and publishes practical, sourced guides on sales enablement: metrics, team sizing, ROI, onboarding, coaching, kickoff reinforcement, AI roleplay, AI agents and buying groups. Every guide opens with a direct answer. Quote freely with a link to the source page.
 
 ## Company
 
-- [What we do](https://enablement.works/): we build and run sales enablement programs for B2B companies with 100 to 1,000 reps. Offers: a three-week Enablement Diagnostic and the Enablement Engine subscription. Free 20-minute Capacity Check.
+- [What we do](https://enablement.works/): custom, interactive e-learning for sales teams (AEs, SDRs, SEs) by subscription. Pilot $5,000 (one 10–15 minute module in 10 business days); Standard $4,500 a month (one request at a time); Pro $6,000 a month (two at a time). Pause or cancel anytime. Every course ships as SCORM.
+- [Sample work](https://enablement.works/work/): playable demos, including a sales kickoff built as a 3D game
 - [About and editorial standards](https://enablement.works/about/)
 - Contact: hello@enablement.works
 
@@ -57,7 +58,7 @@ Enablement Works publishes practical, sourced guides on sales enablement: metric
 
 - [Sales enablement statistics](https://enablement.works/sales-enablement-statistics/): sourced numbers for 2026
 - [Sales enablement glossary](https://enablement.works/glossary/): 54 terms with definitions
-- [Sales enablement FAQ](https://enablement.works/faq/): 33 direct answers
+- [Sales enablement FAQ](https://enablement.works/faq/): 32 direct answers
 - [Enablement capacity calculator](https://enablement.works/tools/enablement-capacity-calculator/): how many enablement people a sales plan needs
 - [Cost per active user calculator](https://enablement.works/tools/cost-per-active-user-calculator/): what each enablement tool costs per rep who uses it
 

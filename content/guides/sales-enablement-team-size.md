@@ -177,4 +177,4 @@ The ratio does not tell you about skill mix, quality or where hours actually go.
 5. Put the hours needed and the hours available on one slide for your CRO, with the three options you recommend to close the gap.
 6. Use the result as the first input to your [12-month enablement roadmap](/guides/sales-enablement-roadmap/).
 
-If you want a second opinion on your numbers, a free [20-minute Capacity Check](/#capacity-check) with your CRO and head of enablement produces a capacity estimate you can keep.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).

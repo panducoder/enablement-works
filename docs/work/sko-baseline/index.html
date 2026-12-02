@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FY27 Sales Kickoff</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="bar">
+    <span class="brand">FY27 Sales Kickoff</span>
+    <span class="progress"><span id="progressText">Slide 1 of 7</span></span>
+  </header>
+
+  <main id="stage">
+    <!-- 1 -->
+    <section class="slide" data-title="Welcome">
+      <h1>Welcome to the FY27 Sales Kickoff</h1>
+      <p>This short module covers the year ahead for our telecom hardware sales team.</p>
+      <ul>
+        <li>Why FY27 matters</li>
+        <li>Our targets</li>
+        <li>Three new products</li>
+        <li>A quick knowledge check</li>
+      </ul>
+      <p class="note">Estimated time: 10 minutes.</p>
+    </section>
+
+    <!-- 2 -->
+    <section class="slide" data-title="Why FY27">
+      <h1>Why FY27 matters</h1>
+      <p>Operators are moving traffic from the core to the edge. 5G standalone, fibre to the home and private networks are all growing at once.</p>
+      <ul>
+        <li>Edge traffic is expected to double in the next two years.</li>
+        <li>Operators want fewer, more efficient boxes with lower power use.</li>
+        <li>Enterprises are buying private 5G for factories, ports and campuses.</li>
+      </ul>
+      <p>Our job: be the hardware partner that makes this shift cheaper and faster.</p>
+    </section>
+
+    <!-- 3 -->
+    <section class="slide" data-title="Targets">
+      <h1>FY27 targets</h1>
+      <table>
+        <tr><th>Metric</th><th>FY26 actual</th><th>FY27 target</th></tr>
+        <tr><td>Bookings</td><td>$1.2B</td><td>$1.5B</td></tr>
+        <tr><td>New logos</td><td>38</td><td>55</td></tr>
+        <tr><td>Private 5G deals</td><td>9</td><td>25</td></tr>
+        <tr><td>Attach rate (services)</td><td>22%</td><td>30%</td></tr>
+      </table>
+      <p class="note">Figures are illustrative for this sample.</p>
+    </section>
+
+    <!-- 4 -->
+    <section class="slide" data-title="New products">
+      <h1>Three new products</h1>
+      <div class="cards">
+        <div class="card"><h3>Edge Router 800</h3><p>400G edge router. 35% less power per port than the last generation.</p></div>
+        <div class="card"><h3>Small Cell S5</h3><p>Indoor/outdoor 5G small cell for dense urban and private networks.</p></div>
+        <div class="card"><h3>Fibre OLT X</h3><p>XGS-PON optical line terminal for fibre-to-the-home rollouts.</p></div>
+      </div>
+    </section>
+
+    <!-- 5 -->
+    <section class="slide" data-title="Talk track">
+      <h1>The talk track</h1>
+      <p>When you meet a network operations leader, lead with their problem, not our box:</p>
+      <blockquote>"Your edge traffic is growing faster than your power budget. What happens to your cost per bit if that continues for two more years?"</blockquote>
+      <p>Then show how the Edge Router 800 cuts power per port and frees budget for growth.</p>
+    </section>
+
+    <!-- 6 Quiz -->
+    <section class="slide" data-title="Knowledge check" id="quizSlide">
+      <h1>Knowledge check</h1>
+      <form id="quiz">
+        <fieldset>
+          <legend>1. What is the FY27 bookings target?</legend>
+          <label><input type="radio" name="q1" value="a"> $1.2B</label>
+          <label><input type="radio" name="q1" value="b"> $1.5B</label>
+          <label><input type="radio" name="q1" value="c"> $2.0B</label>
+        </fieldset>
+        <fieldset>
+          <legend>2. Which product is built for private 5G networks?</legend>
+          <label><input type="radio" name="q2" value="a"> Edge Router 800</label>
+          <label><input type="radio" name="q2" value="b"> Small Cell S5</label>
+          <label><input type="radio" name="q2" value="c"> Fibre OLT X</label>
+        </fieldset>
+        <fieldset>
+          <legend>3. How should you open a conversation with an operations leader?</legend>
+          <label><input type="radio" name="q3" value="a"> With the product spec sheet</label>
+          <label><input type="radio" name="q3" value="b"> With pricing</label>
+          <label><input type="radio" name="q3" value="c"> With their problem</label>
+        </fieldset>
+        <button type="submit" class="btn">Submit answers</button>
+        <p id="quizResult" class="result" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <!-- 7 -->
+    <section class="slide" data-title="Done">
+      <h1>You're done</h1>
+      <p id="finalMsg">Thanks for completing the FY27 Sales Kickoff.</p>
+      <button class="btn" id="exitBtn">Exit module</button>
+    </section>
+  </main>
+
+  <footer class="nav">
+    <button class="btn secondary" id="prevBtn">&larr; Back</button>
+    <button class="btn" id="nextBtn">Next &rarr;</button>
+  </footer>
+
+  <script src="scorm.js"></script>
+  <script src="course.js"></script>
+</body>
+</html>

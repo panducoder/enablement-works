@@ -156,4 +156,4 @@ Do not outsource when nobody inside owns strategy, when your methodology is not 
 - **Measuring the partner on volume.** Measure on programs completed and behaviors seen on calls.
 - **Adding a new platform with the partner.** Use the tools you already pay for first.
 
-To see how many enablement hours your plan needs before you decide what to hand off, the free [20-minute Capacity Check](/#capacity-check) gives you a scored estimate.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).

@@ -149,4 +149,4 @@ Events still work for launching something new, building energy and bringing peop
 
 The biggest limit is the manager. A sprint needs a manager who shows up every week; if you cannot get that, fix it first with the [six manager jobs](/guides/sales-manager-reinforcement/). Second, some skills barely show up on live calls. For those, lean on simulation and accept slower evidence. Third, behavior evidence needs recorded calls or structured manager observation. And the spacing research cited here comes mostly from lab and task studies, not sales floors, so treat it as a strong direction, not a precise prescription. A shared [sales skills scorecard](/guides/sales-skills-scorecard/) keeps sprints comparable over a year.
 
-If you want to know whether your team has the hours to run continuous sprints, start with a free [20-minute Capacity Check](/#capacity-check).
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).

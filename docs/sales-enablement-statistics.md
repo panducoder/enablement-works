@@ -178,7 +178,7 @@ Use external statistics to frame a decision, then replace them with your own dat
 5. **Label predictions.** A forecast for 2028 is not a finding. Say "Gartner predicts", not "Gartner found".
 6. **Build your own baseline next.** Measure ramp, coaching coverage and completion before a program starts. The [four levels of evidence](/guides/sales-enablement-metrics/) show what to measure at each stage.
 
-If you want to see how your team's capacity compares with what your sales plan needs, the free [Capacity Check](/#capacity-check) takes 20 minutes.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## Methodology
 

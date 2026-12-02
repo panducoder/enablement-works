@@ -152,4 +152,4 @@ The signal usually dies where the data changes systems: from the LMS, which enab
 
 The limit: no metric set gives a perfect causal link from a module to a closed deal. What it gives you is a chain a CRO can follow, from practice to behavior to a stage that moved, with a comparison group beside it.
 
-If you want to see which of the four levels your current reporting reaches, the free 20-minute [Capacity Check](/#capacity-check) is a quick place to start.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).

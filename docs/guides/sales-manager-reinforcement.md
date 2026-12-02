@@ -97,7 +97,7 @@ Make the manager's own leader ask the same questions. If a second-line manager a
 
 Managers cannot fix a weak program, a wrong skill choice or a team with too many reps per manager. Habel and colleagues' finding on span of control is a warning: a manager with 15 reps has less time per rep than one with 8. And the research here is mostly correlational, apart from the quasi-experiment in the 2025 working paper, so treat effect sizes as directional.
 
-If you want to see how many manager and enablement hours your training plan really needs, book a free [20-minute Capacity Check](/#capacity-check).
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 

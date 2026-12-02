@@ -111,7 +111,7 @@ Example: a team of 40 reps pilots a call-prep agent for six weeks. Enablement wr
 5. Pilot one agent workflow with one team, and require an audit trail.
 6. Add behavior and outcome measures to your monthly report to the CRO.
 
-If you want to check whether your team has the hours to do this alongside current programs, start with a free [Capacity Check](/#capacity-check).
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
 
 ## FAQ
 

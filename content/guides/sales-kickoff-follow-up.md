@@ -130,4 +130,4 @@ Now compare the cost per rep who uses the message. If 30% of reps use the new op
 
 The plan shows a believable chain from kickoff to calls, not proof that the kickoff caused a change in win rate. Seasonality, new hires and pricing changes all move outcomes in the same quarter. Behavior evidence also depends on recorded calls. Where calls are not recorded, use roleplay scores, manager observations and CRM stage data, and say so in the report. And the plan needs managers who show up. If managers will not coach for 30 minutes a week, read [why sales training fades without managers](/guides/sales-manager-reinforcement/) before you plan the next event, and track [coaching coverage](/guides/sales-coaching-coverage/) from day one.
 
-If you are not sure your team has the hours to run the 90 days after your next kickoff, a free [20-minute Capacity Check](/#capacity-check) will show you the gap.
+Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).

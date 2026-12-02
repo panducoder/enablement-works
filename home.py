@@ -202,7 +202,7 @@ def home_page(c):
   </div>
 </section>
 </div>"""
-    return c["page"]("/", "Sales training, by subscription · Enablement Works", S["description"], main, graph, tone="light")
+    return c["page"]("/", "Sales training, by subscription · Enablement Works", S["description"], main, graph, og_image="/og/home.png", tone="light")
 
 
 GALLERY = [
@@ -281,4 +281,4 @@ def work_page(c):
 <script>
 (function(){{var b=document.getElementById('cmp');if(!b)return;var r=b.querySelector('input');function s(){{b.style.setProperty('--pos',r.value+'%')}}r.addEventListener('input',s);s();}})();
 </script>"""
-    return c["page"]("/work/", "Sample work: playable sales training", "Playable samples of Enablement Works courses: a sales kickoff built as a 3D game, and the same kickoff before and after.", main, graph, current="/work/", tone="light")
+    return c["page"]("/work/", "Sample work: playable sales training", "Playable samples of Enablement Works courses: a sales kickoff built as a 3D game, and the same kickoff before and after.", main, graph, og_image="/og/work.png", current="/work/", tone="light")

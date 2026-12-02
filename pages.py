@@ -23,41 +23,55 @@ TOOL_DOCS = [
 
 BOARD_JS = r"""
 (function(){
-  const rows=[...document.querySelectorAll('.board .shiftrow')], list=document.querySelector('.board .ledger');
-  const q=document.getElementById('board-q'), state={topic:'',role:'',format:'',q:'',sort:'rank'};
-  const p=new URLSearchParams(location.search); for (const k in state) if (p.get(k)) state[k]=p.get(k); q.value=state.q;
-  const match=(r,s)=> (!s.topic||r.dataset.topic===s.topic)&&(!s.role||r.dataset.roles.split(' ').includes(s.role))&&(!s.format||r.dataset.format===s.format)&&(!s.q||r.dataset.hay.includes(s.q.toLowerCase()));
+  const list=document.getElementById('bh-list'), posts=[...list.querySelectorAll('.bh-post')];
+  const q=document.getElementById('bh-q'), role=document.getElementById('bh-role'), sort=document.getElementById('bh-sort');
+  const topics=[...document.querySelectorAll('.bh-topic')], state={topic:'',role:'',format:'',q:'',sort:'rank'};
+  const FORMAT={guide:'guides',reference:'reference pages',tool:'calculators'};
+  const p=new URLSearchParams(location.search); for (const k in state) if (p.get(k)) state[k]=p.get(k);
+  if (!['rank','newest','shortest'].includes(state.sort)) state.sort='rank';
+  q.value=state.q; role.value=state.role; if (role.value!==state.role) state.role='';
+  const match=(r,s)=>(!s.topic||r.dataset.topic===s.topic)&&(!s.role||r.dataset.roles.split(' ').includes(s.role))&&(!s.format||r.dataset.format===s.format)&&(!s.q||r.dataset.hay.includes(s.q.toLowerCase()));
   function render(){
-    let shown=rows.filter(r=>match(r,state));
-    rows.forEach(r=>r.hidden=!shown.includes(r));
+    const shown=posts.filter(r=>match(r,state));
+    posts.forEach(r=>{r.hidden=!shown.includes(r); r.classList.remove('is-lead');});
     const key={rank:r=>+r.dataset.rank,newest:r=>-Date.parse(r.dataset.updated)-(+r.dataset.rank)/1000,shortest:r=>+r.dataset.minutes*100+(+r.dataset.rank)}[state.sort];
-    rows.slice().sort((a,b)=>key(a)-key(b)).forEach(r=>list.appendChild(r));
-    document.querySelectorAll('.chip').forEach(ch=>{
-      const f=ch.dataset.facet,v=ch.dataset.value, on=state[f]===v; ch.setAttribute('aria-pressed',on);
-      const n=rows.filter(r=>match(r,{...state,[f]:v})).length; ch.querySelector('.chip__n').textContent=n; ch.dataset.empty=n===0;
-    });
-    document.querySelectorAll('.sorter__opt').forEach(o=>o.setAttribute('aria-pressed',o.dataset.sort===state.sort));
-    const mins=shown.reduce((a,r)=>a+(+r.dataset.minutes),0);
-    document.getElementById('sum-n').firstChild.textContent=shown.length;
-    document.getElementById('sum-min').textContent=mins+' min of reading';
-    document.getElementById('board-count').textContent=shown.length+' of '+rows.length+' shown';
-    document.getElementById('board-empty').hidden=shown.length>0;
-    const act=document.getElementById('sum-active'); act.innerHTML='';
-    ['topic','role','format','q'].forEach(f=>{ if(state[f]){ const b=document.createElement('button'); b.className='summary__token'; b.type='button';
-      const chip=document.querySelector('.chip[data-facet="'+f+'"][data-value="'+state[f]+'"]'); b.textContent=(chip?chip.dataset.label:'“'+state[f]+'”')+' ×';
-      b.onclick=()=>{state[f]=''; if(f==='q') q.value=''; render();}; const li=document.createElement('li'); li.appendChild(b); act.appendChild(li);} });
+    const sorted=posts.slice().sort((a,b)=>key(a)-key(b)); sorted.forEach(r=>list.appendChild(r));
+    const lead=sorted.find(r=>!r.hidden); if (lead&&shown.length>2) lead.classList.add('is-lead');
+    topics.forEach(t=>{const v=t.dataset.value, n=posts.filter(r=>match(r,{...state,topic:v})).length;
+      t.setAttribute('aria-pressed',state.topic===v); t.querySelector('small').textContent=n; t.dataset.empty=n===0&&state.topic!==v;});
+    sort.value=state.sort;
+    const any=state.topic||state.role||state.format||state.q, fmt=state.format&&FORMAT[state.format];
+    document.getElementById('bh-count').textContent=shown.length+(shown.length===1?' post':' posts')+(fmt?' · '+fmt+' only':'')+(state.q?' matching “'+state.q+'”':'');
+    document.getElementById('bh-clear').hidden=!any;
+    document.getElementById('bh-empty').hidden=shown.length>0;
     const u=new URLSearchParams(); for (const k in state) if(state[k]&&!(k==='sort'&&state[k]==='rank')) u.set(k,state[k]);
     history.replaceState(null,'',location.pathname+(u.toString()?'?'+u:'')+location.hash);
   }
-  document.querySelectorAll('.chip').forEach(ch=>ch.addEventListener('click',()=>{const f=ch.dataset.facet; state[f]=state[f]===ch.dataset.value?'':ch.dataset.value; render();}));
-  document.querySelectorAll('.sorter__opt').forEach(o=>o.addEventListener('click',()=>{state.sort=o.dataset.sort; render();}));
+  const clear=e=>{e.preventDefault(); state.topic=state.role=state.format=state.q=''; q.value=''; role.value=''; render();};
+  topics.forEach(t=>t.addEventListener('click',()=>{state.topic=state.topic===t.dataset.value?'':t.dataset.value; render();}));
+  role.addEventListener('change',()=>{state.role=role.value; render();});
+  sort.addEventListener('change',()=>{state.sort=sort.value; render();});
   q.addEventListener('input',()=>{state.q=q.value.trim(); render();});
-  document.getElementById('board-form').addEventListener('submit',e=>{e.preventDefault(); state.q=q.value.trim(); render();});
-  document.getElementById('board-reset').addEventListener('click',e=>{e.preventDefault(); state.topic=state.role=state.format=state.q=''; q.value=''; render();});
-  document.getElementById('sum-copy').addEventListener('click',e=>{navigator.clipboard&&navigator.clipboard.writeText(location.href).then(()=>{e.target.textContent='Link copied'; setTimeout(()=>e.target.textContent='Copy this view',1600);});});
+  document.getElementById('bh-form').addEventListener('submit',e=>{e.preventDefault(); state.q=q.value.trim(); render(); list.scrollIntoView({behavior:'smooth',block:'start'});});
+  document.getElementById('bh-clear').addEventListener('click',clear);
+  document.getElementById('bh-reset').addEventListener('click',clear);
   render();
 })();
 """
+
+
+def _card_line(d):
+    """The one line under a title: front matter card_line, else the first sentence of the short answer, else the description."""
+    if d.get("card_line"):
+        return d["card_line"]
+    a = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", d.get("answer") or "")
+    m = re.match(r"(.+?[.!?])(\s|$)", a)
+    return m.group(1) if m else d.get("description", "")
+
+
+LIBRARY = [("/sales-enablement-statistics/", "Statistics", "83 sourced numbers"), ("/glossary/", "Glossary", "{g} terms"),
+           ("/tools/", "Calculators", "2 free tools"), ("/videos/", "Videos", "3 short explainers"),
+           ("/faq/", "FAQ", "Straight answers"), ("/shift/", "The Shift", "AI workflows on film")]
 
 
 def guides_hub(c):
@@ -66,52 +80,73 @@ def guides_hub(c):
     order = {s: i for i, s in enumerate(c["FEATURED"])}
     cat_i = {k: i for i, k in enumerate(c["CATEGORY_ORDER"])}
     docs.sort(key=lambda d: (order.get(d["slug"], 99), cat_i.get(d.get("category"), 99), d["title"]))
-    rows = "".join(c["row"](d, i + 1) for i, d in enumerate(docs))
+
+    def post(d, rank):
+        roles = c["roles_of"](d)
+        fmt = {"page": "reference", "tool": "tool"}.get(d["kind"], "guide")
+        cat = c["CATEGORY_SLUG"].get(d.get("category", ""), "other")
+        hay = " ".join([d["title"], d.get("description", ""), d.get("primary_query", "")] + (d.get("related_queries") or [])).lower()
+        tag = "Calculator" if fmt == "tool" else d.get("category", "Guide")
+        unit = "min tool" if fmt == "tool" else "min read"
+        return (f'<li class="bh-post" data-topic="{cat}" data-roles="{" ".join(roles)}" data-format="{fmt}" data-minutes="{d["minutes"]}" '
+                f'data-updated="{d["updated"]}" data-rank="{rank}" data-hay="{esc(hay)}"><a class="bh-post__link" href="{d["path"]}">'
+                f'<span class="bh-post__img"><img src="/og/{d["slug"]}.png" alt="" loading="{"eager" if rank <= 3 else "lazy"}" width="1200" height="630"></span>'
+                f'<span class="bh-post__body"><span class="bh-post__meta"><span class="bh-post__tag">{esc(tag)}</span><span>{d["minutes"]} {unit}</span></span>'
+                f'<h2 class="bh-post__title">{esc(d["title"])}</h2><span class="bh-post__desc">{esc(_card_line(d))}</span></span></a></li>')
+
+    posts = "".join(post(d, i + 1) for i, d in enumerate(docs))
     topics = [(c["CATEGORY_SLUG"][k], k) for k in c["CATEGORY_ORDER"] if any(d.get("category") == k for d in docs)]
-    chip = lambda f, v, label: f'<button type="button" class="chip" data-facet="{f}" data-value="{v}" data-label="{esc(label)}" aria-pressed="false">{esc(label)} <span class="chip__n"></span></button>'
-    facets = (f'<fieldset class="facet"><legend class="facet__label">Role</legend><div class="facet__chips">{"".join(chip("role", r, n) for r, n in c["ROLE_NAMES"].items())}</div></fieldset>'
-              f'<fieldset class="facet"><legend class="facet__label">Topic</legend><div class="facet__chips">{"".join(chip("topic", v, n) for v, n in topics)}</div></fieldset>'
-              f'<fieldset class="facet"><legend class="facet__label">Format</legend><div class="facet__chips">{chip("format", "guide", "Guides")}{chip("format", "reference", "Reference")}{chip("format", "tool", "Calculators")}</div></fieldset>')
+    topic_btns = (f'<button type="button" class="bh-topic" data-value="" aria-pressed="true">All <small>{len(docs)}</small></button>'
+                  + "".join(f'<button type="button" class="bh-topic" data-value="{v}" aria-pressed="false">{esc(n)} <small></small></button>' for v, n in topics))
+    role_opts = '<option value="">Everyone</option>' + "".join(f'<option value="{r}">{esc(n)}</option>' for r, n in c["ROLE_NAMES"].items())
+    library = "".join(f'<li><a href="{u}"><b>{n}</b><span>{m.format(g=len(c["glossary"]))}</span><i class="arrow" aria-hidden="true">→</i></a></li>' for u, n, m in LIBRARY)
     url = c["SITE"]["url"] + "/guides/"
     trail = [("/", "Home"), ("/guides/", "Blog")]
     graph = [{"@type": "CollectionPage", "@id": url, "url": url, "name": "Sales enablement guides", "isPartOf": {"@id": c["WEB_ID"]},
               "mainEntity": {"@type": "ItemList", "numberOfItems": len(docs), "itemListElement": [
                   {"@type": "ListItem", "position": i + 1, "url": c["SITE"]["url"] + d["path"], "name": d["title"]} for i, d in enumerate(docs)]}},
              c["crumbs_node"](trail)]
-    total = sum(d["minutes"] for d in docs)
-    n_g, n_t, n_p = len(c["guides"]), len(TOOL_DOCS), len(docs) - len(c["guides"]) - len(TOOL_DOCS)
-    mix = f"{len(docs)} resources: {n_g} guides, {n_t} calculators, {n_p} statistics {'library' if n_p == 1 else 'libraries'}."
-    main = f"""<section class="board" aria-labelledby="board-h">
-  <div class="wrap">
-    <div class="board__head">
-      <div><p class="eyebrow" style="color:#a7ab9f">The Enablement Works blog</p><h1 class="board__title board__title--long" id="board-h">{n_g} short guides for heads of enablement and CROs. <span class="under-coral">Answer first, formula second.</span></h1>
-      <p class="board__sub">{mix} Each guide answers its question in the first paragraph, then shows the formula, a worked example and its sources. Filter by who you are and what you need.</p></div>
-      <form class="board__search" id="board-form" role="search"><label class="board__searchlabel" for="board-q">Search the board</label><input id="board-q" type="search" placeholder="e.g. ramp time, coaching, ROI" autocomplete="off"><button class="board__go" type="submit">Find</button></form>
+    n_g = len(c["guides"])
+    main = f"""<div class="h bh">
+<section class="bh-hero" aria-labelledby="bh-h">
+  <div class="wrap bh-hero__grid">
+    <div class="bh-hero__head"><p class="h-eyebrow">Blog</p>
+      <h1 class="bh-hero__title" id="bh-h">Guides for sales enablement <span class="hl">leaders</span>.</h1></div>
+    <div>
+      <p class="bh-hero__sub">{n_g} short guides, two calculators and a statistics library. Each answers its question in the first paragraph, then shows the formula and its sources.</p>
     </div>
-    <ul class="libnav" aria-label="More in the library"><li><a href="/sales-enablement-statistics/">Statistics <small>83 sourced</small></a></li><li><a href="/glossary/">Glossary <small>{len(c["glossary"])} terms</small></a></li><li><a href="/tools/">Calculators <small>2 free</small></a></li><li><a href="/videos/">Videos <small>3 explainers</small></a></li><li><a href="/faq/">FAQ</a></li><li><a href="/shift/">The Shift <small>AI sales workflows on film</small></a></li></ul>
-    <div class="board__body">
-      <div class="board__main">
-        <div class="facets">{facets}</div>
-        <div class="board__toolbar"><p class="board__count" id="board-count">{len(docs)} of {len(docs)} shown</p>
-          <div class="sorter" role="group" aria-label="Sort"><button type="button" class="sorter__opt" data-sort="rank" aria-pressed="true">Most asked</button><button type="button" class="sorter__opt" data-sort="newest" aria-pressed="false">Newest</button><button type="button" class="sorter__opt" data-sort="shortest" aria-pressed="false">Quickest</button></div></div>
-        <ol class="ledger">{rows}</ol>
-        <div class="board__empty" id="board-empty" hidden><h2>Nothing matches that mix.</h2><p>Drop a filter, or ask us directly: hello@enablement.works.</p><a href="#" id="board-reset" style="color:#fff;font-weight:800">Reset the board</a></div>
-      </div>
-      <aside class="summary" aria-live="polite">
-        <p class="summary__label">This view</p>
-        <p class="summary__big" id="sum-n">{len(docs)}<span id="sum-min">{total} min of reading</span></p>
-        <p class="summary__sub">Free. No sign-up. Quote anything with a link.</p>
-        <ul class="summary__active" id="sum-active"></ul>
-        <p class="summary__hint">Share a filtered view with your team.</p>
-        <button type="button" class="ticket" id="sum-copy">Copy this view</button>
-      </aside>
-    </div>
+    <form class="bh-search" id="bh-form" role="search"><label class="sr-only" for="bh-q">Search the blog</label>
+      <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5L20 20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      <input id="bh-q" type="search" placeholder="Search the guides" autocomplete="off"><button class="bh-search__go" type="submit">Search</button></form>
   </div>
 </section>
+<section class="bh-body" aria-label="All posts">
+  <div class="wrap">
+    <div class="bh-bar"><div class="bh-topics" role="group" aria-label="Topic">{topic_btns}</div></div>
+    <div class="bh-meta">
+      <p class="bh-count" aria-live="polite"><span id="bh-count">{len(docs)} posts</span> <a href="/guides/" id="bh-clear" hidden>Clear filters</a></p>
+      <div class="bh-selects">
+        <label class="bh-select"><span>For</span><select id="bh-role">{role_opts}</select></label>
+        <label class="bh-select"><span>Sort</span><select id="bh-sort"><option value="rank">Most asked</option><option value="newest">Newest</option><option value="shortest">Quickest read</option></select></label>
+      </div>
+    </div>
+    <ol class="bh-grid" id="bh-list">{posts}</ol>
+    <div class="bh-empty" id="bh-empty" hidden><h2>Nothing matches that.</h2><p>Try another word or topic, or ask us directly at <a href="mailto:hello@enablement.works">hello@enablement.works</a>.</p><a class="pill pill--ink" href="/guides/" id="bh-reset">Show all posts</a></div>
+    <div class="bh-lib">
+      <h2 class="bh-lib__h">More in the library</h2>
+      <ul class="bh-lib__list">{library}</ul>
+    </div>
+    <aside class="bh-cta" aria-labelledby="bh-cta-h">
+      <div><h2 id="bh-cta-h">Want your reps to practice this, not just read it?</h2><p>We turn guides like these into custom, interactive courses for your team. Sales training, by subscription, in any LMS.</p></div>
+      <a class="pill pill--lime" href="/#pricing">See pricing <span class="arrow">→</span></a>
+    </aside>
+  </div>
+</section>
+</div>
 <script>{BOARD_JS}</script>"""
     return c["page"]("/guides/", "Blog: sales enablement guides by role and topic",
                      "Free sales enablement guides, filterable by role and topic: metrics, team size, ROI, onboarding, coaching, kickoff follow-up, AI roleplay and AI agents.",
-                     main, graph, current="/guides/", tone="cobalt")
+                     main, graph, current="/guides/", tone="light")
 
 
 # ---------------------------------------------------------------- tools

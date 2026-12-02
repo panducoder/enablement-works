@@ -227,7 +227,7 @@ def page(path, title, description, main, graph, og_image="/og/default.png", og_t
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,800;1,900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css?v=8">
-<link rel="stylesheet" href="/assets/ew.css?v=2">
+<link rel="stylesheet" href="/assets/ew.css?v=3">
 {extra_head}{analytics_tag()}<script type="application/ld+json">{ld}</script>
 </head>
 <body>
@@ -248,6 +248,25 @@ def page(path, title, description, main, graph, og_image="/og/default.png", og_t
 def analytics_tag():
     t = SITE.get("cf_beacon_token")
     return f"<script defer src=\"https://static.cloudflareinsights.com/beacon.min.js\" data-cf-beacon='{{\"token\": \"{t}\"}}'></script>\n" if t else ""
+
+
+def tag_static_pages():
+    """Add the analytics beacon to pages copied as-is from static/ (the playable demos and The Shift),
+    which don't go through page(). Works on the docs/ copies only; static/ stays untouched.
+    Skips the Google verification file and /shift/embed/ (iframed into other pages, so it would double-count)."""
+    tag = analytics_tag()
+    if not tag:
+        return
+    for src in sorted(STATIC.rglob("*.html")):
+        rel = src.relative_to(STATIC)
+        if rel.parts[0] == "googlef91d661e3dd3509a.html" or rel.parts[:2] == ("shift", "embed"):
+            continue
+        out = OUT / rel
+        html = out.read_text(encoding="utf-8")
+        if "cloudflareinsights.com/beacon" in html or "</body>" not in html:
+            continue
+        i = html.rfind("</body>")
+        out.write_text(html[:i] + tag + html[i:], encoding="utf-8")
 
 
 TICKER = []
@@ -459,6 +478,7 @@ def main():
             shutil.rmtree(child) if child.is_dir() else child.unlink()
     OUT.mkdir(exist_ok=True)
     shutil.copytree(STATIC, OUT, dirs_exist_ok=True)
+    tag_static_pages()
 
     guides = load_docs("guides", "guide")
     pages_ = load_docs("pages", "page")

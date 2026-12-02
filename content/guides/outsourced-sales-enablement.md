@@ -14,7 +14,7 @@ related_queries:
   - "risks of outsourcing sales training"
 category: "Capacity and ROI"
 published: 2026-11-06
-updated: 2026-11-06
+updated: 2026-12-02
 key_takeaways:
   - "Strategy is the scarce part of enablement; production and operations can be done by others to the head of enablement's standard."
   - "Keep the decide, approve and present work in-house; hand off the build, load, launch, chase and compile work."
@@ -41,7 +41,7 @@ sources:
     url: "https://www.deloitte.com/us/en/pages/operations/articles/global-outsourcing-survey.html"
   - title: "Sales Enablement Collective: Sales enablement salary and landscape report 2025"
     url: "https://www.salesenablementcollective.com/sales-enablement-salary-and-landscape-report/"
-related: [sales-enablement-team-size, sales-enablement-roadmap, what-is-sales-enablement, sales-enablement-roi]
+related: [sales-elearning-subscription, custom-sales-elearning, sales-enablement-team-size, sales-enablement-roadmap]
 ---
 
 Keep the strategy in-house and hand off the production and operations. Outsourcing sales enablement does not mean handing your sales strategy to an outside firm. Done well, it means the reverse: your head of enablement keeps the judgment work and stops spending it on production. This guide sets out what to keep, what to hand off, how to choose a partner, which contracts work and what can go wrong.
@@ -119,7 +119,13 @@ Five contract models are common. The right one depends on whether your need is a
 | Subscription with production menu | Monthly fee for a defined volume of assets and a cap on work in progress | Continuous program flow | Needs a clear menu and a visible usage log |
 | Outcome-linked fee | Part of the fee depends on agreed results | Mature measurement | Disputes over attribution |
 
-As one example of the subscription model, Enablement Works starts with a three-week [Diagnostic](/glossary/#enablement-diagnostic) and then runs a 12-month subscription with a fixed production menu, a cap on projects in progress at a time, and a monthly report to the CRO.
+As one example of the subscription model, Enablement Works builds custom sales e-learning for a fixed monthly fee, with one or two requests in production at a time and no minimum term. See [how an e-learning subscription compares with per-project pricing](/sales-elearning-subscription/).
+
+## Can you outsource only the course production?
+
+Yes, and it is the easiest part to hand off. Course production is the most hour-heavy enablement work and the easiest to specify: a brief, your materials, two review rounds and a finished module. Your team keeps the choice of what to teach and the approval of every course. The partner writes, designs, builds and packages the course as SCORM for your LMS.
+
+This split works best for dated work that keeps coming back: launch training, onboarding modules, kickoff certification and follow-up. Check three things before you hand it off: you own the source files, the courses are tested in your LMS, and you see progress every few business days, not once at the end. See [which sales courses are worth building custom](/custom-sales-elearning/).
 
 ## Example: what changes when production moves out
 
@@ -156,4 +162,4 @@ Do not outsource when nobody inside owns strategy, when your methodology is not 
 - **Measuring the partner on volume.** Measure on programs completed and behaviors seen on calls.
 - **Adding a new platform with the partner.** Use the tools you already pay for first.
 
-Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
+Want to hand off course production first? Enablement Works builds custom, interactive sales e-learning by subscription: a reviewable piece every 2–3 business days, every course ready for your LMS, pause or cancel anytime. [See how the subscription works](/sales-elearning-subscription/) or [play a sample module](/work/).

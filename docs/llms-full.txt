@@ -4,6 +4,202 @@
 
 ---
 
+# Custom e-learning for sales teams: what to build, what it costs, how fast
+
+> Custom sales e-learning is training built from your own product, buyers and talk tracks, not a generic library. Build it where reps must say or decide something specific to your company: onboarding, launches, kickoff follow-up and certification. Make it practice-first, 10–15 minutes per module, and ship it as SCORM so it runs in your LMS.
+
+Source: https://enablement.works/custom-sales-elearning/ · Updated 2026-12-02 · Enablement Works
+
+## Key takeaways
+
+- Build custom only where reps must say or decide something specific to your company. Buy generic skills from a library.
+- Make every module practice-first: a buyer scene, a decision, feedback, then a retry. 10–15 minutes is enough for one skill.
+- Interactive e-learning is expensive by the minute at agencies, so the cost model matters as much as the design.
+
+Custom sales e-learning is worth building where your reps must say or decide something only your company can teach. Generic skills are cheaper to buy. This page covers which courses to build, what makes them work, what they cost and how fast they can ship. To see one, [play a sample module](/work/) in your browser.
+
+## Which sales courses are worth building custom?
+
+Build custom where the content is yours. Buy from a library where the content is generic. A simple test: if a competitor's reps could take the same course unchanged, you do not need it built for you.
+
+| Build custom | Buy off the shelf |
+|---|---|
+| New product and launch training | General discovery and questioning skills |
+| Your pricing, packaging and discount rules | Negotiation basics |
+| Your competitors and how to win against them | Time management, email etiquette |
+| Kickoff messages and the 90 days after | Generic objection-handling theory |
+| Onboarding on your ICP, process and tools | Compliance courses your LMS already includes |
+| Certification on your talk tracks | |
+
+The custom list maps to dated moments in the sales year: a hiring wave, a launch, a kickoff, a certification deadline. That is when a course has to exist by a specific day.
+
+## What makes a sales module work?
+
+A sales module works when the rep practices the job, not when they read about it. Use one structure for every module:
+
+1. **A buyer scene.** Open on a realistic moment: a CFO pushes back on price, a champion goes quiet, a prospect names a competitor.
+2. **A decision.** The rep chooses what to say or do next. Each choice leads somewhere different.
+3. **Feedback.** Show what a strong rep would do and why, in your methodology's words.
+4. **A retry.** Let the rep try again until they get it right. Then score it.
+
+Keep each module to one skill and 10–15 minutes. Memory research explains why short and spaced beats long and once: Murre and Dros's 2015 replication of Ebbinghaus's forgetting curve found forgetting is fastest soon after learning. A series of short modules a week apart gives reps a reason to come back.
+
+The formats that fit this structure: branching buyer simulations, explorable 3D product walkthroughs, gamified challenges, scored roleplays and short explainer videos. All of them run in a browser and load into your LMS as SCORM.
+
+## What does custom sales e-learning cost?
+
+Interactive e-learning is expensive by the minute because it takes many build hours. The widely quoted Chapman Alliance benchmarks, summarized by eLearning Industry, put interactive e-learning at about 184 development hours per finished hour. Liberate Global's 2026 guide puts highly interactive custom work at more than $20,000 per finished hour, or over $330 a finished minute.
+
+| Model | How you pay | What to watch |
+|---|---|---|
+| Agency project | A fixed fee per course | Weeks of scoping, change requests, nothing new after handover |
+| Freelance instructional designer | Hourly or per project | One person, one style, limited development and 3D |
+| In-house hire | Salary and tools | Months to hire; one course at a time |
+| Subscription | A fixed monthly fee, requests in a queue | Needs a steady flow of requests to be worth it |
+
+Enablement Works uses the subscription model: Standard is $4,500 a month with one request in production at a time, Pro is $6,000 a month with two. See [how the subscription compares with per-project pricing](/sales-elearning-subscription/) and [current prices](/#pricing).
+
+## How fast can a custom module ship?
+
+Speed depends on review rounds more than build time. AI now does much of the build work, so the slow part is waiting for answers. Two rules keep it fast:
+
+- **Copy first, then build.** Agree the script and the decisions in a document before anything is designed. Changes are cheap there and expensive later.
+- **Small pieces.** Review a piece every 2–3 business days instead of one big draft after six weeks.
+
+With both in place, a 10–15 minute interactive module takes about two weeks.
+
+## How do you start without a big commitment?
+
+Run a pilot on one module that matters now. Pick a launch, an onboarding gap or a kickoff message, and judge the result on whether reps finish it and use it. The Enablement Works pilot is $5,000 for one 10–15 minute interactive module with an immersive scene, live in 10 business days. The fee is credited in full to month one if you subscribe within 30 days.
+
+[Play a sample module](/work/) or [book a 15-minute call](/#book).
+
+## FAQ
+
+### What is custom e-learning for sales teams?
+
+It is online training built for one company's sales team from its own products, buyers, competitors and talk tracks. It usually ships as a SCORM package that runs in the company's LMS, and it replaces or adds to generic sales courses from a library.
+
+### Is custom e-learning better than off-the-shelf sales training?
+
+Not for everything. Off-the-shelf courses are cheaper for general skills such as discovery or negotiation basics. Custom courses win where the content is specific to you: a new product, your pricing, your competitors, your process or a message from the kickoff.
+
+### How long should a sales e-learning module be?
+
+Our rule of thumb is 10–15 minutes for one skill or one product story. Longer courses work better as a series of short modules, released a week apart, so reps practice between them.
+
+### What makes sales e-learning interactive rather than slides?
+
+The rep has to act. A branching buyer conversation, a scored decision, a product walkthrough they explore, or a short roleplay. Clicking next through slides with a quiz at the end is not interactive in any useful sense.
+
+### Will custom e-learning work in our LMS?
+
+It should. Ask for SCORM packages and test completion, score and resume in your LMS before rollout. Enablement Works ships every course as SCORM and as a browser link.
+
+### How fast can a custom sales module be built?
+
+It depends mostly on how many review rounds it takes, not on build time. Enablement Works delivers a reviewable piece every 2–3 business days and a 10–15 minute module in about two weeks.
+
+## Sources
+
+- [eLearning Industry: The cost of eLearning authoring (Chapman Alliance benchmarks)](https://elearningindustry.com/cost-of-elearning-authoring)
+- [ATD: How long does it take to develop one hour of training? (2017 update)](https://www.td.org/insights/how-long-does-it-take-to-develop-one-hour-of-training-2017)
+- [Liberate Global: How much does custom eLearning development cost?](https://www.liberateglobal.com/blogs/how-much-does-custom-elearning-development-cost)
+- [PLOS ONE: Murre and Dros, Replication and Analysis of Ebbinghaus' Forgetting Curve (2015)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0120644)
+
+---
+
+# Sales e-learning by subscription: how it works and when it beats per-project pricing
+
+> An e-learning subscription is a fixed monthly fee for custom course development. You add as many requests as you like to a queue, the studio builds one or two at a time, and you can pause or cancel. It beats per-project pricing when your sales team needs a steady flow of courses: launches, onboarding, kickoff follow-up and certification.
+
+Source: https://enablement.works/sales-elearning-subscription/ · Updated 2026-12-02 · Enablement Works
+
+## Key takeaways
+
+- A subscription sells build capacity by the month, not courses by the project. The cap is how many requests are in production at once.
+- It wins when requests keep coming: launches, hiring waves, kickoffs. It loses for one course a year.
+- Compare options on cost per finished minute and on time to first review, not on the monthly fee alone.
+
+A subscription buys course-building capacity by the month instead of courses by the project. It suits sales teams because their training needs arrive as a steady stream: a launch this month, a hiring wave next month, a kickoff in January. This page explains how the model works, what it costs and when another model is the better buy.
+
+## How does an e-learning subscription work?
+
+You pay a fixed monthly fee and keep a queue of requests. The studio works on one or two at a time, in the order you set. When one finishes, the next starts. Three things define a plan:
+
+| Term | What it means | Enablement Works |
+|---|---|---|
+| Work in progress | How many requests are built at the same time | Standard: 1. Pro: 2 |
+| Turnaround | How often you see progress | A reviewable piece every 2–3 business days |
+| Commitment | Minimum term and pause rules | No minimum. Pause or cancel anytime |
+
+The queue is the point. Nobody re-scopes, re-quotes or signs a new contract when the product team announces a launch. You add a card to the board and move it up.
+
+## When does a subscription beat per-project pricing?
+
+A subscription wins when requests keep coming. A per-project agency wins when you need one large course a year and nothing else. Use the cost per finished minute to compare.
+
+Example: a sales team needs 20 finished minutes of interactive training a month. Liberate Global's 2026 guide puts highly interactive custom work above $20,000 per finished hour, so 20 minutes at an agency would cost more than $6,700. At $4,500 a month on a subscription, the same 20 minutes cost about $225 a finished minute. If you need only 5 minutes a month, the subscription costs $900 a finished minute, and a project quote is likely cheaper.
+
+| Your situation | Better fit |
+|---|---|
+| One course a year, fixed scope | Agency project |
+| A steady flow of launches, onboarding and kickoff work | Subscription |
+| A long, quiet period, then a busy quarter | Subscription with pause |
+| You want a full-time owner of all learning | In-house hire, often plus a studio for build work |
+
+## How does it compare with hiring an instructional designer?
+
+A hire gives you an owner. A subscription gives you production capacity. The Sales Enablement Collective's 2025 salary report shows enablement salaries commonly run to six figures, before tools and hiring time. A single designer also builds one course at a time, in one style, and rarely covers development, 3D and video. A subscription starts this week and pauses when you are quiet. Many teams keep one internal owner who sets priorities and approves content, and send the build work out. See [what to keep in-house and what to hand off](/guides/outsourced-sales-enablement/).
+
+## What should you check before you subscribe?
+
+- **Ownership.** You get the finished courses and their source files, including after you cancel.
+- **LMS fit.** Courses ship as SCORM and are tested for completion, score and resume in your LMS.
+- **Review speed.** Ask how often you will see work. Every 2–3 business days is a good bar.
+- **Pause terms.** Unused days should carry over when you pause.
+- **A pilot.** Try one module before you commit. The Enablement Works pilot is $5,000 for one 10–15 minute interactive module, live in 10 business days, credited to month one if you subscribe within 30 days.
+
+## What do sales teams request most?
+
+The requests that come back every quarter: onboarding modules, product launch training, kickoff pre-work and follow-up, certification paths, branching buyer simulations, 3D product walkthroughs, AI roleplays, explainer videos and battlecards. See [custom e-learning for sales teams](/custom-sales-elearning/) for what makes each work.
+
+[See the prices](/#pricing), [play a sample module](/work/) or [book a 15-minute call](/#book).
+
+## FAQ
+
+### What is an e-learning subscription?
+
+It is a monthly plan with a development studio. You add course requests to a queue, the studio builds them in order, and you pay a fixed fee instead of a quote per project. Most plans limit how many requests are in production at once, not how many you can add.
+
+### Is a sales training subscription the same as a course library?
+
+No. A library subscription gives reps access to ready-made courses. A development subscription builds new courses from your own products, buyers and talk tracks. Many teams use both: a library for general skills and a studio for company-specific training.
+
+### How much does a sales e-learning subscription cost?
+
+Enablement Works charges $4,500 a month for one request in production at a time and $6,000 a month for two. A one-module pilot is $5,000 and is credited to month one if you subscribe within 30 days.
+
+### What if we have no requests for a month?
+
+Pause. With Enablement Works, billing runs in 31-day cycles, and unused days wait until you come back. There is no minimum term.
+
+### Who owns the courses?
+
+You should. Check that the contract gives you the finished courses and their source files, including after you cancel. Enablement Works hands over both.
+
+### How many courses can a subscription deliver in a month?
+
+It depends on size and review speed. Enablement Works delivers a reviewable piece every 2–3 business days and a 10–15 minute module in about two weeks per request in production.
+
+## Sources
+
+- [Liberate Global: How much does custom eLearning development cost?](https://www.liberateglobal.com/blogs/how-much-does-custom-elearning-development-cost)
+- [eLearning Industry: The cost of eLearning authoring (Chapman Alliance benchmarks)](https://elearningindustry.com/cost-of-elearning-authoring)
+- [Sales Enablement Collective: Sales enablement salary and landscape report 2025](https://www.salesenablementcollective.com/sales-enablement-salary-and-landscape-report/)
+
+---
+
 # 83 sales enablement statistics for 2026, each linked to its source
 
 > Buyers want fewer rep conversations, ramp is getting longer, and training fades without managers. The numbers below show it. Most B2B buyers now prefer a rep-free experience (Gartner: 67%). Training fades without practice and reinforcement. AI saves sellers about 4.8 hours a week, but 72% of sales organizations do not reinvest that time (Gartner). Every statistic links to its source.
@@ -255,6 +451,98 @@ Gartner's 2026 survey of 210 sales leaders found AI tools save sellers an averag
 - [Cepeda et al. (2006), Psychological Bulletin: Distributed practice in verbal recall tasks](https://pubmed.ncbi.nlm.nih.gov/16719566/)
 - [Cepeda et al. (2008), Psychological Science: Spacing effects in learning](https://pubmed.ncbi.nlm.nih.gov/19076480/)
 - [Arthur et al. (2003), Journal of Applied Psychology: Effectiveness of training in organizations](https://doi.org/10.1037/0021-9010.88.2.234)
+
+---
+
+# Sales onboarding e-learning: which modules to build and how to sequence them
+
+> Put the repeatable parts of sales onboarding into e-learning: your ICP, product stories, competitors, process and first-call practice. Keep live time for managers, shadowing and real deals. Build short, scenario-based modules, release them across the first 30 days, and judge them by time to first deal, not by completion.
+
+Source: https://enablement.works/sales-onboarding-elearning/ · Updated 2026-12-02 · Enablement Works
+
+## Key takeaways
+
+- E-learning carries what every new rep needs the same way. Managers carry what each rep needs differently.
+- Start with five modules: ICP and buyer, product story, competitors, process and tools, first-call simulation.
+- Measure onboarding by time to first deal and ramp by role, not by how many modules were finished.
+
+Onboarding is where custom sales e-learning pays back fastest, because every month of ramp is a month of quota capacity. But e-learning should carry only part of onboarding. This page shows which part, which modules to build first and how to sequence them. For the full ramp plan, including what to set up before day one, read the [sales onboarding program guide](/guides/sales-onboarding-program/).
+
+## Which parts of onboarding belong in e-learning?
+
+Put in e-learning what every new rep needs in the same form. Keep live what each rep needs differently.
+
+| E-learning | Live, with the manager |
+|---|---|
+| Your ICP, buying group and the problems you solve | Territory and account plan |
+| The product story and the demo flow | Shadowing real calls |
+| Competitors and how to position against them | Deal reviews on the rep's own pipeline |
+| Your sales process, stages and CRM rules | Weekly one-to-ones and call coaching |
+| Practice: first discovery call, first objection | Feedback on real calls |
+
+The manager column matters more than it looks. Gallup's onboarding research found that employees whose manager took an active part in onboarding were 3.4 times as likely to say it was successful. E-learning frees manager time for that column. It does not replace it.
+
+## Which onboarding modules should you build first?
+
+Build five modules first. Each is 10–15 minutes, scenario-based and ends with a scored practice.
+
+1. **Who we sell to.** A buyer scene with your ICP: their problem, their buying group, what they care about.
+2. **The product story.** An explorable walkthrough of the product, told through the buyer's problem, not the feature list.
+3. **Competitors.** Three buyer moments where a competitor comes up, with the response that works.
+4. **Process and tools.** The stages, what each needs in the CRM, and who to ask for what.
+5. **The first call.** A branching discovery-call simulation, scored on the behaviors your managers coach.
+
+Then watch the first calls. Every repeated gap becomes the next module.
+
+## How should onboarding modules be sequenced?
+
+Release them across the first 30 days, not all on day one. Murre and Dros's 2015 replication of the forgetting curve found forgetting is fastest soon after learning, so spacing the modules and pairing each with a live task makes them stick.
+
+| Week | Module | Live task the same week |
+|---|---|---|
+| Before day 1 | Who we sell to | Read three won-deal summaries |
+| Week 1 | Product story; process and tools | Shadow two calls; set up CRM views |
+| Week 2 | Competitors | Listen to one lost deal with the manager |
+| Week 3 | The first call | Run a roleplay with the manager; book first meetings |
+| Week 4 | First gap module | First live calls with feedback |
+
+## How do you know onboarding e-learning shortens ramp?
+
+Compare hiring cohorts by role on time to first meeting, time to first deal and months to full quota. The Bridge Group's 2026 AE research reports average ramp in months, which makes even one month saved worth real quota capacity. Set your own baseline from the last two cohorts before the new modules launch. Completion rates only tell you modules were opened. The [onboarding guide](/guides/sales-onboarding-program/) has a worked example of what one month of faster ramp is worth.
+
+## How do you get onboarding modules built?
+
+Pick the module with the biggest gap and build it first. Enablement Works builds custom onboarding modules by subscription: a reviewable piece every 2–3 business days, a 10–15 minute module in about two weeks, every module ready for your LMS. A one-module pilot is $5,000, live in 10 business days. See [how the subscription works](/sales-elearning-subscription/) or [play a sample module](/work/).
+
+[Book a 15-minute call](/#book).
+
+## FAQ
+
+### What should sales onboarding e-learning cover?
+
+The parts every new rep needs in the same form: who you sell to, the problems you solve, the product story, competitors, your sales process and tools, and practice for the first calls. Territory plans, account reviews and deal coaching stay with the manager.
+
+### How many onboarding modules does a new sales rep need?
+
+Start with five short modules of 10–15 minutes each, then add one per gap you see in first calls. A long library on day one tends to be skipped. Release modules across the first 30 days so reps practice between them.
+
+### Can sales onboarding be done fully online?
+
+The knowledge and first practice can. Judgment still comes from managers and real calls. Use e-learning to get reps ready for those conversations faster, not to replace them.
+
+### How do you measure whether onboarding e-learning works?
+
+Compare cohorts on time to first meeting, time to first deal and ramp to quota, by role. Completion only tells you the modules were opened. See the sales onboarding program guide for the full metric set.
+
+### Will onboarding modules work in our LMS?
+
+Ask for SCORM packages and test them in your LMS first. Enablement Works ships every module as SCORM and as a browser link, tested for completion, score and resume.
+
+## Sources
+
+- [The Bridge Group: 2026 AE Models, Motions and Metrics](https://www.bridgegroupinc.com/research/2026-ae-models-motions-metrics)
+- [Gallup: 8 Practical Tips for Leaders for a Better Onboarding Process (2021)](https://www.gallup.com/workplace/353096/real-value-onboarding.aspx)
+- [PLOS ONE: Murre and Dros, Replication and Analysis of Ebbinghaus' Forgetting Curve (2015)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0120644)
 
 ---
 
@@ -1646,7 +1934,7 @@ They measure reaction, which is useful for fixing the program but weak as eviden
 
 > Keep strategy in-house: choosing the behaviors that matter, setting priorities with the CRO, approving content and presenting results. Hand off production and operations: building assets, loading them into your tools, launching programs, chasing completion and assembling reports. A good partner works in your tools and methodology, under your approval, with a defined monthly production volume.
 
-Source: https://enablement.works/guides/outsourced-sales-enablement/ · Updated 2026-11-06 · Enablement Works
+Source: https://enablement.works/guides/outsourced-sales-enablement/ · Updated 2026-12-02 · Enablement Works
 
 ## Key takeaways
 
@@ -1731,7 +2019,13 @@ Five contract models are common. The right one depends on whether your need is a
 | Subscription with production menu | Monthly fee for a defined volume of assets and a cap on work in progress | Continuous program flow | Needs a clear menu and a visible usage log |
 | Outcome-linked fee | Part of the fee depends on agreed results | Mature measurement | Disputes over attribution |
 
-As one example of the subscription model, Enablement Works starts with a three-week [Diagnostic](/glossary/#enablement-diagnostic) and then runs a 12-month subscription with a fixed production menu, a cap on projects in progress at a time, and a monthly report to the CRO.
+As one example of the subscription model, Enablement Works builds custom sales e-learning for a fixed monthly fee, with one or two requests in production at a time and no minimum term. See [how an e-learning subscription compares with per-project pricing](/sales-elearning-subscription/).
+
+## Can you outsource only the course production?
+
+Yes, and it is the easiest part to hand off. Course production is the most hour-heavy enablement work and the easiest to specify: a brief, your materials, two review rounds and a finished module. Your team keeps the choice of what to teach and the approval of every course. The partner writes, designs, builds and packages the course as SCORM for your LMS.
+
+This split works best for dated work that keeps coming back: launch training, onboarding modules, kickoff certification and follow-up. Check three things before you hand it off: you own the source files, the courses are tested in your LMS, and you see progress every few business days, not once at the end. See [which sales courses are worth building custom](/custom-sales-elearning/).
 
 ## Example: what changes when production moves out
 
@@ -1768,7 +2062,7 @@ Do not outsource when nobody inside owns strategy, when your methodology is not 
 - **Measuring the partner on volume.** Measure on programs completed and behaviors seen on calls.
 - **Adding a new platform with the partner.** Use the tools you already pay for first.
 
-Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
+Want to hand off course production first? Enablement Works builds custom, interactive sales e-learning by subscription: a reviewable piece every 2–3 business days, every course ready for your LMS, pause or cancel anytime. [See how the subscription works](/sales-elearning-subscription/) or [play a sample module](/work/).
 
 ## FAQ
 
@@ -2930,7 +3224,7 @@ It can teach a skill, but it often fades. Without content that supports the skil
 
 > A sales kickoff follow-up plan turns the event into behavior on calls. Certify every rep on the core message within 14 days, run one scored roleplay for each new talk track with a scorecard managers also use, chase reps who have not started each week and send each manager the list, and report activity, practice and call behavior to the CRO at days 30, 60 and 90.
 
-Source: https://enablement.works/guides/sales-kickoff-follow-up/ · Updated 2026-11-06 · Enablement Works
+Source: https://enablement.works/guides/sales-kickoff-follow-up/ · Updated 2026-12-02 · Enablement Works
 
 ## Key takeaways
 
@@ -2986,6 +3280,12 @@ If the kickoff introduced three plays, build three roleplays, and release one a 
 
 Send reps who have not started a short nudge on days 3, 7 and 10, from their sales leader rather than from "Enablement". Send each manager a list every Monday: who has not started, who failed, who scored highest. If completion is below 80% at day 14, escalate to the second-line manager. Most completion problems are manager problems, and a manager who sees a named list acts faster than one who sees a percentage.
 
+## How do you get the certification and roleplays built before the kickoff?
+
+Start building four weeks before the event, and treat each piece as a short e-learning module. The certification, the three roleplays and the weekly nudges are the parts that most often slip, because the same team is building the event itself. Split them into modules of 10–15 minutes: one certification scenario on the core message, then one practice module per new talk track, released a week apart.
+
+Each module should open on a buyer moment from the new message, ask the rep to choose or say the next line, give feedback and score it against the same three behaviors managers use. Ship every module as SCORM so completion and scores land in your LMS and feed the day 30 report. If your team cannot build them in time, hand the build off and keep the approval. See [what makes a sales e-learning module work](/custom-sales-elearning/).
+
 ## What should the day 30, 60 and 90 reports to the CRO show?
 
 Each report adds one level of evidence. Day 30 shows activity and practice. Day 60 adds behavior on real calls. Day 90 adds early outcomes. This follows the [four levels of evidence](/guides/sales-enablement-metrics/) and fits on one page.
@@ -3024,7 +3324,7 @@ Now compare the cost per rep who uses the message. If 30% of reps use the new op
 
 The plan shows a believable chain from kickoff to calls, not proof that the kickoff caused a change in win rate. Seasonality, new hires and pricing changes all move outcomes in the same quarter. Behavior evidence also depends on recorded calls. Where calls are not recorded, use roleplay scores, manager observations and CRM stage data, and say so in the report. And the plan needs managers who show up. If managers will not coach for 30 minutes a week, read [why sales training fades without managers](/guides/sales-manager-reinforcement/) before you plan the next event, and track [coaching coverage](/guides/sales-coaching-coverage/) from day one.
 
-Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
+Need the certification and follow-up modules built before your kickoff? Enablement Works builds interactive sales e-learning by subscription: a reviewable piece every 2–3 business days, every module ready for your LMS. [See how it works](/sales-elearning-subscription/) or [play a sample module](/work/).
 
 ## FAQ
 
@@ -3201,7 +3501,7 @@ Coaching is one of the six reinforcement jobs. Reinforcement also includes endor
 
 > A strong sales onboarding program starts before day one: access, territory, accounts and a draft 30-day plan are ready when the rep arrives. A 30/60/90 ramp then moves from certification to supervised calls to an owned pipeline. Track time to first qualified meeting and time to first deal, not module completion. Average AE ramp is now 6.2 months.
 
-Source: https://enablement.works/guides/sales-onboarding-program/ · Updated 2026-11-06 · Enablement Works
+Source: https://enablement.works/guides/sales-onboarding-program/ · Updated 2026-12-02 · Enablement Works
 
 ## Key takeaways
 
@@ -3275,6 +3575,10 @@ The broader labor data shows the same direction. Erik Brynjolfsson, Bharat Chand
 
 The implication for onboarding: if real situations are scarcer, simulated situations with a score are how you refill the practice on purpose. Scored [AI roleplay](/guides/ai-roleplay-sales-training/) built from the rep's own accounts is the most direct way. The limit: a simulated objection is not a lost deal. The sting that makes a lesson stick is weaker. Simulation shortens the path; it does not replace real calls.
 
+## Which parts of onboarding should be e-learning?
+
+Put the parts every new rep needs in the same form into short e-learning modules: your ICP and buyer, the product story, competitors, process and tools, and a first-call simulation. Keep territory plans, shadowing and deal coaching with the manager. Release the modules across the first 30 days, one or two a week, each paired with a live task, rather than as a library on day one. See [which onboarding modules to build first and how to sequence them](/sales-onboarding-elearning/).
+
 ## Example: what one month of faster ramp is worth
 
 Example: a company hires 40 account executives a year. Each carries an annual quota of $1.2 million, or $100,000 a month at full ramp. Average ramp is 6 months.
@@ -3295,7 +3599,7 @@ The cost side is mostly hours: about 6 enablement hours per new hire to prepare 
 
 A ramp plan cannot fix a bad territory, an unclear ideal customer profile or a broken lead flow. It also depends on CRM data quality for the pre-start pack. Ramp benchmarks vary widely by deal size and segment, so treat the Bridge Group's 6.2 months as context and set your own baseline by role. And onboarding takes enablement hours: if you are hiring faster than your team can prepare, check your [enablement team size](/guides/sales-enablement-team-size/) against the plan, and read [why training fades without managers](/guides/sales-manager-reinforcement/).
 
-Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
+Want onboarding modules your new reps will actually finish? Enablement Works builds custom sales onboarding e-learning by subscription: a reviewable piece every 2–3 business days, every module ready for your LMS. [See how it works](/sales-onboarding-elearning/) or [play a sample module](/work/).
 
 ## FAQ
 

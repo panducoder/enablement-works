@@ -2,7 +2,7 @@
 
 > A sales kickoff follow-up plan turns the event into behavior on calls. Certify every rep on the core message within 14 days, run one scored roleplay for each new talk track with a scorecard managers also use, chase reps who have not started each week and send each manager the list, and report activity, practice and call behavior to the CRO at days 30, 60 and 90.
 
-Source: https://enablement.works/guides/sales-kickoff-follow-up/ · Updated 2026-11-06 · Enablement Works
+Source: https://enablement.works/guides/sales-kickoff-follow-up/ · Updated 2026-12-02 · Enablement Works
 
 ## Key takeaways
 
@@ -58,6 +58,12 @@ If the kickoff introduced three plays, build three roleplays, and release one a 
 
 Send reps who have not started a short nudge on days 3, 7 and 10, from their sales leader rather than from "Enablement". Send each manager a list every Monday: who has not started, who failed, who scored highest. If completion is below 80% at day 14, escalate to the second-line manager. Most completion problems are manager problems, and a manager who sees a named list acts faster than one who sees a percentage.
 
+## How do you get the certification and roleplays built before the kickoff?
+
+Start building four weeks before the event, and treat each piece as a short e-learning module. The certification, the three roleplays and the weekly nudges are the parts that most often slip, because the same team is building the event itself. Split them into modules of 10–15 minutes: one certification scenario on the core message, then one practice module per new talk track, released a week apart.
+
+Each module should open on a buyer moment from the new message, ask the rep to choose or say the next line, give feedback and score it against the same three behaviors managers use. Ship every module as SCORM so completion and scores land in your LMS and feed the day 30 report. If your team cannot build them in time, hand the build off and keep the approval. See [what makes a sales e-learning module work](/custom-sales-elearning/).
+
 ## What should the day 30, 60 and 90 reports to the CRO show?
 
 Each report adds one level of evidence. Day 30 shows activity and practice. Day 60 adds behavior on real calls. Day 90 adds early outcomes. This follows the [four levels of evidence](/guides/sales-enablement-metrics/) and fits on one page.
@@ -96,7 +102,7 @@ Now compare the cost per rep who uses the message. If 30% of reps use the new op
 
 The plan shows a believable chain from kickoff to calls, not proof that the kickoff caused a change in win rate. Seasonality, new hires and pricing changes all move outcomes in the same quarter. Behavior evidence also depends on recorded calls. Where calls are not recorded, use roleplay scores, manager observations and CRM stage data, and say so in the report. And the plan needs managers who show up. If managers will not coach for 30 minutes a week, read [why sales training fades without managers](/guides/sales-manager-reinforcement/) before you plan the next event, and track [coaching coverage](/guides/sales-coaching-coverage/) from day one.
 
-Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
+Need the certification and follow-up modules built before your kickoff? Enablement Works builds interactive sales e-learning by subscription: a reviewable piece every 2–3 business days, every module ready for your LMS. [See how it works](/sales-elearning-subscription/) or [play a sample module](/work/).
 
 ## FAQ
 

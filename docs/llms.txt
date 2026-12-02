@@ -11,6 +11,12 @@ Enablement Works builds e-learning for sales teams and publishes practical, sour
 - [About and editorial standards](https://enablement.works/about/)
 - Contact: hello@enablement.works
 
+## Sales e-learning
+
+- [Custom e-learning for sales teams: what to build, what it costs, how fast](https://enablement.works/custom-sales-elearning/): Custom sales e-learning is training built from your own product, buyers and talk tracks, not a generic library. Build it where reps must say or decide something specific to your company: onboarding, launches, kickoff follow-up and certification. Make it practice-first, 10–15 minutes per module, and ship it as SCORM so it runs in your LMS.
+- [Sales e-learning by subscription: how it works and when it beats per-project pricing](https://enablement.works/sales-elearning-subscription/): An e-learning subscription is a fixed monthly fee for custom course development. You add as many requests as you like to a queue, the studio builds one or two at a time, and you can pause or cancel. It beats per-project pricing when your sales team needs a steady flow of courses: launches, onboarding, kickoff follow-up and certification.
+- [Sales onboarding e-learning: which modules to build and how to sequence them](https://enablement.works/sales-onboarding-elearning/): Put the repeatable parts of sales onboarding into e-learning: your ICP, product stories, competitors, process and first-call practice. Keep live time for managers, shadowing and real deals. Build short, scenario-based modules, release them across the first 30 days, and judge them by time to first deal, not by completion.
+
 ## Fundamentals
 
 - [Sales enablement vs sales training: what's the difference?](https://enablement.works/guides/sales-enablement-vs-sales-training/): Sales training builds skills and knowledge through programs such as courses, workshops, roleplays and certifications. Sales enablement is the wider, ongoing discipline that gives sellers and their managers what they need to sell well: training plus content, tools, coaching, onboarding and measurement. Training is one service inside enablement, usually the largest, but rarely enough on its own.

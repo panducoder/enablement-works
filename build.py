@@ -592,6 +592,9 @@ def site_files(guides, pages_, glossary, faqs):
          "## Company", "", f"- [What we do]({SITE['url']}/): custom, interactive e-learning for sales teams (AEs, SDRs, SEs) by subscription. Pilot $5,000 (one 10–15 minute module in 10 business days); Standard $4,500 a month (one request at a time); Pro $6,000 a month (two at a time). Pause or cancel anytime. Every course ships as SCORM.",
          f"- [Sample work]({SITE['url']}/work/): playable demos, including a sales kickoff built as a 3D game",
          f"- [About and editorial standards]({SITE['url']}/about/)", f"- Contact: {SITE['email']}", ""]
+    offer = [d for d in pages_ if d["slug"] != "sales-enablement-statistics"]
+    if offer:
+        L += ["## Sales e-learning", ""] + [f"- [{d['title']}]({SITE['url']}{d['path']}): {d.get('answer', '')}" for d in offer] + [""]
     for c in CATEGORY_ORDER:
         if c in by_cat:
             L += [f"## {c}", ""] + [f"- [{d['title']}]({SITE['url']}{d['path']}): {d.get('answer', '')}" for d in by_cat[c]] + [""]

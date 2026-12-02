@@ -14,7 +14,7 @@ related_queries:
   - "sales kickoff ROI"
 category: "Programs"
 published: 2026-11-06
-updated: 2026-11-06
+updated: 2026-12-02
 key_takeaways:
   - "The kickoff gets the budget, but the 90 days after it decide whether the money pays off."
   - "Certify every rep on the core message within 14 days, while the event is still fresh."
@@ -43,7 +43,7 @@ sources:
     url: "https://doi.org/10.1002/hrm.20135"
   - title: "CSO Insights (Miller Heiman Group): 2019 Sales Enablement Report"
     url: "https://community.highspot.com/assets/2019/10/CSO-Insights-5th-Annual-Sales-Enablement-Study.pdf"
-related: [sales-coaching-coverage, sales-manager-reinforcement, enablement-report-for-cro, continuous-sales-training]
+related: [sales-coaching-coverage, sales-manager-reinforcement, custom-sales-elearning, enablement-report-for-cro]
 ---
 
 A sales kickoff only changes calls if the 90 days after it are planned: certification, practice, manager follow-up and a check of real calls. Every year, sales organizations spend heavily on the event: new messaging, new plays, a big room and a lot of energy. The 90 days after it get almost nothing. This guide gives you a week-by-week plan for those 90 days, the reports your CRO should see, and a worked example with hours and numbers.
@@ -92,6 +92,12 @@ If the kickoff introduced three plays, build three roleplays, and release one a 
 
 Send reps who have not started a short nudge on days 3, 7 and 10, from their sales leader rather than from "Enablement". Send each manager a list every Monday: who has not started, who failed, who scored highest. If completion is below 80% at day 14, escalate to the second-line manager. Most completion problems are manager problems, and a manager who sees a named list acts faster than one who sees a percentage.
 
+## How do you get the certification and roleplays built before the kickoff?
+
+Start building four weeks before the event, and treat each piece as a short e-learning module. The certification, the three roleplays and the weekly nudges are the parts that most often slip, because the same team is building the event itself. Split them into modules of 10–15 minutes: one certification scenario on the core message, then one practice module per new talk track, released a week apart.
+
+Each module should open on a buyer moment from the new message, ask the rep to choose or say the next line, give feedback and score it against the same three behaviors managers use. Ship every module as SCORM so completion and scores land in your LMS and feed the day 30 report. If your team cannot build them in time, hand the build off and keep the approval. See [what makes a sales e-learning module work](/custom-sales-elearning/).
+
 ## What should the day 30, 60 and 90 reports to the CRO show?
 
 Each report adds one level of evidence. Day 30 shows activity and practice. Day 60 adds behavior on real calls. Day 90 adds early outcomes. This follows the [four levels of evidence](/guides/sales-enablement-metrics/) and fits on one page.
@@ -130,4 +136,4 @@ Now compare the cost per rep who uses the message. If 30% of reps use the new op
 
 The plan shows a believable chain from kickoff to calls, not proof that the kickoff caused a change in win rate. Seasonality, new hires and pricing changes all move outcomes in the same quarter. Behavior evidence also depends on recorded calls. Where calls are not recorded, use roleplay scores, manager observations and CRM stage data, and say so in the report. And the plan needs managers who show up. If managers will not coach for 30 minutes a week, read [why sales training fades without managers](/guides/sales-manager-reinforcement/) before you plan the next event, and track [coaching coverage](/guides/sales-coaching-coverage/) from day one.
 
-Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
+Need the certification and follow-up modules built before your kickoff? Enablement Works builds interactive sales e-learning by subscription: a reviewable piece every 2–3 business days, every module ready for your LMS. [See how it works](/sales-elearning-subscription/) or [play a sample module](/work/).

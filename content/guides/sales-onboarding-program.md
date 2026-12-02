@@ -14,7 +14,7 @@ related_queries:
   - "how to reduce sales ramp time"
 category: "Programs"
 published: 2026-11-06
-updated: 2026-11-06
+updated: 2026-12-02
 key_takeaways:
   - "Average account executive ramp time reached 6.2 months in the Bridge Group's 2026 report, the highest in the study's history."
   - "The first week of onboarding is decided before day one: access, territory, accounts and a draft plan should be ready when the rep arrives."
@@ -41,7 +41,7 @@ sources:
     url: "https://www.gallup.com/workplace/353096/real-value-onboarding.aspx"
   - title: "Stanford Digital Economy Lab: Brynjolfsson, Chandar and Chen, Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence"
     url: "https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine"
-related: [sales-manager-reinforcement, ai-roleplay-sales-training, problem-first-selling, sales-enablement-team-size]
+related: [sales-onboarding-elearning, sales-manager-reinforcement, ai-roleplay-sales-training, sales-enablement-team-size]
 ---
 
 Sales onboarding should start before day one, with access, territory, accounts and a draft 30-day plan ready when the rep arrives. Most programs start on day one with a laptop, a login list and a binder. The rep fills in forms about accounts the company already knows, and the manager builds a plan from scratch in a busy week. The result is a slow first month and a long ramp. This guide shows what to set up before day one, gives a 30/60/90 ramp plan, and defines the metrics that show whether onboarding works.
@@ -108,6 +108,10 @@ The broader labor data shows the same direction. Erik Brynjolfsson, Bharat Chand
 
 The implication for onboarding: if real situations are scarcer, simulated situations with a score are how you refill the practice on purpose. Scored [AI roleplay](/guides/ai-roleplay-sales-training/) built from the rep's own accounts is the most direct way. The limit: a simulated objection is not a lost deal. The sting that makes a lesson stick is weaker. Simulation shortens the path; it does not replace real calls.
 
+## Which parts of onboarding should be e-learning?
+
+Put the parts every new rep needs in the same form into short e-learning modules: your ICP and buyer, the product story, competitors, process and tools, and a first-call simulation. Keep territory plans, shadowing and deal coaching with the manager. Release the modules across the first 30 days, one or two a week, each paired with a live task, rather than as a library on day one. See [which onboarding modules to build first and how to sequence them](/sales-onboarding-elearning/).
+
 ## Example: what one month of faster ramp is worth
 
 Example: a company hires 40 account executives a year. Each carries an annual quota of $1.2 million, or $100,000 a month at full ramp. Average ramp is 6 months.
@@ -128,4 +132,4 @@ The cost side is mostly hours: about 6 enablement hours per new hire to prepare 
 
 A ramp plan cannot fix a bad territory, an unclear ideal customer profile or a broken lead flow. It also depends on CRM data quality for the pre-start pack. Ramp benchmarks vary widely by deal size and segment, so treat the Bridge Group's 6.2 months as context and set your own baseline by role. And onboarding takes enablement hours: if you are hiring faster than your team can prepare, check your [enablement team size](/guides/sales-enablement-team-size/) against the plan, and read [why training fades without managers](/guides/sales-manager-reinforcement/).
 
-Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
+Want onboarding modules your new reps will actually finish? Enablement Works builds custom sales onboarding e-learning by subscription: a reviewable piece every 2–3 business days, every module ready for your LMS. [See how it works](/sales-onboarding-elearning/) or [play a sample module](/work/).

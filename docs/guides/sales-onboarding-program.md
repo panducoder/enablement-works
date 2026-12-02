@@ -2,7 +2,7 @@
 
 > A strong sales onboarding program starts before day one: access, territory, accounts and a draft 30-day plan are ready when the rep arrives. A 30/60/90 ramp then moves from certification to supervised calls to an owned pipeline. Track time to first qualified meeting and time to first deal, not module completion. Average AE ramp is now 6.2 months.
 
-Source: https://enablement.works/guides/sales-onboarding-program/ · Updated 2026-11-06 · Enablement Works
+Source: https://enablement.works/guides/sales-onboarding-program/ · Updated 2026-12-02 · Enablement Works
 
 ## Key takeaways
 
@@ -76,6 +76,10 @@ The broader labor data shows the same direction. Erik Brynjolfsson, Bharat Chand
 
 The implication for onboarding: if real situations are scarcer, simulated situations with a score are how you refill the practice on purpose. Scored [AI roleplay](/guides/ai-roleplay-sales-training/) built from the rep's own accounts is the most direct way. The limit: a simulated objection is not a lost deal. The sting that makes a lesson stick is weaker. Simulation shortens the path; it does not replace real calls.
 
+## Which parts of onboarding should be e-learning?
+
+Put the parts every new rep needs in the same form into short e-learning modules: your ICP and buyer, the product story, competitors, process and tools, and a first-call simulation. Keep territory plans, shadowing and deal coaching with the manager. Release the modules across the first 30 days, one or two a week, each paired with a live task, rather than as a library on day one. See [which onboarding modules to build first and how to sequence them](/sales-onboarding-elearning/).
+
 ## Example: what one month of faster ramp is worth
 
 Example: a company hires 40 account executives a year. Each carries an annual quota of $1.2 million, or $100,000 a month at full ramp. Average ramp is 6 months.
@@ -96,7 +100,7 @@ The cost side is mostly hours: about 6 enablement hours per new hire to prepare 
 
 A ramp plan cannot fix a bad territory, an unclear ideal customer profile or a broken lead flow. It also depends on CRM data quality for the pre-start pack. Ramp benchmarks vary widely by deal size and segment, so treat the Bridge Group's 6.2 months as context and set your own baseline by role. And onboarding takes enablement hours: if you are hiring faster than your team can prepare, check your [enablement team size](/guides/sales-enablement-team-size/) against the plan, and read [why training fades without managers](/guides/sales-manager-reinforcement/).
 
-Want this turned into training your reps will actually finish? Enablement Works builds interactive sales courses by subscription, with a reviewable piece every 2–3 business days and every course ready for your LMS. [See how it works](/#how).
+Want onboarding modules your new reps will actually finish? Enablement Works builds custom sales onboarding e-learning by subscription: a reviewable piece every 2–3 business days, every module ready for your LMS. [See how it works](/sales-onboarding-elearning/) or [play a sample module](/work/).
 
 ## FAQ
 

@@ -224,7 +224,9 @@ def work_page(c):
     trail = [("/", "Home"), ("/work/", "Work")]
     graph = [{"@type": "CollectionPage", "@id": url, "url": url, "name": "Enablement Works: sample work", "isPartOf": {"@id": c["WEB_ID"]},
               "hasPart": [{"@type": "LearningResource", "name": "Light Up the Network", "url": S["url"] + "/work/light-up-the-network/", "learningResourceType": "Game",
-                           "educationalUse": "Sales kickoff", "timeRequired": "PT45M", "isAccessibleForFree": True}]}, c["crumbs_node"](trail)]
+                           "educationalUse": "Sales kickoff", "timeRequired": "PT45M", "isAccessibleForFree": True},
+                          {"@type": "LearningResource", "name": "Who Holds the Key?", "url": S["url"] + "/work/who-holds-the-key/", "learningResourceType": "Interactive course",
+                           "educationalUse": "Explainer", "timeRequired": "PT13M", "isAccessibleForFree": True}]}, c["crumbs_node"](trail)]
     main = f"""<div class="h">
 <section class="w-hero" aria-labelledby="work-h">
   <div class="wrap">
@@ -243,6 +245,19 @@ def work_page(c):
       <p>A telecom hardware maker's FY27 kickoff, built as a game. Reps power up a dark 3D globe mission by mission: the market shift, the targets, three new products, buyer simulations and a boss-battle deal with a CTO, CFO and procurement.</p>
       <ul class="w-facts"><li><b>Length</b>45–60 min, with resume</li><li><b>Audience</b>AEs and SEs</li><li><b>Inside</b>3D globe, simulations, lightning rounds</li><li><b>Reports</b>Score, status, every choice</li></ul>
       <div class="w-ctas"><a class="pill pill--lime" href="/work/light-up-the-network/" target="_blank" rel="noopener">Play the demo <span class="arrow">→</span></a><a class="pill pill--line" href="#book-work">Want one like it?</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="h-sec" style="padding-top:0" aria-labelledby="whtk-h">
+  <div class="wrap w-feature">
+    <a class="h-shot" href="/work/who-holds-the-key/" target="_blank" rel="noopener" aria-label="Play Who Holds the Key?"><img src="/work/img/who-holds-the-key.jpg" alt="Who Holds the Key? An interactive course with a key-collecting progress bar and three reading levels" width="1400" height="875" loading="lazy"><span class="h-shot__tag">Click to play · opens in a new tab</span></a>
+    <div>
+      <p class="h-eyebrow">Explainer course · Three levels</p>
+      <h2 class="h-title" id="whtk-h" style="font-size:clamp(32px,4vw,54px)">Who Holds the Key?</h2>
+      <p>Did AI just break the internet's locks? A news-driven course that sorts fact from rumour, then teaches the maths behind encryption through six hands-on toys. Learners pick Plain English, Professional or Technical, and can switch at any time.</p>
+      <ul class="w-facts"><li><b>Length</b>10–16 min, with resume</li><li><b>Audience</b>Anyone, at three depths</li><li><b>Inside</b>6 interactions, narration, 3 animated clips</li><li><b>Reports</b>Score, status, every answer</li></ul>
+      <div class="w-ctas"><a class="pill pill--lime" href="/work/who-holds-the-key/" target="_blank" rel="noopener">Take the course <span class="arrow">→</span></a><a class="pill pill--line" href="#book-work">Want one like it?</a></div>
     </div>
   </div>
 </section>
@@ -283,4 +298,4 @@ def work_page(c):
 <script>
 (function(){{var b=document.getElementById('cmp');if(!b)return;var r=b.querySelector('input');function s(){{b.style.setProperty('--pos',r.value+'%')}}r.addEventListener('input',s);s();}})();
 </script>"""
-    return c["page"]("/work/", "Sample work: playable sales training", "Playable samples of Enablement Works courses: a sales kickoff built as a 3D game, and the same kickoff before and after.", main, graph, og_image="/og/work.png", current="/work/", tone="light")
+    return c["page"]("/work/", "Sample work: playable sales training", "Playable samples of Enablement Works courses: a sales kickoff built as a 3D game, a three-level interactive course on AI and encryption, and the same kickoff before and after.", main, graph, og_image="/og/work.png", current="/work/", tone="light")

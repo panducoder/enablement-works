@@ -124,6 +124,7 @@ def home_page(c):
     <div class="h-head"><div><p class="h-eyebrow">How it works</p><h2 class="h-title" id="how-h">Request it Monday. Review the first piece by <span class="hl">Thursday</span>.</h2></div></div>
     <ol class="h-steps">{steps_html}</ol>
     <div class="h-marquee" aria-label="What you can request"><div class="h-marquee__run">{run}{run}</div></div>
+    <p class="h-more">See what a <a href="/custom-sales-elearning/">custom sales e-learning</a> build covers, or how we sequence <a href="/sales-onboarding-elearning/">sales onboarding e-learning</a> for new reps.</p>
   </div>
 </section>
 
@@ -183,6 +184,7 @@ def home_page(c):
       <div class="h-term"><span class="h-term__icon">{ICON["pause"]}</span><div><h3>Pause anytime</h3><p>Billing runs in 31-day cycles. Pause after 20 days and the other 11 wait for you.</p></div></div>
       <div class="h-term"><span class="h-term__icon">{ICON["shield"]}</span><div><h3>Try it for a week</h3><p>Not happy after the first week? Get {REFUND_PCT}% back, no questions asked.</p></div></div>
     </div>
+    <p class="h-more">How the subscription compares with per-project pricing: <a href="/sales-elearning-subscription/">sales e-learning by subscription</a>.</p>
   </div>
 </section>
 

@@ -33,7 +33,7 @@ a:hover { text-decoration-color: var(--olive); }
 
 /* ---------------------------------------------------------------- shell: footer */
 .ewfoot { background: var(--ink); color: var(--white); }
-.ewfoot__inner { max-width: var(--max); margin: 0 auto; padding: 56px var(--gutter-r) calc(40px + env(safe-area-inset-bottom, 0px)) var(--gutter); display: grid; grid-template-columns: minmax(0, 1.5fr) repeat(2, minmax(0, 1fr)); gap: 32px; font-size: 15px; }
+.ewfoot__inner { max-width: var(--max); margin: 0 auto; padding: 56px var(--gutter-r) calc(40px + env(safe-area-inset-bottom, 0px)) var(--gutter); display: grid; grid-template-columns: minmax(0, 1.5fr) repeat(3, minmax(0, 1fr)); gap: 32px; font-size: 15px; }
 .ewfoot .wordmark { font-size: 26px; }
 .ewfoot__line { color: #a7ab9f; margin: 14px 0 0; max-width: 38ch; }
 .ewfoot h2 { font: 500 11px var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: #a7ab9f; margin-bottom: 12px; }
@@ -120,6 +120,8 @@ a:hover > .arrow { transform: translateX(4px); }
 .h-demo--all { justify-content: center; align-items: flex-start; padding: 28px; background: var(--lime); color: var(--ink); }
 .h-demo--all b { font-size: 30px; font-weight: 900; line-height: 1; letter-spacing: -.03em; }
 .h-demo--all span { margin-top: 12px; color: #2b3a07; }
+.h-more { margin: 22px 0 0; font-size: 16px; }
+.h-more a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .h-smallprint { margin: 22px 0 0; font: 400 13px var(--f-mono); color: #a7ab9f; }
 
 /* ---------------------------------------------------------------- home: studio paragraph */

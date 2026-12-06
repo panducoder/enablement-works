@@ -190,7 +190,7 @@ def landing(vs):
 </div></section>"""
     faq = "".join(f"<details><summary>{esc(q)}</summary><p>{esc(a)}</p></details>" for q, a in FAQ)
     faq = f"""<section class="ss ss--white" aria-labelledby="faq-title"><div class="ss__head"><h2 class="ss__title" id="faq-title" style="font-size:clamp(30px,3.6vw,48px)">Questions sellers ask first</h2></div><div class="sfaq">{faq}</div>
-  <p class="snote" style="margin-top:28px">{SAMPLE_NOTE} Want workflows like these running in your team? <a href="/#capacity-check">Book a Capacity Check</a>.</p></section>"""
+  <p class="snote" style="margin-top:28px">{SAMPLE_NOTE} Want modules like these for your reps? <a href="/#pricing">See pricing</a> or <a href="/#book">book a 15-minute call</a>.</p></section>"""
     graph = [
         {"@type": "CollectionPage", "@id": URL + "/#page", "url": URL + "/", "name": "The Shift", "isPartOf": {"@id": B.WEB_ID},
          "publisher": {"@id": B.ORG_ID}, "description": "AI sales workflows on film, each with the prompt, the stack and the before and after."},

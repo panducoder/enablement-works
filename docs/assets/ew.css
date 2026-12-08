@@ -121,6 +121,10 @@ a:hover > .arrow { transform: translateX(4px); }
 .h-demo--all b { font-size: 30px; font-weight: 900; line-height: 1; letter-spacing: -.03em; }
 .h-demo--all span { margin-top: 12px; color: #2b3a07; }
 .h-demos--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.h-demos--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.h-demos--4 .h-demo--all { grid-column: 1 / -1; flex-direction: row; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 24px; padding: 22px 28px; }
+.h-demos--4 .h-demo--all b { font-size: 24px; }
+.h-demos--4 .h-demo--all span { margin-top: 0; }
 .h-demos--3 .h-demo--all { grid-column: 1 / -1; flex-direction: row; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 24px; padding: 22px 28px; }
 .h-demos--3 .h-demo--all b { font-size: 24px; }
 .h-demos--3 .h-demo--all span { margin-top: 0; }
@@ -377,6 +381,7 @@ body:has(.board > .wrap > .ledger) .wordmark__slash { stroke: #8db21f; }
   .h-demo--all { grid-column: 1 / -1; }
   .h-demos--3 { grid-template-columns: 1fr 1fr; }
   .h-demos--3 > .h-demo:first-child { grid-column: 1 / -1; }
+  .h-demos--4 { grid-template-columns: 1fr 1fr; }
   .h-plans { grid-template-columns: 1fr; max-width: 560px; }
   .h-benefits { grid-template-columns: 1fr 1fr; }
   .h-studio { grid-template-columns: 1fr; gap: 0; }

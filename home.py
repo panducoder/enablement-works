@@ -229,6 +229,8 @@ def work_page(c):
     graph = [{"@type": "CollectionPage", "@id": url, "url": url, "name": "Enablement Works: sample work", "isPartOf": {"@id": c["WEB_ID"]},
               "hasPart": [{"@type": "LearningResource", "name": "Light Up the Network", "url": S["url"] + "/work/light-up-the-network/", "learningResourceType": "Game",
                            "educationalUse": "Sales kickoff", "timeRequired": "PT45M", "isAccessibleForFree": True},
+                          {"@type": "LearningResource", "name": "Cold Steel", "url": S["url"] + "/work/cold-steel/", "learningResourceType": "Game",
+                           "educationalUse": "Sales simulation", "teaches": "Running a site safety assessment and defending the recommendation on total cost", "timeRequired": "PT12M", "isAccessibleForFree": True},
                           {"@type": "LearningResource", "name": "Heuristic Hunt", "url": S["url"] + "/work/heuristic-hunt/", "learningResourceType": "Game",
                            "educationalUse": "Microlearning", "teaches": "The 10 usability heuristics", "isAccessibleForFree": True},
                           {"@type": "LearningResource", "name": "Who Holds the Key?", "url": S["url"] + "/work/who-holds-the-key/", "learningResourceType": "Interactive course",
@@ -239,6 +241,19 @@ def work_page(c):
     <p class="h-eyebrow">Work</p>
     <h1 class="h-title" id="work-h">Play the <span class="hl">work</span>.</h1>
     <p class="h-lede">Every sample here runs in your browser and ships as SCORM for any LMS. Products, targets and buyers are invented, so we can show everything.</p>
+  </div>
+</section>
+
+<section class="h-sec" style="padding-top:0" aria-labelledby="cs-h">
+  <div class="wrap w-feature">
+    <a class="h-shot" href="/work/cold-steel/" target="_blank" rel="noopener" aria-label="Play Cold Steel"><img src="/work/img/cold-steel.jpg" alt="Cold Steel: a first-person view of a stamping plant, with a worker loading blanks, a scanner pulse on the floor and the mission HUD" width="1400" height="875"><span class="h-shot__tag">Click to play · opens in a new tab · best on a laptop · sound on</span></a>
+    <div>
+      <p class="h-eyebrow">3D simulation · Gamified</p>
+      <h2 class="h-title" id="cs-h" style="font-size:clamp(32px,4vw,54px)">Cold Steel</h2>
+      <p>A first-person plant walk for reps who sell safety products. Learners get one shift in a 3D stamping plant: scan for hand hazards, watch workers do the job, ask them questions and collect evidence. Then they pick the gloves for each crew and defend the choice to a safety manager and a buyer with a cheaper quote, against the clock.</p>
+      <ul class="w-facts"><li><b>Length</b>About 12 minutes, built to replay</li><li><b>Audience</b>Reps who run site assessments or sell on total cost</li><li><b>Inside</b>A 3D plant, a sonar scanner, worker interviews, a glove loadout, a timed buyer meeting, three stars</li><li><b>Format</b>Runs in the browser, no install</li></ul>
+      <div class="w-ctas"><a class="pill pill--lime" href="/work/cold-steel/" target="_blank" rel="noopener">Play the game <span class="arrow">→</span></a><a class="pill pill--line" href="#book-work">Want one like it?</a></div>
+    </div>
   </div>
 </section>
 
@@ -317,4 +332,4 @@ def work_page(c):
 <script>
 (function(){{var b=document.getElementById('cmp');if(!b)return;var r=b.querySelector('input');function s(){{b.style.setProperty('--pos',r.value+'%')}}r.addEventListener('input',s);s();}})();
 </script>"""
-    return c["page"]("/work/", "Sample work: playable sales training", "Playable samples of Enablement Works courses: a ten-level game on usability heuristics, a sales kickoff built as a 3D game, a three-level interactive course on AI and encryption, and the same kickoff before and after.", main, graph, og_image="/og/work.png", current="/work/", tone="light")
+    return c["page"]("/work/", "Sample work: playable sales training", "Playable samples of Enablement Works courses: a 3D plant-walk sales game, a ten-level game on usability heuristics, a sales kickoff built as a 3D game, a three-level interactive course on AI and encryption, and the same kickoff before and after.", main, graph, og_image="/og/work.png", current="/work/", tone="light")

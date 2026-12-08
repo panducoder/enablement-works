@@ -120,6 +120,10 @@ a:hover > .arrow { transform: translateX(4px); }
 .h-demo--all { justify-content: center; align-items: flex-start; padding: 28px; background: var(--lime); color: var(--ink); }
 .h-demo--all b { font-size: 30px; font-weight: 900; line-height: 1; letter-spacing: -.03em; }
 .h-demo--all span { margin-top: 12px; color: #2b3a07; }
+.h-demos--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.h-demos--3 .h-demo--all { grid-column: 1 / -1; flex-direction: row; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 6px 24px; padding: 22px 28px; }
+.h-demos--3 .h-demo--all b { font-size: 24px; }
+.h-demos--3 .h-demo--all span { margin-top: 0; }
 .h-more { margin: 22px 0 0; font-size: 16px; }
 .h-more a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .h-smallprint { margin: 22px 0 0; font: 400 13px var(--f-mono); color: #a7ab9f; }
@@ -371,6 +375,8 @@ body:has(.board > .wrap > .ledger) .wordmark__slash { stroke: #8db21f; }
   .h-faqgrid .h-title { position: static; }
   .h-demos { grid-template-columns: 1fr 1fr; }
   .h-demo--all { grid-column: 1 / -1; }
+  .h-demos--3 { grid-template-columns: 1fr 1fr; }
+  .h-demos--3 > .h-demo:first-child { grid-column: 1 / -1; }
   .h-plans { grid-template-columns: 1fr; max-width: 560px; }
   .h-benefits { grid-template-columns: 1fr 1fr; }
   .h-studio { grid-template-columns: 1fr; gap: 0; }

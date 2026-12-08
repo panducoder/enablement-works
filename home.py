@@ -131,7 +131,11 @@ def home_page(c):
 <section class="h-sec h-sec--ink" id="demos" aria-labelledby="demos-h">
   <div class="wrap">
     <div class="h-head"><div><p class="h-eyebrow">Don't take our word for it</p><h2 class="h-title" id="demos-h"><span class="hl">Play</span> a course before you talk to us.</h2></div></div>
-    <div class="h-demos">
+    <div class="h-demos h-demos--3">
+      <a class="h-demo" href="/work/heuristic-hunt/" target="_blank" rel="noopener">
+        <div class="h-demo__img"><img src="/work/img/heuristic-hunt.jpg" alt="Heuristic Hunt: Ewbo the robot on an isometric city map with ten levels" width="1400" height="875" loading="lazy"></div>
+        <div class="h-demo__body"><h3>Heuristic Hunt</h3><p>A ten-level game with a robot coach. Learners tap, spot and fix a food-delivery app, one usability heuristic per level.</p><ul class="h-tags"><li>Microlearning</li><li>Gamified</li><li>10 levels</li></ul><span class="h-demo__go">Play the game <span class="arrow">→</span></span></div>
+      </a>
       <a class="h-demo" href="/work/light-up-the-network/" target="_blank" rel="noopener">
         <div class="h-demo__img"><img src="/work/img/after-07b-boss-battle-clean.jpg" alt="The boss-battle deal in Light Up the Network" width="1400" height="875" loading="lazy"></div>
         <div class="h-demo__body"><h3>Light Up the Network</h3><p>A sales kickoff as a game: a 3D globe, buyer simulations and a boss-battle deal.</p><ul class="h-tags"><li>Sales kickoff</li><li>Gamified</li><li>45 min</li></ul><span class="h-demo__go">Play the demo <span class="arrow">→</span></span></div>
@@ -225,6 +229,8 @@ def work_page(c):
     graph = [{"@type": "CollectionPage", "@id": url, "url": url, "name": "Enablement Works: sample work", "isPartOf": {"@id": c["WEB_ID"]},
               "hasPart": [{"@type": "LearningResource", "name": "Light Up the Network", "url": S["url"] + "/work/light-up-the-network/", "learningResourceType": "Game",
                            "educationalUse": "Sales kickoff", "timeRequired": "PT45M", "isAccessibleForFree": True},
+                          {"@type": "LearningResource", "name": "Heuristic Hunt", "url": S["url"] + "/work/heuristic-hunt/", "learningResourceType": "Game",
+                           "educationalUse": "Microlearning", "teaches": "The 10 usability heuristics", "isAccessibleForFree": True},
                           {"@type": "LearningResource", "name": "Who Holds the Key?", "url": S["url"] + "/work/who-holds-the-key/", "learningResourceType": "Interactive course",
                            "educationalUse": "Explainer", "timeRequired": "PT13M", "isAccessibleForFree": True}]}, c["crumbs_node"](trail)]
     main = f"""<div class="h">
@@ -233,6 +239,19 @@ def work_page(c):
     <p class="h-eyebrow">Work</p>
     <h1 class="h-title" id="work-h">Play the <span class="hl">work</span>.</h1>
     <p class="h-lede">Every sample here runs in your browser and ships as SCORM for any LMS. Products, targets and buyers are invented, so we can show everything.</p>
+  </div>
+</section>
+
+<section class="h-sec" style="padding-top:0" aria-labelledby="hh-h">
+  <div class="wrap w-feature">
+    <a class="h-shot" href="/work/heuristic-hunt/" target="_blank" rel="noopener" aria-label="Play Heuristic Hunt"><img src="/work/img/heuristic-hunt.jpg" alt="Heuristic Hunt: Ewbo the robot on an isometric city map, with level 1 ready to start" width="1400" height="875"><span class="h-shot__tag">Click to play · opens in a new tab · sound on</span></a>
+    <div>
+      <p class="h-eyebrow">Microlearning · Gamified</p>
+      <h2 class="h-title" id="hh-h" style="font-size:clamp(32px,4vw,54px)">Heuristic Hunt</h2>
+      <p>Ten buildings, ten usability heuristics, one food-delivery app. Ewbo, a robot coach, walks learners through a city map. In each level they tap, spot and fix a real-looking app screen, and Ewbo cheers or explains. Each heuristic earns a badge.</p>
+      <ul class="w-facts"><li><b>Length</b>10 short levels, progress saved</li><li><b>Audience</b>Anyone who designs or sells software</li><li><b>Inside</b>A live phone to tap, XP, stars, badges, sound</li><li><b>Format</b>One HTML file, works on phones</li></ul>
+      <div class="w-ctas"><a class="pill pill--lime" href="/work/heuristic-hunt/" target="_blank" rel="noopener">Play the game <span class="arrow">→</span></a><a class="pill pill--line" href="#book-work">Want one like it?</a></div>
+    </div>
   </div>
 </section>
 
@@ -298,4 +317,4 @@ def work_page(c):
 <script>
 (function(){{var b=document.getElementById('cmp');if(!b)return;var r=b.querySelector('input');function s(){{b.style.setProperty('--pos',r.value+'%')}}r.addEventListener('input',s);s();}})();
 </script>"""
-    return c["page"]("/work/", "Sample work: playable sales training", "Playable samples of Enablement Works courses: a sales kickoff built as a 3D game, a three-level interactive course on AI and encryption, and the same kickoff before and after.", main, graph, og_image="/og/work.png", current="/work/", tone="light")
+    return c["page"]("/work/", "Sample work: playable sales training", "Playable samples of Enablement Works courses: a ten-level game on usability heuristics, a sales kickoff built as a 3D game, a three-level interactive course on AI and encryption, and the same kickoff before and after.", main, graph, og_image="/og/work.png", current="/work/", tone="light")

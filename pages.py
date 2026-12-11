@@ -391,6 +391,52 @@ def privacy_page(c):
     return c["page"]("/privacy/", "Privacy", "Enablement Works privacy notice: no cookies, no analytics, no trackers.", main, [c["crumbs_node"](trail)])
 
 
+def contact_page(c):
+    S = c["SITE"]
+    trail = [("/", "Home"), ("/contact/", "Contact")]
+    url = S["url"] + "/contact/"
+    main = f"""<article class="case wrap">{c['crumbs_html'](trail)}
+<header class="case__head"><h1 class="case__title">Contact.</h1><p class="case__byline"><span>Direct to the founder — no SDR handoff</span></p></header>
+<div class="case__grid"><div class="case__main"><div class="body">
+<p>Every message goes straight to Preetam Das, founder of Enablement Works. We reply within one business day.</p>
+<h2 id="email">Email</h2>
+<ul>
+<li><strong>Founder &amp; demos:</strong> <a href="mailto:preetam@enablement.works">preetam@enablement.works</a></li>
+<li><strong>General inquiries &amp; corrections:</strong> <a href="mailto:{S['email']}">{S['email']}</a></li>
+</ul>
+<h2 id="what-to-include">What helps us give a concrete answer</h2>
+<p>If you are exploring custom sales e-learning, send one short paragraph with your team size, your LMS (if you use one), and the next launch, kickoff or onboarding wave you need to ship for. We will reply with what a pilot or first month would build.</p>
+<h2 id="editorial-and-privacy">Editorial corrections &amp; privacy requests</h2>
+<p>Spotted an error in a guide or want a data deletion request handled? Email <a href="mailto:{S['email']}?subject=Correction">{S['email']}</a>. See our <a href="/privacy/">Privacy Policy</a> and <a href="/terms/">Terms of Service</a>.</p>
+</div></div>
+<aside class="case__side"><section class="move"><h2 class="move__title">Book a 15-min intro call</h2><p class="move__text">Bring your next launch, kickoff or onboarding wave. We'll walk through live examples and what the first month builds.</p><a class="slab" href="/#book">Book a call</a></section></aside></div></article>"""
+    graph = [{"@type": "ContactPage", "@id": url, "url": url, "name": "Contact Enablement Works", "about": {"@id": c["ORG_ID"]}, "isPartOf": {"@id": c["WEB_ID"]}}, c["crumbs_node"](trail)]
+    return c["page"]("/contact/", "Contact Enablement Works", "Contact Enablement Works directly by email or book a 15-minute intro call with the founder.", main, graph, current="/contact/")
+
+
+def terms_page(c):
+    S = c["SITE"]
+    trail = [("/", "Home"), ("/terms/", "Terms")]
+    url = S["url"] + "/terms/"
+    main = f"""<article class="case wrap" style="max-width:900px">{c['crumbs_html'](trail)}
+<header class="case__head"><h1 class="case__title">Terms of Service.</h1><p class="case__byline"><span>Last updated 11 Dec 2026</span></p></header>
+<div class="body">
+<p>These terms govern your use of <strong>enablement.works</strong> and the custom e-learning design and production services provided by Enablement Works.</p>
+<h2 id="website-use">1. Website &amp; public guides</h2>
+<p>Guides, calculators, and interactive demos published on enablement.works are provided for informational and evaluation purposes. You may quote short excerpts from our guides with a link back to the source page. Interactive prototypes labelled as independent samples use public specifications or fictional scenarios and are not official modules of any third-party company unless explicitly stated.</p>
+<h2 id="subscriptions-and-pilots">2. Subscriptions &amp; pilots</h2>
+<p>Paid pilot and monthly subscription engagements are governed by the written scope and order confirmation agreed before work begins. Subscriptions may be paused or cancelled before the next billing cycle as stated on the <a href="/#pricing">pricing section</a>.</p>
+<h2 id="intellectual-property">3. Client deliverables &amp; ownership</h2>
+<p>Upon full payment, you receive full ownership of the custom SCORM packages, browser builds, and final media assets created specifically for your engagement, excluding our underlying build tooling and generic libraries.</p>
+<h2 id="disclaimer">4. Disclaimers &amp; liability</h2>
+<p>The public website is provided on an &ldquo;as is&rdquo; basis without warranties of any kind. To the maximum extent permitted by law, Enablement Works is not liable for indirect or consequential damages arising from use of the website.</p>
+<h2 id="contact">5. Contact</h2>
+<p>Questions about these terms? Email <a href="mailto:{S['email']}">{S['email']}</a> or <a href="mailto:preetam@enablement.works">preetam@enablement.works</a>.</p>
+</div></article>"""
+    graph = [{"@type": "WebPage", "@id": url, "url": url, "name": "Terms of Service — Enablement Works", "isPartOf": {"@id": c["WEB_ID"]}}, c["crumbs_node"](trail)]
+    return c["page"]("/terms/", "Terms of Service", "Terms of Service for enablement.works and Enablement Works custom sales e-learning services.", main, graph)
+
+
 def not_found_page(c):
     main = """<section class="board"><div class="wrap"><h1 class="board__title">Not <span class="under-coral">here.</span></h1><p class="board__sub">The page you asked for has moved or never existed. Try the <a href="/guides/" style="color:#fff">guide board</a>, the <a href="/glossary/" style="color:#fff">glossary</a> or the <a href="/" style="color:#fff">home page</a>.</p></div></section>"""
     return c["page"]("/404.html", "Page not found", "Page not found.", main, [], tone="cobalt")

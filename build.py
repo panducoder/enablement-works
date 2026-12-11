@@ -278,7 +278,7 @@ def footer():
     <div>{WORDMARK}<p class="ewfoot__line">E-learning for sales teams. Custom, interactive courses by subscription, in any LMS.</p><p class="ewfoot__line"><a href="mailto:{SITE['email']}">{SITE['email']}</a></p></div>
     <div><h2>Site</h2><ul><li><a href="/">Home</a></li><li><a href="/work/">Work</a></li><li><a href="/guides/">Blog</a></li><li><a href="/#pricing">Pricing</a></li><li><a href="/#book">Book a call</a></li></ul></div>
     <div><h2>E-learning</h2><ul><li><a href="/custom-sales-elearning/">Custom sales e-learning</a></li><li><a href="/sales-elearning-subscription/">By subscription</a></li><li><a href="/sales-onboarding-elearning/">Onboarding e-learning</a></li></ul></div>
-    <div><h2>More</h2><ul><li><a href="/about/">About</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/feed.xml">RSS</a></li><li><a href="/llms.txt">llms.txt</a></li></ul></div>
+    <div><h2>More</h2><ul><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li><li><a href="/feed.xml">RSS</a></li><li><a href="/llms.txt">llms.txt</a></li></ul></div>
     <p class="ewfoot__small">© 2026 Enablement Works. Guides may be quoted with a link to the source page.</p>
   </div>
 </footer>"""
@@ -467,7 +467,7 @@ def write(path, content, lastmod=None, priority=0.6, sitemap=True):
 
 
 from home import home_page, work_page  # noqa: E402
-from pages import TOOL_DOCS, tools_pages, about_page, privacy_page, not_found_page, glossary_page, faq_page, guides_hub  # noqa: E402
+from pages import TOOL_DOCS, tools_pages, about_page, contact_page, privacy_page, terms_page, not_found_page, glossary_page, faq_page, guides_hub  # noqa: E402
 import og  # noqa: E402
 
 
@@ -510,7 +510,9 @@ def main():
         write("/faq/", faq_page(ctx), priority=0.7)
     write("/videos/", videos_page(by_slug), priority=0.7)
     write("/about/", about_page(ctx), priority=0.6)
+    write("/contact/", contact_page(ctx), priority=0.6)
     write("/privacy/", privacy_page(ctx), priority=0.2)
+    write("/terms/", terms_page(ctx), priority=0.2)
     write("/404.html", not_found_page(ctx), sitemap=False)
 
     site_files(guides, pages_, glossary, faqs)

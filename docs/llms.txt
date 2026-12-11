@@ -7,7 +7,7 @@ Enablement Works builds e-learning for sales teams and publishes practical, sour
 ## Company
 
 - [What we do](https://enablement.works/): custom, interactive e-learning for sales teams (AEs, SDRs, SEs) by subscription. Pilot $5,000 (one 10–15 minute module in 10 business days); Standard $4,500 a month (one request at a time); Pro $6,000 a month (two at a time). Pause or cancel anytime. Every course ships as SCORM.
-- [Sample work](https://enablement.works/work/): playable demos, including a sales kickoff built as a 3D game
+- [Sample work](https://enablement.works/work/): playable demos, including a 3D electric-bus cutaway and high-voltage safety lab, a 3D plant-walk sales game, and a sales kickoff built as a 3D game
 - [About and editorial standards](https://enablement.works/about/)
 - Contact: hello@enablement.works
 

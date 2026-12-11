@@ -132,6 +132,10 @@ def home_page(c):
   <div class="wrap">
     <div class="h-head"><div><p class="h-eyebrow">Don't take our word for it</p><h2 class="h-title" id="demos-h"><span class="hl">Play</span> a course before you talk to us.</h2></div></div>
     <div class="h-demos h-demos--4">
+      <a class="h-demo" href="/work/zero-energy/" target="_blank" rel="noopener">
+        <div class="h-demo__img"><img src="/work/img/zero-energy.jpg" alt="Zero Energy: a 3D cutaway of an electric school bus exposing twin 194 kWh battery packs, high-voltage cabling and callout labels" width="1400" height="875" loading="lazy"></div>
+        <div class="h-demo__body"><h3>Zero Energy</h3><p>A 3D cutaway and high-voltage safety lab. Peel an electric bus to 194 kWh, drop 750V contactors, run LOTO and diagnose a live fault.</p><ul class="h-tags"><li>3D cutaway</li><li>Hands-on lab</li><li>12 min</li></ul><span class="h-demo__go">Open the lab <span class="arrow">→</span></span></div>
+      </a>
       <a class="h-demo" href="/work/cold-steel/" target="_blank" rel="noopener">
         <div class="h-demo__img"><img src="/work/img/cold-steel.jpg" alt="Cold Steel: a first-person view of a stamping plant with a worker loading blanks and the mission HUD" width="1400" height="875" loading="lazy"></div>
         <div class="h-demo__body"><h3>Cold Steel</h3><p>A 3D plant walk. Reps find hand hazards, watch the work, pick the gloves and win a trial from safety and procurement.</p><ul class="h-tags"><li>3D simulation</li><li>Gamified</li><li>12 min</li></ul><span class="h-demo__go">Play the game <span class="arrow">→</span></span></div>
@@ -144,11 +148,7 @@ def home_page(c):
         <div class="h-demo__img"><img src="/work/img/after-07b-boss-battle-clean.jpg" alt="The boss-battle deal in Light Up the Network" width="1400" height="875" loading="lazy"></div>
         <div class="h-demo__body"><h3>Light Up the Network</h3><p>A sales kickoff as a game: a 3D globe, buyer simulations and a boss-battle deal.</p><ul class="h-tags"><li>Sales kickoff</li><li>Gamified</li><li>45 min</li></ul><span class="h-demo__go">Play the demo <span class="arrow">→</span></span></div>
       </a>
-      <a class="h-demo" href="/work/#compare">
-        <div class="h-demo__img"><div class="h-demo__split"><img src="/work/img/before-quiz.jpg" alt="Before: a slide-and-quiz kickoff course" width="1400" height="875" loading="lazy"><img src="/work/img/after-06-simulation.jpg" alt="After: a branching buyer simulation" width="1400" height="875" loading="lazy"></div><span class="h-demo__lab h-demo__lab--l">Before</span><span class="h-demo__lab h-demo__lab--r">After</span></div>
-        <div class="h-demo__body"><h3>Same kickoff, before and after</h3><p>Seven slides and a three-question quiz, next to the version reps played to the end. Drag to compare.</p><span class="h-demo__go">Compare them <span class="arrow">→</span></span></div>
-      </a>
-      <a class="h-demo h-demo--all" href="/work/"><b>See all work →</b><span>Every demo plays in your browser.</span></a>
+      <a class="h-demo h-demo--all" href="/work/"><b>See all work →</b><span>Every demo plays in your browser, plus the before-and-after kickoff comparison.</span></a>
     </div>
     <p class="h-smallprint">We're new, so we show the work instead of logos.</p>
   </div>
@@ -231,7 +231,9 @@ def work_page(c):
     url = S["url"] + "/work/"
     trail = [("/", "Home"), ("/work/", "Work")]
     graph = [{"@type": "CollectionPage", "@id": url, "url": url, "name": "Enablement Works: sample work", "isPartOf": {"@id": c["WEB_ID"]},
-              "hasPart": [{"@type": "LearningResource", "name": "Light Up the Network", "url": S["url"] + "/work/light-up-the-network/", "learningResourceType": "Game",
+              "hasPart": [{"@type": "LearningResource", "name": "Zero Energy", "url": S["url"] + "/work/zero-energy/", "learningResourceType": "Simulation",
+                           "educationalUse": "Product and safety lab", "teaches": "Electric bus powertrain architecture, high-voltage lockout-tagout and HVIL fault diagnosis", "timeRequired": "PT12M", "isAccessibleForFree": True},
+                          {"@type": "LearningResource", "name": "Light Up the Network", "url": S["url"] + "/work/light-up-the-network/", "learningResourceType": "Game",
                            "educationalUse": "Sales kickoff", "timeRequired": "PT45M", "isAccessibleForFree": True},
                           {"@type": "LearningResource", "name": "Cold Steel", "url": S["url"] + "/work/cold-steel/", "learningResourceType": "Game",
                            "educationalUse": "Sales simulation", "teaches": "Running a site safety assessment and defending the recommendation on total cost", "timeRequired": "PT12M", "isAccessibleForFree": True},
@@ -248,9 +250,22 @@ def work_page(c):
   </div>
 </section>
 
+<section class="h-sec" style="padding-top:0" aria-labelledby="ze-h">
+  <div class="wrap w-feature">
+    <a class="h-shot" href="/work/zero-energy/" target="_blank" rel="noopener" aria-label="Open Zero Energy"><img src="/work/img/zero-energy.jpg" alt="Zero Energy: a 3D cutaway of an electric school bus exposing twin 194 kWh battery packs, high-voltage cabling and interactive callouts" width="1400" height="875"><span class="h-shot__tag">Click to play · opens in a new tab · best on a laptop · sound on</span></a>
+    <div>
+      <p class="h-eyebrow">3D cutaway · Hands-on lab</p>
+      <h2 class="h-title" id="ze-h" style="font-size:clamp(32px,4vw,54px)">Zero Energy</h2>
+      <p>A ten-stop 3D mechanism tour and high-voltage safety lab for an electric Type C school bus. Learners peel the body to inspect the twin 194 kWh packs, inverter and traction motor, then step through 12V contactor shutdown, a six-step Zero-Energy LOTO sequence with Live–Dead–Live meter checks, and an open-circuit HVIL fault.</p>
+      <ul class="w-facts"><li><b>Length</b>About 12 minutes, 10 interactive stops</li><li><b>Audience</b>Dealer sales, service techs, fleet ops and first responders</li><li><b>Inside</b>3D body peel, 5 concept checks, 6-step LOTO lab, HVIL fault diagnosis, scorecard</li><li><b>Reports</b>SCORM 1.2 / xAPI JSON export, browser link</li></ul>
+      <div class="w-ctas"><a class="pill pill--lime" href="/work/zero-energy/" target="_blank" rel="noopener">Open the lab <span class="arrow">→</span></a><a class="pill pill--line" href="#book-work">Want one like it?</a></div>
+    </div>
+  </div>
+</section>
+
 <section class="h-sec" style="padding-top:0" aria-labelledby="cs-h">
   <div class="wrap w-feature">
-    <a class="h-shot" href="/work/cold-steel/" target="_blank" rel="noopener" aria-label="Play Cold Steel"><img src="/work/img/cold-steel.jpg" alt="Cold Steel: a first-person view of a stamping plant, with a worker loading blanks, a scanner pulse on the floor and the mission HUD" width="1400" height="875"><span class="h-shot__tag">Click to play · opens in a new tab · best on a laptop · sound on</span></a>
+    <a class="h-shot" href="/work/cold-steel/" target="_blank" rel="noopener" aria-label="Play Cold Steel"><img src="/work/img/cold-steel.jpg" alt="Cold Steel: a first-person view of a stamping plant, with a worker loading blanks, a scanner pulse on the floor and the mission HUD" width="1400" height="875" loading="lazy"><span class="h-shot__tag">Click to play · opens in a new tab · best on a laptop · sound on</span></a>
     <div>
       <p class="h-eyebrow">3D simulation · Gamified</p>
       <h2 class="h-title" id="cs-h" style="font-size:clamp(32px,4vw,54px)">Cold Steel</h2>
@@ -336,4 +351,4 @@ def work_page(c):
 <script>
 (function(){{var b=document.getElementById('cmp');if(!b)return;var r=b.querySelector('input');function s(){{b.style.setProperty('--pos',r.value+'%')}}r.addEventListener('input',s);s();}})();
 </script>"""
-    return c["page"]("/work/", "Sample work: playable sales training", "Playable samples of Enablement Works courses: a 3D plant-walk sales game, a ten-level game on usability heuristics, a sales kickoff built as a 3D game, a three-level interactive course on AI and encryption, and the same kickoff before and after.", main, graph, og_image="/og/work.png", current="/work/", tone="light")
+    return c["page"]("/work/", "Sample work: playable sales training", "Playable samples of Enablement Works courses: a 3D electric-bus cutaway and high-voltage safety lab, a 3D plant-walk sales game, a ten-level usability game, a gamified sales kickoff, a three-level interactive explainer, and the same kickoff before and after.", main, graph, og_image="/og/work.png", current="/work/", tone="light")

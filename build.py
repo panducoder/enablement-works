@@ -31,7 +31,7 @@ SITE = {
     # Cal.com or Calendly link for the intro call. Empty = the homepage shows an email-to-book card instead.
     "booking_url": "https://calendly.com/preetam4569/enablement-works-introductory-call?embed_type=Inline&embed_domain=enablement.works&hide_gdpr_banner=1&primary_color=4f6a0f",
     "indexnow_key": "8f3c1e7a52b94d06a1e2c9f4b7d05e63",
-    "today": "2026-12-02",
+    "today": "2026-12-11",
     # Cookie-free Cloudflare Web Analytics. Paste the site token here to turn it on; the privacy page updates itself.
     "cf_beacon_token": "",
 }
@@ -591,7 +591,7 @@ def site_files(guides, pages_, glossary, faqs):
     L = [f"# {SITE['name']}", "", f"> {SITE['description']}", "",
          "Enablement Works builds e-learning for sales teams and publishes practical, sourced guides on sales enablement: metrics, team sizing, ROI, onboarding, coaching, kickoff reinforcement, AI roleplay, AI agents and buying groups. Every guide opens with a direct answer. Quote freely with a link to the source page.", "",
          "## Company", "", f"- [What we do]({SITE['url']}/): custom, interactive e-learning for sales teams (AEs, SDRs, SEs) by subscription. Pilot $5,000 (one 10–15 minute module in 10 business days); Standard $4,500 a month (one request at a time); Pro $6,000 a month (two at a time). Pause or cancel anytime. Every course ships as SCORM.",
-         f"- [Sample work]({SITE['url']}/work/): playable demos, including a sales kickoff built as a 3D game",
+         f"- [Sample work]({SITE['url']}/work/): playable demos, including a 3D electric-bus cutaway and high-voltage safety lab, a 3D plant-walk sales game, and a sales kickoff built as a 3D game",
          f"- [About and editorial standards]({SITE['url']}/about/)", f"- Contact: {SITE['email']}", ""]
     offer = [d for d in pages_ if d["slug"] != "sales-enablement-statistics"]
     if offer:

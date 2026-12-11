@@ -113,7 +113,7 @@ def home_page(c):
       <ul class="h-proofline"><li>Prices on this page</li><li>Works in any LMS</li><li>First piece in 2–3 days</li></ul>
     </div>
     <div class="h-hero__side">
-      <a class="h-shot" href="/work/" aria-label="Play Light Up the Network, a sales kickoff built as a game"><img src="/work/img/after-09-network-online.jpg" alt="Light Up the Network: a 3D globe lit up at the end of a gamified sales kickoff" width="1400" height="875" fetchpriority="high"><span class="h-shot__tag">Light Up the Network · a sales kickoff as a game</span></a>
+      <a class="h-shot" href="/work/zero-energy/" target="_blank" rel="noopener" aria-label="Open Zero Energy, a 3D electric bus cutaway and high-voltage safety lab"><video autoplay muted loop playsinline preload="auto" poster="/work/img/zero-energy-hero.jpg" width="1280" height="800" aria-label="Zero Energy: a 3D electric school bus driving down a street and peeling open to show its 194 kWh battery packs and high-voltage cabling"><source src="/work/img/zero-energy-hero.mp4" type="video/mp4"></video><span class="h-shot__tag">Zero Energy · 3D EV cutaway &amp; safety lab</span></a>
       <a class="h-callcard" href="#book"><span class="h-callcard__dot">{ICON["phone"]}</span><span class="h-callcard__text"><b>Book a 15-min intro call</b><span>Bring your next launch or kickoff. We'll show what month one would build.</span></span><span class="h-callcard__go">Schedule now <span class="arrow">→</span></span></a>
     </div>
   </div>
@@ -158,7 +158,13 @@ def home_page(c):
   <div class="wrap h-studio">
     <p class="h-eyebrow">The studio</p>
     <div>
-      <p class="h-studio__text"><b>Enablement Works builds interactive e-learning for sales teams, and only sales teams</b>: AEs, SDRs and SEs. We've spent 10+ years in sales enablement, building thoughtful products and engaging content. Now AI handles the slow production work. A person designs every scene and checks every build. Every course ships as SCORM and a browser link, so it plays in whatever LMS you run.</p>
+      <h2 class="h-studio__lead">Enablement Works builds interactive <span class="nowrap">e-learning</span> for sales teams, and <span class="hl">only</span> sales teams.</h2>
+      <p class="h-studio__for">For AEs, SDRs and SEs.</p>
+      <ul class="h-studio__facts">
+        <li><b>10+ years in enablement</b><span>We've spent them building thoughtful products and engaging content.</span></li>
+        <li><b>AI does the slow part</b><span>AI handles the production work. A person designs every scene and checks every build.</span></li>
+        <li><b>Plays in any LMS</b><span>Every course ships as SCORM and a browser link, so it plays in whatever LMS you run.</span></li>
+      </ul>
       <p class="h-studio__second">We take a small number of subscribers at a time, so your queue never backs up.</p>
       <div class="h-founder" hidden><!-- Founder block: switch on at the reveal. Photo, then: "Run by [Name], who has spent 10+ years in sales enablement, building thoughtful products and engaging content." and a LinkedIn link. --></div>
     </div>

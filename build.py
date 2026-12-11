@@ -227,7 +227,7 @@ def page(path, title, description, main, graph, og_image="/og/default.png", og_t
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,800;1,900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css?v=8">
-<link rel="stylesheet" href="/assets/ew.css?v=3">
+<link rel="stylesheet" href="/assets/ew.css?v=4">
 {extra_head}{analytics_tag()}<script type="application/ld+json">{ld}</script>
 </head>
 <body>
